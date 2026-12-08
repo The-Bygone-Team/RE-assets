@@ -1,0 +1,13 @@
+Template: AQ_SettingsTemplate_depths
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Grime: 0
+Palette: 10
+EffectColorA: 13
+EffectColorB: 18
+Effects: VoidMelt-0.5026607-20-20, VoidSpawn-0.5026608-148.8135-76.95625, WaterLights-1-293.951-160.1969, RockFlea-0.3634624-630.4708-436.2427, WaterGlowworm-0.28613-752.1302-589.9177, WaterDepth-0.03093288-810.4697-380.749, 
+PlacedObjects: TempleGuard><1593.735><1172.377><, TempleGuard><1289.545><1173.664><, GlowWeed><1513.57><762.9723><0~0~2~3, GlowWeed><1499.409><484.1664><0~0~2~3, GlowWeed><1367.226><402.3137><0~0~2~3, GlowWeed><780.2908><320.36><0~0~2~3, GlowWeed><222.351><317.1648><-186.4021~-101.0271~2~3, GlowWeed><304.6646><272.1406><-106.7188~-220.5521~2~3, GlowWeed><509.5471><800.563><0~0~2~3, LightSource><1621.232><1103.979><1~EffectColor2~30.59277~193.9125~50~86.60254~0~0~None~0~0, LightSource><1517.787><1109.687><1~EffectColor2~30.59277~193.9125~50~86.60254~0~0~None~0~0, LightSource><1733.359><1105.418><1~EffectColor2~30.59277~193.9125~50~86.60254~0~0~None~0~0, SteamPipe><1538.894><312.0013><0~100, SteamPipe><1463.658><285.4981><0~100, SteamPipe><1502.902><286.1595><0~100, SteamPipe><473.8881><121.2829><0~100, SteamPipe><488.5207><143.6758><0~100, SteamPipe><452.6069><144.0426><0~100, SteamPipe><580.5482><225.1608><0~100, SteamPipe><694.1619><363.1473><-2.845825~222.3708, SteamPipe><707.756><580.8721><0~100, SteamPipe><510.2385><579.6122><0~100, SteamPipe><608.8254><593.696><0~100, SteamPipe><325.3669><752.0319><0~100, SteamPipe><243.0634><688.5457><0~100, BubbleGrass><515.6054><1100.418><0~0~4~9, BubbleGrass><351.2199><1117.099><0~0~4~9, BubbleGrass><386.2192><1126.443><0~0~4~9, 
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><725.4775><450.2072><0.4072013><1, OMNI><AM_SUB-MysticCave1.ogg><710.9183><235.5823><0.5><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>na_37 - else6<eA>vol<eB>0.3<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>1<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>0<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>1<eA>stopAtGate<eB>1<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>288.8524<tB>370.2544<tA>fireChance<tB>1<tA>entrance<tB>2<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>4589.813<tB>1087.001<tA>handlePos<tB>197.2916<tB>-21.12622, 
+FadePalette: 75, 0, 0, 0, 0, 0, 0, 0

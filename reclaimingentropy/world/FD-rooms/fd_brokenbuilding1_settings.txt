@@ -1,0 +1,7 @@
+Template: fd_settingstemplate_aerie
+DangerType: Blizzard
+WaveSpeed: 0.4978494
+WaveLength: 0.9989247
+WaveAmplitude: 9.231941E-08
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0

@@ -1,0 +1,36 @@
+534	lower TK outside
+535	SO inside
+536	SO outside
+
+540	FD lunar reef
+541	FD exit station
+542	WT inside
+543	GM outside
+544	night
+
+548	dusk
+549	something dark? PY underground night
+550	PY underground/pipes
+551	PY deep underground
+552	TK the stump
+553	WD outside
+554	TK trunk
+
+559	FU night
+560	RB dusk
+561	
+562	
+563	
+
+571	MO outside
+572	AQ deep underground?
+573	MO wall, roof, The Overlook
+574	MO Windward Fortress inside
+575	RB outside
+576	RB underground
+577	MO silent construct
+
+582	PY outside
+583	
+584	
+585	

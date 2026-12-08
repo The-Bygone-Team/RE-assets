@@ -1,0 +1,10 @@
+Template: TK_SettingsTemplate_gutter
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+PlacedObjects: CustomDecal><239.5163><-21.12736><-199.9198~473.9896~805.5292~644.7396~890.1926~54.07084~0~0~0~1~1~dirtywaterline~0.5~1~0.5~1~0.1906705~1~0~1, 
+WetTerrain: OFF

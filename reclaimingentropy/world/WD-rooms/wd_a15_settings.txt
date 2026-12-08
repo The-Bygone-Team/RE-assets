@@ -1,0 +1,6 @@
+Template: WD_SettingsTemplate_inside
+BkgDroneVolume: 0.1530685
+EffectColorA: 12
+EffectColorB: 5
+PlacedObjects: PuffBall><394.6046><150.73><0~0~2~3, PuffBall><339.1703><140.4737><0~0~2~3, PuffBall><380.5194><222.5927><0~0~2~3, GooieDuck><854.6785><341.0666><0~0~2~3, DangleFruit><814.2516><357.2275><0~0~2~3, DangleFruit><852.7826><305.1276><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 553, 0.7037252

@@ -1,0 +1,21 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3066691
+Palette: 5
+EffectColorA: 21
+EffectColorB: 21
+Effects: Darkness-0.5026608-20-20, SilenceWater-0.2087976-22.88544-76.2448, DayNight-1-292-40, 
+PlacedObjects: DangleFruit><1223.55><1106.76><0~0~2~3, DangleFruit><1252.941><1074.81><0~0~2~3, DangleFruit><1489.585><1971.886><0~0~2~3, DangleFruit><1456.801><2030.193><0~0~2~3, DangleFruit><1436.553><1996.035><0~0~2~3, LanternOnStick><413.5397><2011.441><-4.980225~-30.90833, LanternOnStick><857.5602><1952.511><-0.7114868~-30.90829, LanternOnStick><1178.979><2052.476><0~-33.04272, LanternOnStick><1573.689><1927.247><0~-32.33127, LanternOnStick><1697.384><1522.066><-1.422852~-24.50521, DayNightSettings><819.2246><1478.302><5~8.660254~10~33, ScavengerTreasury><819.2313><1954.755><0~100, ScavengerTreasury><536.1222><1951.383><0~100, ScavengerTreasury><680.514><1953.471><0~100, ScavengerTreasury><1378.443><1529.905><0~100, ScavengerTreasury><1538.907><1531.829><0~100, ScavengerTreasury><1743.39><1048.693><0~100, ScavengerTreasury><1110.529><1171.006><0~100, ScavengerTreasury><1716.076><1526.968><0~100, ScavengerTreasury><1261.176><1004.076><0~100, ScavengerTreasury><1453.854><1006.575><0~100, 
+AmbientSounds: OMNI><AM_IND-Fabrik01.ogg><749.4958><575.0859><0.1520041><1, OMNI><AM_IND-Fabrik02.ogg><750.7354><489.3432><0.1520054><1, OMNI><AM_WIN-SubWnd.ogg><751.6555><412.2273><0.5077335><1, OMNI><RWTW_AmbDrips_02.ogg><563.7032><579.622><0.1056054><1, OMNI><RWTW_AmbEmpty.ogg><566.3018><491.325><0.3066691><1, 
+FadePalette: 10, 0.2010642, 0.2087975, 0.2087976, 0.2010642
+RoomSpecificScriptActive: ON
+WetTerrain: OFF

@@ -1,0 +1,13 @@
+Template: PY_SettingsTemplate_scaffoldingoutside
+CeilingDrips: 1
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Effects: AboveCloudsView-1-30-30, LightRain-0.7037249-322.449-42.13438, SkyDandelions-0.1082653-40-40, 
+PlacedObjects: DeadTokenStalk><528.0601><1101.567><-18.49792~-65.76979, DeadTokenStalk><491.3613><1141.791><-7.114563~-102.7656, DataPearl><497.0945><1047.992><60.47394~153.675~0~0~Misc~0, DangleFruit><468.203><958.5645><0~0~2~3, DangleFruit><489.0545><917.1613><0~0~2~3, DangleFruit><474.7093><885.3303><0~0~2~3, DandelionPatch><480.5349><1046.663><0~100, DandelionPatch><478.8666><603.7331><0~100, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, RedToken><447.608><1133.833><24.18958~-93.51666~-332.2511~-69.72289~0~PY~~0~0~1~0, 
+AmbientSounds: SPOT><AM_WIN-StrongWnd2.ogg><313.4037><140.8191><0.5><1><511.6663><1518.46><-104.3667><-738.9877><0><1, 
+FadePalette: 2, 0.4098619, 0.3015966
+BackgroundOffset: 0,-400
+BackgroundType: atc_si_saint

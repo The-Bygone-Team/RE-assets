@@ -1,0 +1,22 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.3093295
+Grime: 0.3066691
+WaterReflectionAlpha: 0.5050725
+Palette: 15
+EffectColorA: 21
+EffectColorB: 6
+Effects: DayNight-1-20-20, SilenceWater-0.5026608-28.57709-79.80209, 
+PlacedObjects: DangleFruit><943.8837><687.26><172.1729~-47.66772~2~3, ReliableSpear><409.5096><275.9756><, ReliableSpear><473.5331><294.9085><, DangleFruit><460.3445><1467.073><673.7509~-56.91663~2~3, DangleFruit><511.1958><1435.649><618.9688~-139.4459~2~3, DayNightSettings><32.88638><95.39627><5~8.660254~3~33, 
+AmbientSounds: OMNI><AM_ENV-Outside.ogg><796.4885><557.619><0.7087979><1, OMNI><AM_ENV-LightWind.ogg><792.6235><477.5312><0.3066691><1, SPOT><AM_ENV-LushNight.ogg><793.634><349.4609><0.5><1><754.9111><820.2653><-278.6742><-478.5938><0><0.1005329, SPOT><AM_WIN-SubWnd.ogg><797.5414><229.5337><0.3066691><1><770.2017><821.2858><-288.6343><-448.7126><0><0.1005322, 
+FadePalette: 37, 0.5026607, 0.5026608, 0.5026607, 0.502661, 0.5026607, 0.5026607
+WetTerrain: OFF
+MorePalette0: 10, 0, 0.1546651, 0.3093295, 0, 0, 0, 0, 0, 0

@@ -1,0 +1,19 @@
+Template: gm_settingstemplate_underground
+CeilingDrips: 1
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0.001564679
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+BkgDroneVolume: 0.1066689
+WaterReflectionAlpha: 0.7282609
+Palette: 543
+EffectColorA: 6
+EffectColorB: 18
+Effects: SilenceWater-0.6521739-277.5875-81.225, DirtyWater-1-215.0188-10.11875, HeatWave-0.404541-538.6927-454.0292, DayNight-0-1069.401-133.1219, Contrast-0.01546578-893.7103-520.1948, Darkness-0.1082658-1109.994-403.5156, 
+PlacedObjects: Vine><2906.742><578.0502><-331~42, Vine><2544.664><604.386><214~23, InsectGroup><2291.119><423.0391><376.3614~168.2999~-249.7218~88.22079~FireFly~0.1674705, WallMycelia><2287.827><117.5405><-170.75~80.79062, WallMycelia><2612.673><266.7849><33.43848~109.9604, WallMycelia><2917.889><301.1128><0~100, WallMycelia><2146.946><354.0977><1.422913~59.44684, WallMycelia><1709.792><201.7732><0~100, WallMycelia><1400.802><174.243><0~100, WallMycelia><1141.446><109.6669><0~100, WallMycelia><1197.849><324.3578><27.74686~134.8615, WallMycelia><886.4008><234.9161><14.22925~136.9958, WallMycelia><555.5742><401.7802><0~100, WallMycelia><340.6333><282.024><0~100, WallMycelia><75.24927><329.4998><78.26041~17.47086, BlinkingFlower><1504.863><465.1929><, BlinkingFlower><2172.982><441.0968><, BlinkingFlower><1415.338><432.3218><, InsectGroup><3488.63><461.6859><130.1969~219.525~0~0~FireFly~0.1365376, DataPearl><2833.935><448.4251><0~0~0~0~Misc~0, WaterNut><2808.975><491.0571><0~0~2~3, WaterNut><2894.702><435.0277><0~0~2~3, WaterNut><2872.253><439.4822><0~0~2~3, WaterNut><2554.639><505.4691><0~0~2~3, WaterNut><2448.804><471.6539><0~0~2~3, WaterNut><2395.337><438.4937><0~0~2~3, WaterNut><3567.13><445.9088><0~0~2~3, DeadTokenStalk><3560.832><498.4777><-42.6875~95.73126, DeadTokenStalk><3452.106><472.6124><4.980225~89.32813, DeadTokenStalk><2970.678><458.9226><44.82188~60.15833, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><726.4725><434.3019><0.5><1, OMNI><AM_ENV-CricketsWnd.ogg><715.45><551.5034><0.326087><0.7456522, OMNI><AM_ENV-LushNight.ogg><562.6248><239.39><0.7087979><1, 
+Triggers: Spot<tA>event<tB>StopMusicEvent<eA>songName<eB>rw_39 - lack of comfort<eA>prio<eB>1<eA>type<eB>SpecificSong<eA>fadeOut<eB>121.7389<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>990.351<tB>253.8193<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>1377.789<tB>397.1286<tA>handlePos<tB>-102.7543<tB>-69.12201, 
+FadePalette: 21, 0.602423, 0.5026608, 0.4021739, 0.3074842

@@ -1,0 +1,3 @@
+Template: AQ_SettingsTemplate_depths
+Effects: VoidMelt-0.5026607-30-30, 
+AmbientSounds: OMNI><AM_SUB-MysticCave1.ogg><708.4803><234.7394><0.2370698><1, OMNI><AM_SUB-MysticCave2.ogg><811.1741><384.665><0.2138705><1, 

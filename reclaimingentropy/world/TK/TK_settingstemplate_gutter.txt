@@ -1,0 +1,22 @@
+DangerType: Rain
+CeilingDrips: 0.5050725
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.75
+WaveLength: 0.5
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.6882586
+Grime: 1
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 552
+EffectColorA: 10
+EffectColorB: 6
+Effects: DayNight-1-20-20, DirtyWater-1-30-30, MurkyWater-1-40-40, Flies-0.2087976-50-50, Ant-1-313.9906-92.01563, RockFlea-0.7346583-272.0542-134.0313, HeatWave-0.04107865-626.3208-360.2354, 
+AmbientSounds: OMNI><SO_WAT-ProperDrips.ogg><782.2169><394.2339><0.5><1, OMNI><AM_SUB-CaveTone.ogg><770.6718><54.59734><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><718.6014><462.5709><0.5><1, OMNI><SO_WAT-LilDrips.ogg><718.5321><473.1093><0.5><1, OMNI><SO_WAT-DripTap.ogg><807.6851><159.3211><0.5050719><1, OMNI><AM_WIN-StrongWnd2.ogg><452.2963><322.773><0.3144014><0.4849645, OMNI><AM_WIN-SubWnd.ogg><566.2941><256.5534><0.3066691><0.9860796, OMNI><MSC-HeavyCreaking.ogg><158.2905><187.4619><0.2061365><0.2157004, 
+FadePalette: 42, 0

@@ -1,0 +1,21 @@
+{"frames": {
+
+"normalfish":
+{
+	"frame": {"x":2,"y":2,"w":37,"h":24},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":37,"h":24},
+	"sourceSize": {"w":37,"h":24},
+	"pivot": {"x":0.5,"y":0.5}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "normal_fish.png",
+	"format": "RGBA8888",
+	"size": {"w":41,"h":28},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:d116df1f054c50fe92284bdc5e5cb542:714079681717797b7ccacfdd6e67ff55:e4eda7c2678aaa3ee51c1f2f88d29d6c$"
+}
+}

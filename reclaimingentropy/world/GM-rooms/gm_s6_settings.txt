@@ -1,0 +1,4 @@
+Template: GM_SettingsTemplate_underground
+BkgDroneVolume: 0
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><SO_SFX-Drowning.ogg><500.3265><237.2205><0><1, 

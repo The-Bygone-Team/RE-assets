@@ -1,0 +1,7 @@
+Template: fu_settingstemplate_dark
+EffectColorA: 11
+Effects: Bloom-0.5490603-30-30, FireFlies-0.5645266-20-20, 
+PlacedObjects: LightSource><463.268><319.4322><0.1029438~EffectColor1~195.6511~240.1573~-122.8844~-212.9214~0~1~None~0~0, LightSource><462.549><314.7205><1~EffectColor1~276.7573~196.0469~50~86.60254~0~0~None~0~0, KarmaFlower><576.5894><271.9478><0~0~5~7, 
+AmbientSounds: OMNI><SO_WAT-Splashes.ogg><739.4419><417.2368><0.3298692><0.8886416, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_51 - swaying fronds<eA>vol<eB>0.3<eA>prio<eB>0.8943946<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>1063.428<tB>468.5439<tA>fireChance<tB>1<tA>entrance<tB>2<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>549.521<tB>233.6991<tA>handlePos<tB>-130.6907<tB>-85.86891, 
+FadePalette: 10, 0.7035096

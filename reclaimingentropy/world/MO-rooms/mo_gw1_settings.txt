@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.3586957
+Grime: 0.3066691
+Palette: 543
+EffectColorA: 21
+EffectColorB: 21
+Effects: DayNight-1-17.19376-95.45418, SilenceWater-0.3557291-20-20, 
+PlacedObjects: DangleFruit><240.0613><484.8164><0~0~2~3, DangleFruit><286.5651><444.9391><0~0~2~3, LanternOnStick><138.3244><369.0829><0.7113953~-29.48541, LanternOnStick><1405.481><390.5563><0.7114868~-30.19684, LanternOnStick><1055.662><369.1711><0.7114258~-31.61981, DayNightSettings><-203.095><-53.28926><5~8.660254~10~33, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><803.4799><550.287><0.3066691><1, OMNI><AM_ENV-Forest.ogg><803.9824><470.9709><0.3066691><1, 
+FadePalette: 10, 0.326087, 0.2391304
+WetTerrain: OFF

@@ -1,0 +1,22 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0.03
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3066691
+WaterReflectionAlpha: 0.7061363
+Palette: 43
+EffectColorA: 6
+EffectColorB: 6
+Effects: DayNight-1-41.97603-39.13021, Darkness-0.3015966-316.6781-123.1615, SilenceWater-0.3015963-35.65207-110.3552, 
+PlacedObjects: DayNightSettings><827><-43><5~8.660254~10~33, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><740.2665><502.9142><0.7010638><1, OMNI><AM_WIN-SubWnd.ogg><740.0967><424.3691><0.206137><1, SPOT><RWTW_AmbFlowMed.ogg><741.516><356.9203><0.3066691><1><1212.521><35.16473><-94.40637><-23.26646><0><0.1, 
+FadePalette: 6, 0.30933, 0.3015964, 0.3015964
+WetTerrain: OFF
+MorePalette0: 10, 0.2087973, 0.2087979, 0.2087979

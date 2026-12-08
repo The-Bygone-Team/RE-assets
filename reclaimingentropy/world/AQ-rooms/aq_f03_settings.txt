@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.3634624
+Palette: 553
+EffectColorA: 8
+EffectColorB: 18
+Effects: DayNight-1-20-20, Fog-0.2087978-30-30, LightRain-0.1570763-156.6792-106.1656, FireFlies-0.05413288-40-40, TinyDragonFly-0.1082648-353.7927-50, Beetle-0.3557288-334.5834-119.7229, Flies-0.3479959-509.6021-326.0458, 
+PlacedObjects: PuffBall><531.7203><2558.621><0~0~2~3, InsectGroup><673.6981><2620.945><-268.9313~250.8292~115.2562~67.58853~RockFlea~0.5, Rainbow><1549.847><4313.688><487.3489~97.8656~0~0~0,0,0.3194746,0.497339,0.5,0.15, DataPearl><1484.721><2795.328><0~0~0~0~Misc~0, SeedCob><949.6802><4079.394><0~0~7~10, SeedCob><854.5><4066.731><0~0~7~10, DeadSeedCob><1049.597><4020.14><, DeadSeedCob><916.46><4131.902><, DeadSeedCob><823.077><4003.199><, Vine><2020.316><4017.006><132.3313~86.48227, Vine><2088.202><3212.606><-17.07507~599.4326, Vine><1376.994><3365.67><31.30417~274.3073, Vine><2031.703><3289.571><290.9864~-101.3427, Vine><2191.08><2936.452><73.28027~188.2209, Vine><1528.947><2986.679><-81.81772~184.6636, Vine><1535.644><3064.324><684.4229~-215.8875, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, Vine><1467.686><2432.41><756.9916~270.6667, Vine><2359.348><3300.757><0~100, HangingPearls><2113.91><4376.377><, Vine><1408.584><3654.564><684.4229~135.5555, ReliableSpear><1998.833><1768.237><, ReliableSpear><2049.672><1679.6><, 
+AmbientSounds: OMNI><AM_ENV-Outside.ogg><731.0205><470.622><0.5><1, OMNI><AM_ENV-LightWind.ogg><742.6024><519.9046><0.5><1, OMNI><AM_ENV-Forest.ogg><738.134><535.47><0.5><1, OMNI><AM_ENV-Woods.ogg><732.1587><368.686><0.5><1, OMNI><AM_ENV-LushNight.ogg><721.8942><500.5002><0.3066691><0.9999988, OMNI><AM_ENV-WindGrass.ogg><742.1899><414.7298><0.5><1, SPOT><SO_WAT-MoreDrips.ogg><423.5182><395.2169><0.5><1><1875.216><1622.665><-346.2627><58.55719><0><0.4170638, SPOT><SO_WAT-RunningWater.ogg><459.8378><527.8663><0.5><1><1705.213><1890.189><-35.35534><-35.35534><0><0.4093303, SPOT><SO_WAT-Splashes.ogg><600.1151><176.8003><0.5><1.515034><1696.795><1610.588><-35.35534><-35.35534><0><0.5717282, SPOT><SO_WAT-MoreDrips.ogg><319.2011><229.6107><0.5><1><681.447><2629.188><-209.6627><-79.46576><0><0.2778645, SPOT><AM_ENV-SubTerr.ogg><109.5031><477.2127><0.2912024><0.8329619><2133.925><362.3408><-329.8992><197.2915><0><1, SPOT><SO_WAT-OpenFlow.ogg><610.1708><570.0127><0.5><0.3040078><-182.9917><4655.799><630.5697><-371.1637><0><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_29 - lovely arps<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>120.639<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>1052.943<tB>468.444<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>1967.489<tB>4312.334<tA>handlePos<tB>-415.274<tB>-69.50531, 
+FadePalette: 15, 0.1082658, 0.2087979, 0.3015966, 0.4098617, 0.502661, 0, 0.3093295, 0.2010631, 0.3557301, 0.502661
+WetTerrain: OFF

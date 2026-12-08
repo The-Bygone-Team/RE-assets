@@ -1,0 +1,11 @@
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+EffectColorA: 0
+Effects: FairyParticles-0.06186593-70-70, 
+PlacedObjects: FairyParticleSettings><-201.9129><1103.741><5~8.660254~0~3.093288~2.319999~0~4.396797~8.105543~164.3982~222.5315~94.13346~200.5323~0~8.352237~69.59934~86.30334~0.3174929~0.481568~0.566939~1~0.2027853~0.6918706~1~0.1159986~10~Leaf~LINEAR~QUAD_IN~1.546578~0.07974376~3.90016, FirecrackerPlant><762.8842><924.3615><0~0~2~3, FirecrackerPlant><730.0266><938.1263><0~0~2~3, DataPearl><860.0661><908.472><0~0~0~0~Misc~0, KarmaFlower><561.9548><228.4979><0~0~5~7, VultureGrub><772.4907><216.1307><0~0~7~10, VultureGrub><719.776><208.3722><0~0~7~10, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 15, -1, -1
+WetTerrain: OFF

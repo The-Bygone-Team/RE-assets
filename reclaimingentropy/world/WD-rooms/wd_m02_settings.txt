@@ -1,0 +1,9 @@
+WaveSpeed: 0.5334695
+WaveLength: 0.1365376
+SecondWaveLength: 0.08933424
+Grime: 0.2602698
+WaterReflectionAlpha: 1
+Effects: SilenceWater-0.5026607-30-30, WaterDepth-0.03866627-62.76669-84.11041, WaterLights-1-898.0582-354.5042, 
+PlacedObjects: DeadSeedCob><283.2858><1337.905><, DeadSeedCob><355.1311><1229.923><, DeadSeedCob><-149.1263><1457.493><, SporePlant><938.1118><1513.374><0~0~7~10, SporePlant><1317.779><1476.429><0~0~7~10, SporePlant><1945.323><1253.009><0~0~7~10, SporePlant><2052.132><1339.194><0~0~7~10, DeadSeedCob><1516.031><1394.35><, DeadSeedCob><1421.671><1315.101><, DeadSeedCob><1591.365><1275.781><, DeadSeedCob><2134.769><1342.82><, SeedCob><2745.118><1316.804><0~0~7~10, DeadSeedCob><2236.187><1267.118><, DeadSeedCob><2663.284><1294.24><, DeadSeedCob><2815.493><1244.88><, BubbleGrass><3733.656><1350.403><0~0~4~9, BubbleGrass><3685.449><1352.753><0~0~4~9, ReliableSpear><3380.743><1205.278><, ReliableSpear><3587.396><1224.501><, GlowWeed><3968.53><414.1122><0~0~2~3, GlowWeed><4145.322><113.4968><0~0~2~3, GlowWeed><4435.025><351.4367><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544,
+AmbientSounds: SPOT><SO_SFX-Drowning.ogg><772.9586><147.2217><0.2757356><1.9><4308.95><342.5248><-595.2731><-240.2554><0><0.1, 
+FadePalette: 45, 0, 0, 0, 0, 0.4949276

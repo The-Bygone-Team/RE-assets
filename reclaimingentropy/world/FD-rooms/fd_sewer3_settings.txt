@@ -1,0 +1,11 @@
+Template: fd_settingstemplate_aerie2
+RainIntensity: 0.3040082
+WaveSpeed: 0.4965329
+WaveLength: 0.9982665
+WaveAmplitude: 0.003084126
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Effects: AboveCloudsView-0-50-50, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><416.032><466.0235><0><1, OMNI><AM_ENV-Outside.ogg><212.7617><368.6642><0><1, OMNI><AM_ENV-WinterHum.ogg><425.6055><376.429><0.2602689><1, OMNI><SO_SFX-ColdNight.ogg><468.3803><577.4993><0.1056054><0.8886416, OMNI><AM_IND-Utility01.ogg><491.8075><487.8951><0.5><0.6798441, 
+FadePalette: 33, 0.5026608, 0.5026607, 0.5026608, 0.5026607
+MorePalette0: 10, 0.1029451, 0.2010644, 0.2087973, 0.2010644

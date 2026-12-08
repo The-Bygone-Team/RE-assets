@@ -1,0 +1,12 @@
+Template: WT_SettingsTemplate_underground
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+Effects: SkyAndLightBloom-0.5824038-834.7781-463.3969, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 3, 0.3015964
+WetTerrain: OFF

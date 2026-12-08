@@ -1,0 +1,11 @@
+Template: RB_SettingsTemplate_lunadeep
+DangerType: Thunder
+RainIntensity: 1
+RumbleIntensity: 0
+Palette: 45
+EffectColorA: 18
+EffectColorB: 6
+Effects: ElectricDeath-0.04639949-20-20, RockFlea-0.3015966-150.2365-79.80208, HeatWave-0.2629302-357.9823-49.92084, BrokenZeroG-0.0154671-385.0573-140.3156, WaterDepth-0.03093321-932.1291-441.2229, 
+PlacedObjects: ZapCoil><361.1259><2129.382><219.999~36.44269, LightFixture><90.875><530.4386><RedSubmersible~17.32051~-10~72, LightFixture><823.2891><545.8074><RedSubmersible~17.32051~-10~47, LightFixture><601.0396><1221.344><RedLight~17.32051~-10~80, LightFixture><323.1719><1650.245><RedLight~17.32051~-10~85, LightFixture><715.5632><1888.813><RedLight~17.32051~-10~4, SuperStructureFuses><196.0378><1716.956><70.59274~153.8333, DangleFruit><303.9867><1926.891><345.7687~191.3823~2~3, DangleFruit><295.9129><1852.268><201.3427~97.46979~2~3, DangleFruit><291.6047><1607.358><0~0~2~3, DangleFruit><284.3701><1772.592><0~0~2~3, LightFixture><477.6816><2145.417><ZapCoilLight~17.32051~-10~35, 
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><733.5002><445.2411><0.2757356><1, OMNI><AM_WIN-SubWnd.ogg><765.9398><559.0059><0.2448027><1, 
+FadePalette: 35, 0.2783968, 0.3557293, 0.3557291

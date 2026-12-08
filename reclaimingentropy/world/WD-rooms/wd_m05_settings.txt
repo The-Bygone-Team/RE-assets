@@ -1,0 +1,6 @@
+Template: WD_SettingsTemplate_inside
+Clouds: 0.7269251
+BkgDroneVolume: 0
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><AM_ENV-WindGrass.ogg><709.4955><294.4503><0.5><1><650.8168><1235.73><-186.8961><-78.75439><0><0.3010645, 
+FadePalette: 553, 0.7037249, 0.703725

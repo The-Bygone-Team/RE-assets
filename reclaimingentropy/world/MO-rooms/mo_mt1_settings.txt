@@ -1,0 +1,21 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3043478
+Palette: 43
+EffectColorA: 21
+EffectColorB: 6
+Effects: SilenceWater-0.5-23-87, DayNight-1-20-20, Darkness-0.3043478-289-20, 
+PlacedObjects: DangleFruit><1198.555><472.2929><137~148~2~3, DangleFruit><1040.552><504.2808><-216~-9~2~3, DangleFruit><1016.95><539.2413><-171~30~2~3, DangleFruit><1501.675><547.0647><292~20~2~3, DevToken><403.3939><312.6389><-18~69~379.9396~18.84445~0~~~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1, DeadTokenStalk><1344.042><446.9455><-41~-71, DeadTokenStalk><1224.398><451.1721><16~-79, GreenToken><1300.921><465.6463><-42~-94~0~0~0~Saint~~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0, DayNightSettings><-221.3894><-6.583374><5~8.660254~10~33, 
+AmbientSounds: SPOT><SO_WAT-MoreDrips.ogg><687.9417><607.0571><0.3043478><1><1102.942><432.0571><-534.3553><-106.3553><0><1, OMNI><AM_WIN-SubWnd.ogg><757.0731><492.9067><0.35848><1, OMNI><AM_ENV-LushNight.ogg><739.0583><406.4413><0.7087979><1, 
+FadePalette: 6, 0.3043478, 0.3043478, 0.1521739
+WetTerrain: OFF
+MorePalette0: 10, 0.2065217, 0.2065217, 0.2065217

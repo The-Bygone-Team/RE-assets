@@ -1,0 +1,24 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.289855
+Grime: 0.2159421
+Palette: 29
+EffectColorA: 21
+EffectColorB: 13
+TerrainLight: 0.3086959
+TerrainWaves: 1
+TerrainEdgeRadius: 39.13097
+TerrainGooHeight: 0.1362318
+TerrainGrain: 1
+TerrainDepth: 0.3478274
+TerrainPalette: mpath
+Effects: Fog-1-872.7999-500.5333, LightRain-0.457971-632.8-559.7334, Flies-0.4173911-488.8-646.6667, HeatWave-0.05217395-579.9999-460, 
+PlacedObjects: LightBeam><3961.438><207.8445><351.4666~524.8~591.4667~525.8667~546.1334~-22.93332~-10.66663~-157.8667~0.171474~0.3188407~0~1~None~0~0, TerrainHandle><210.242><165.3998><-40~0~40~0~153.8667, TerrainHandle><-100.846><213.0634><-40~0~40~0~20, TerrainHandle><414.3411><139.4315><-40~0~85.33337~3.199982~20, TerrainHandle><602.6887><92.1922><-50.13336~-2.133347~40~0~20, TerrainHandle><901.4843><49.28446><-40~0~44.2666~-2.666664~20, TerrainHandle><1356.127><70.91004><-40~0~40~0~97.86665, TerrainHandle><1556.364><43.47725><-40~0~58.13336~-21.86667~106.4, TerrainHandle><1824.256><7.99501><-40~0~35.73328~-17.6~20, LocalTerrain><2861.571><571.5215><100~635.4667^-15.46661~98.1333^68.53333~525.6^31.20001~, BlackSpot><-78.36838><121.5736><-153.6~-43.20001~-204.2666~53.33333~93.86667~36.79996, 
+FadePalette: 8, 0, 0.1449277, 0.1507247, 0.1507245, 0.3420286, 0.2376807
+WetTerrain: OFF

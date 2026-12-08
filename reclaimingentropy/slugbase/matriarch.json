@@ -1,0 +1,48 @@
+{
+	"id": "matriarch",
+	"name": "The Matriarch",
+	"description": "An ancient legend calls you to a familiar, faraway land<LINE>to establish a new home for your kind. With your three companions,<LINE>offspring and apprentices both, you will lead the future of your species.",
+	"features": {
+		"diet": {
+  			"base": "White",
+  			"corpses": 1,
+  			"meat": 1.25,
+  			"plants": 0.75,
+			},
+		"color": "594254",
+		 "custom_colors": [
+      { "name": "Body", "story": "594254" },
+      { "name": "Eyes", "story": "FFFFFF" }
+		 ],
+		"weight": [1.2, 0.9],
+		"auto_grab_batflies": true,
+		"tunnel_speed": [1, 1.2],
+		"climb_speed": [1, 0.7],
+		"walk_speed": [1, 0.8],
+		"throw_skill": [2, 1],
+		"loudness": [1.2, 0.5],
+		"crouch_stealth": [0.4, 0.7],
+		"lung_capacity": [3, 2],
+		"can_maul": false,
+		"alignments": {"Lizards": { "like": -0.3, "strength": 0.2 },
+			       "Scavengers": { "like": 0, "strength": 0.2 }},
+		"karma": 0,
+		"karma_cap": 4,
+		"select_menu_scene": "matriarch_select",
+		"sleep_scene": "matriarch_sleep",
+		"food_min": 5,
+		"food_max": 9,
+		"back_spear": true,
+		"the_mark": true,
+		"the_glow": false,
+		"timeline_after": "Saint",
+		"world_state": [ "matriarch", "Saint" ],
+		"has_dreams": false,
+		"use_default_dreams": false,
+		"expedition_enabled": true,
+		"expedition_description": "PLACEHOLDER",
+		"start_room": ["AQ_BEACH3"],
+
+
+	}
+}

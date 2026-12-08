@@ -1,0 +1,3 @@
+Template: PY_SettingsTemplate_underground
+Effects: WaterLights-1-20-20, WaterDepth-0.03866627-50-50, 
+PlacedObjects: CustomDecal><-200.9597><-49.16004><-0.7114584~765.6876~1358.332~772.0906~1354.064~-1.422917~219.8406~317.3104~0~1~0~blackrust1~0.7448031~1~0.7448031~1~0.7448031~1~0.7448031~1, DayNightSettings><226.9942><268.8537><5~8.660254~549~549, 

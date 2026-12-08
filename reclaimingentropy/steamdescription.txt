@@ -1,0 +1,82 @@
+Recontinued!
+
+Long after the reign of random gods, new life breaks through the snow and the cycle continues.
+
+VERSION HISTORY (By Parageist):
+-v0.1 (4/7/24) - Added WT (Withstanding Factory). I still need to fix the music bugs and make proper region art but besides that it should be fully playable!
+-v0.2 (4/10/24) - Added SO (Sunlit Alleyways) and a placeholder scug that spawns there named The Matriarch. WARNING: I added the safari unlock for both WT and SO but after collecting it and going to the safari tab the game freezes, so try to avoid collecting those for now!!! The proper region art for SO isn't finished yet either.
+-v0.3 (4/15/24) - Added PY (Pipegrave), fixed a few errors with previous regions. Dev team has gotten a lot bigger since last time!
+-v0.4 (5/26/24) Fixed some issues, added AQ and TK, along with some new songs by NinjaKittens and LolaTheLoach.
+-V0.5 (7/4/24) Added WD (Nascent Woods), along with some new art and music.
+-v0.6 (8/3/24) Added GM (Gloomy Marshland), FU (The Undergrowth), RB (Rusted Basin), along with some new art/music.
+-v0.7 (12/12/24) Added proper region art for WT, PY, AQ, TK, WD, GM, and RB, threat themes for WT and WD, along with some bonus art, music, and little fixes/changes. WIP abilities for the Matriarch and their children have also been added to experiment with!
+
+VERSION HISTORY (By Mattomo):
+-v0.8 (9/15/25) Added MO (Mountains Abound), ledited by myself and using Parageist's WIP MO rooms. There are also new songs made by SakoTheLordPatatas and code for the Matriarch by ThirtyFour Dousky.
+
+NEXT ON TO-DO LIST:
+-Finish FD, and the campaign/mechanics. This is the home stretch!
+
+ROADMAP:
+-Sunlit Alleyways (future SU) - 100% complete
+-Withstanding Factory (future HI) - 100% complete
+-THE Undergrowth (future UG) - 100% complete
+-Smokestack Treetop (future CC) - 100% complete
+-Gloomy Marshland (future GW) - 100% complete
+-Pipegrave (future VS) - 100% complete
+-Mountains Abound (future CL) - 100% complete
+-Nascent Woods (future LF) - 100% complete
+-Aquifer Tunnels (future SB) - 100% complete
+-Rusted Basin (future SL) - 100% complete
+-Fading Moonlight (future MS) - 50% complete
+-Campaign and mechanics - 40?% complete
+-Custom creatures and items? - maybe :)
+
+ORIGINAL AUTHORS:
+-Parageist, Jennifer, Toxic.Echo, Foto, vividyon, .wynne, Repeatsalt, LolaTheLoach, LowTierWebber, inspectnerd, NinjaKittens, steellesstoaster7838, kyrfuffle, MojiEmoji, BLU, Sidera, Sako, Tryn
+
+UPDATED AUTHORS:
+-Mattomo, BLU, LolaTheLoach, MojiEmoji, NinjaKittens, SakoTheLordPatatas, Tryn, NIKORYUS, ThirtyFourDousky, Emmi, LeEpicPasta, Raine
+
+ORIGINAL CREDITS:
+-Main Concepts and project lead by Parageist
+-Mod Setup Help by Jennifer
+-Original Mod Description by Jennifer
+-Main Level Design/ledditting by Parageist 
+-Additional level editting and devtooling by Foto, Wynne, Webber, Jennifer, and Echo (see roomcredits.txt for specifics)
+-Writing by Parageist
+-Playtesting by vividyon, kyrfuffle, webber, Tryn, inspectnerd, BLU
+-Additional concepts and help by everyone else on the team lol, along with everyone on steam who pointed out bugs/issues :)
+-Music "Hollow Stream", "Final Assembly", "Rememberance", "Urban Reclamation", "Oak Monoliths", "Starfall" (currently unnused), "Calciferous", "Echoes", and GM threat theme by Ninjakittens. "Arboreal", "Splinters", "Hypoxia", "Scarred Ground", and "Rebirth" by Sidera. SO, TK, PY, and RB threat themes by LolaTheLoach. WD threat theme by MojiEmoji. WT threat theme by BLU.
+-WD, GM, RB, and PY region art by Sako L Patatas
+-Coding by steellesstoaster7838
+-Matriarch Menu Select art by battysoda
+-Matriarch Sleep Screen and Intro Roll art by kyrfuffle
+-Matriarch Wiki and Expedition Icon by kyrfuffle
+-Crustaceanarch, deadpebs, scav loss, and dating sim decals/bonus art by kyrfuffle
+-buff matriarch decal/bonus art by NIKORYUS
+-Spanish translation by MojiEmoji and Sako
+
+UPDATED CREDITS:
+-Project continuation by Mattomo
+-Mod Setup Help By Emmi, LeEpicPasta, ThirtyFourDousky
+-Main ledditting by Mattomo 
+-Additional level editing and devtooling by Emmi (see roomcredits.txt for specifics)
+-Writing by Parageist
+-Playtesting by ???
+-Additional concepts and help by everyone else on the team
+-Music "Hollow Stream", "Final Assembly", "Rememberance", "Urban Reclamation", "Oak Monoliths", "Starfall" (currently unnused), "Calciferous", "Echoes", and GM threat theme by Ninjakittens. "Arboreal", "Splinters", "Hypoxia", "Scarred Ground", and "Rebirth" by Sidera. SO, TK, PY, and RB threat themes by LolaTheLoach. WD threat theme by MojiEmoji. WT threat theme by BLU. MO threat theme by Sako
+-WD, GM, RB, and PY region art by Sako L Patatas
+-Coding by steellesstoaster7838 and ThirtyFourDousky
+-Matriarch Menu Select art by battysoda
+-Matriarch Sleep Screen and Intro Roll art by kyrfuffle
+-Matriarch Wiki and Expedition Icon by kyrfuffle
+-Crustaceanarch, deadpebs, scav loss, and dating sim decals/bonus art by kyrfuffle
+-buff matriarch decal/bonus art by NIKORYUS
+-Spanish translation by MojiEmoji and Sako
+
+
+And thank you to all the wonderful people in the Rain World server, such as Bro, Willurd, Cappin, Atom, Slugged, and many others who helped me fix my myriad of bugs and questions!
+TYSM ALEX THE GROUNDHOG AND LOLIGHT2 FOR MAKING VIDEOS ABOUT OUR MOD :D
+
+FREE PALESTINE, FUCK THE RICH

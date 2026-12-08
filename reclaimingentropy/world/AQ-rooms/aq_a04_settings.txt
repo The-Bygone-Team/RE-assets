@@ -1,0 +1,11 @@
+Template: AQ_SettingsTemplate_underwater
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+Palette: 21
+EffectColorA: 13
+EffectColorB: 13
+Effects: VoidMelt-0.2010642-20-20, WaterDepth-0.03093355-609.2062-571.4989, 
+PlacedObjects: CustomDecal><-147.6505><-52.76886><-0.7114563~773.5135~1376.119~774.2251~1373.984~-5.691667~0~0~0~1~0~dirtywaterline~0.5~1~0.5~1~0.5~1~0.5~1, GooieDuck><197.8611><600.212><-220.5521~-135.1771~2~3, GooieDuck><290.8337><587.5978><34.86145~-92.48962~2~3, GooieDuck><425.3864><625.6647><-152.2521~-233.3584~2~3, GlowWeed><183.9248><217.5637><0~0~2~3, GlowWeed><790.569><309.4288><0~0~2~3, GlowWeed><846.9794><141.098><0~0~2~3, GlowWeed><390.4242><152.2837><0~0~2~3, BubbleGrass><626.9401><511.1285><-144.426~-157.2323~4~9, BubbleGrass><593.2332><480.0061><-83.95203~-137.3114~4~9, Mushroom><737.4234><489.8685><0~0~2~3, Mushroom><695.2597><511.0609><0~0~2~3, 
+AmbientSounds: OMNI><waterGurgleLOOP1.wav><489.8129><316.192><0><1, OMNI><SO_SFX-LakeBottom.ogg><490.1605><136.1935><0.182937><1, OMNI><SO_SFX-Drowning.ogg><464.4186><211.1153><0><1, SPOT><SO_WAT-Splashes.ogg><716.4881><409.9588><0.5><1><509.4568><398.5119><30.81024><159.5842><0><0.5639947, 
+FadePalette: 0, 0

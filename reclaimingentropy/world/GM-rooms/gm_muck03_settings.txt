@@ -1,0 +1,17 @@
+Template: gm_settingstemplate_underground
+CeilingDrips: 1
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5002538
+WaveLength: 0.9998731
+WaveAmplitude: 6.7914E-07
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.9381339
+BkgDroneVolume: 0.1066692
+Palette: 543
+EffectColorB: 18
+Effects: DirtyWater-1-150.1969-36.36354, SilenceWater-0.8586956-198.6156-79.80208, FireFlies-0.25-739.2051-431.8552, DayNight-1-222.8844-156.0073, Contrast-0.007733386-20-20, 
+PlacedObjects: LightSource><450.1132><629.3959><0.00794817~Environment~-696~-625~-328.9209~-332.7642~1~1~None~0~0, CustomDecal><127.454><366.4446><-13~185~642~260~752~27~-334.9594~-217.4229~0.173913~1~0~lc_scavmarks4~0.4021739~0.3695652~0.4021739~0.3695652~0.4021739~0.3695652~0.4021739~0.3695652, WaterNut><576.7677><488.4131><0~0~2~3, WaterNut><547.9311><464.5308><0~0~2~3, DangleFruit><387.9626><489.4053><0~0~2~3, BubbleGrass><495.4775><433.2271><0~0~4~9, BubbleGrass><425.0479><415.1367><0~0~4~9, BubbleGrass><386.7838><389.8675><0~0~4~9, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><SO_WAT-RainishDrips.ogg><719.7449><351.8001><1><1><490.7449><665.8><-126.3553><-69.35535><0><0.4478262, OMNI><AM_ENV-LightWind.ogg><462.7969><370.0551><0.2717391><0.6869565, 
+FadePalette: 46, 0.4891304

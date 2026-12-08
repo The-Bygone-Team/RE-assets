@@ -1,0 +1,13 @@
+Template: so_settingstemplate_ugoutside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+Effects: Desaturation-0.3015964-40-40, 
+PlacedObjects: OEsphere><161.4878><662.9583><-69.01146~-105.6115~-144.2281~-283.3558~6~1, CustomDecal><-59.04442><109.2156><-58.33958~587.1115~269.0896~407.824~197.2323~6.403122~239.05~-22.05522~0~1~0~rust1~0.5~1~0.5~1~0.5~1~0.5~1, FlyLure><761.4493><428.8622><0~0~4~9, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><Mech Basic.wav><475.6609><360.1374><0.2525363><1><1000.72><471.0615><-36.7782><-38.20117><0><0.2701316, 
+FadePalette: 11, 0.3557291
+WetTerrain: OFF

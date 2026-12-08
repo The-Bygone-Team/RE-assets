@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3066691
+Palette: 5
+EffectColorA: 21
+EffectColorB: 6
+Effects: Darkness-0.7037249-20-20, DayNight-1-25.01978-65.55556, 
+PlacedObjects: ShelterBhvrPlacedDoor><267.2762><291.5291><0^1, ShelterBhvrSpawnPosition><294.6377><412.5265><, ShelterBhvrTriggerZone><209.5865><417.714><102.6083~91.22501, ShelterBhvrNoTriggerZone><204.7665><381.9747><550.1155~-345.6104, ShelterBhvrManager><260.7543><458.4742><560.3136~-270.8677~True~False~4~False~3~6~20~40~60~120~120~120~False, DayNightSettings><-204.0546><-55.31262><5~8.660254~10~33, 
+AmbientSounds: OMNI><RWTW_AmbDrips_02.ogg><757.0897><504.2297><0.1056048><1, OMNI><RWTW_AmbEmpty.ogg><758.1954><589.6031><0.3066685><1, 
+WetTerrain: OFF

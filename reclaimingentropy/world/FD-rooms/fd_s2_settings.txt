@@ -1,0 +1,7 @@
+Template: FD_SettingsTemplate_ms2
+Grime: 0.423913
+EffectColorB: 11
+Effects: BrokenZeroG-1-551-474, ZeroG-0.8043478-742-432, 
+PlacedObjects: ZapCoil><-153.2018><336.9572><416~42, SuperStructureFuses><392.0359><289.9065><19~17, SuperStructureFuses><382.8635><392.0082><23~13, LightFixture><52.86365><347.5854><ZapCoilLight~17.32051~-10~16, LightFixture><1089.893><335.2811><DeepProcessing~17.32051~-10~100, LightFixture><235.9974><18.29535><RedLight~17.32051~-10~51, LightFixture><-150.3505><233.2878><RedLight~17.32051~-10~13, LightFixture><381.9805><431.6996><RedLight~17.32051~-10~8, LightFixture><680.4256><344.9042><RedLight~17.32051~-10~0, LightFixture><1090.235><138.0506><RedLight~17.32051~-10~29, LightFixture><900.631><678.7151><RedLight~17.32051~-10~50, SteamPipe><372.1087><200.576><41~41, SteamPipe><427.8257><200.9017><35~109, SteamPipe><516.3239><476.6859><-13~-59, SteamPipe><738.1523><480.3229><-63~-49, WallSteamer><162.7369><163.1882><-76~180, WallSteamer><-50.67194><533.9362><0~100, WallSteamer><919.3983><143.1167><13~110, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><436.1071><534.3677><0><1, SPOT><SO_SFX-Heartbeat1.ogg><428.95><313.752><0.7717391><0.8043475><691.0576><339.6193><-35.35534><-35.35534><0><1, SPOT><SO_SFX-Heartbeat2.ogg><545.5925><99.12335><0.75><0.726087><770.48><346.7732><-35.35534><-35.35534><0><1, OMNI><SO_IND-Generator.ogg><449.0204><361.5511><0.5><1, OMNI><SO_IND-HeatDuct.ogg><409.0694><413.4141><0.5><1, 
+FadePalette: 25, 0.5

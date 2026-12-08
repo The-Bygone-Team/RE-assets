@@ -1,0 +1,17 @@
+Template: PY_SettingsTemplate_scaffoldingoutside
+CeilingDrips: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0.1530685
+Palette: 582
+Effects: AboveCloudsView-1-30-30, SkyDandelions-0.08506576-40-40, 
+PlacedObjects: DandelionPatch><1510.645><534.3511><0~100, DandelionPatch><2018.906><436.304><0~100, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_WIN-MedWind.ogg><723.7216><443.1413><0.206137><1, 
+FadePalette: 2, 0.3015966, 0.4045402
+WetTerrain: OFF
+BackgroundOffset: 0,-400
+BackgroundType: atc_si_saint

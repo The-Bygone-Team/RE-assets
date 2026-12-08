@@ -1,0 +1,22 @@
+DangerType: None
+CeilingDrips: 0.5
+RainIntensity: 1
+RumbleIntensity: 1
+WaveSpeed: 0.75
+WaveLength: 0.5
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.6186596
+Grime: 0.1752037
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 551
+EffectColorA: 0
+EffectColorB: 0
+Effects: WaterDepth-0.03866627-20-20, HeatWave-0.1005325-283.2791-131.0271, SilenceWater-0.5026608-30-30, RockFlea-0.3789288-40-40, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><450.5175><511.5879><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><448.8729><499.3794><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><445.4613><457.429><0.5><1, OMNI><SO_WAT-RainishDrips.ogg><444.5549><443.9211><0.5><1, OMNI><AM_ENV-SubTerr.ogg><729.7661><444.7058><0.5><1, OMNI><AM_WIN-SubWnd.ogg><701.4833><433.5043><0.206137><1, OMNI><MSC-Subtundra.ogg><664.4286><233.8836><0.2061363><0.805124, 
+FadePalette: 34, 0.5026608

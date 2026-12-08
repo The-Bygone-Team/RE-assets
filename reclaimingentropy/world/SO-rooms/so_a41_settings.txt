@@ -1,0 +1,13 @@
+Template: so_settingstemplate_uginside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+Effects: LightBurn-0-402.8041-288.1334, SkyAndLightBloom-0-415.5708-227.6444, DayNight-1-1023.947-382.2115, WaterDepth-0.1082644-641.8937-484.6615, 
+PlacedObjects: LightSource><620.3269><431.2586><0.180276~Environment~228.3781~-454.9375~-394.6615~-120.4319~1~1~None~0~0, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><SO_WAT-TubWater.ogg><733.7768><290.9649><0.5><1><670.4601><137.2264><-180.4928><78.478><0><0.3938632, OMNI><SO_WAT-MoreDrips.ogg><723.8672><415.4698><0.5><1, OMNI><SO_WAT-LilDrips.ogg><717.7214><431.6619><0.5><1, 
+FadePalette: 11, 0.5026607
+WetTerrain: OFF

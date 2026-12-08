@@ -1,0 +1,8 @@
+Template: PY_SettingsTemplate_canal
+BkgDroneVolume: 0
+Palette: 551
+Effects: WaterLights-1-50-50, 
+PlacedObjects: LillyPuck><268.3642><222.4484><0~0~2~3, LillyPuck><426.5621><213.5283><0~0~2~3, DangleFruit><650.1608><464.6649><0~0~2~3, DangleFruit><666.9201><415.8934><0~0~2~3, 
+AmbientSounds: SPOT><SO_WAT-TubWater.ogg><714.6468><315.0693><0.5><0.8051216><456.1531><30.7704><85.59253><358.0811><0><0.5407947, 
+FadePalette: 34, 0.603193, 0.7037252
+MorePalette0: 8, 0.5026603, 0.502661

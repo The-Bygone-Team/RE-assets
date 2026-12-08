@@ -1,0 +1,12 @@
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+EffectColorA: 16
+Effects: FairyParticles-0.2010642-70-70, 
+PlacedObjects: FairyParticleSettings><112.3304><112.8916><503.0209~-495.0522~0~3.093288~2.319999~0~4.396797~8.105543~164.3982~222.5315~94.13346~200.5323~0~8.352237~69.59934~86.30334~0.6500244~0.7522291~0.002412879~0.5669383~0.0558538~0.3206734~1~0.1159986~10~Leaf~LINEAR~QUAD_IN~1.546578~0.07974376~3.90016, BlinkingFlower><190.0367><510.2639><, BlinkingFlower><635.1116><553.3214><, OEsphere><29.88532><429.0264><0~100~547.3094~100.1188~4~1, BlinkingFlower><366.5018><262.9014><, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 3, 0.5026608
+WetTerrain: OFF
+MorePalette0: 71, 0

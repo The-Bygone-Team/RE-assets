@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Grime: 0
+Palette: 10
+EffectColorA: 13
+EffectColorB: 14
+Effects: VoidSpawn-1-20-20, VoidMelt-0.8042569-786.2802-429.8396, VoidSea-1-38.53751-84.07084, FairyParticles-0.3015963-336.6781-99.05105, 
+PlacedObjects: FairyParticleSettings><1109.9><4208.896><5~8.660254~1~7.065217~37.5~0~3.534896~5.863743~60~180~40~100~0~27.91722~164.2541~198.8681~0.1086956~0.1413043~1~1~0.4347826~0.5217391~0.7065217~0.2717391~9.51087~Star_Thin~SIN_IO~SIN_IO~64.78259~1~0.6521739, TempleGuard><1380.509><1284.942><, TempleGuard><814.6821><1314.151><, TempleGuard><157.6509><1869.333><, CellDistortion><1531.835><402.9121><1674.773~4402.188~-479.3249~637.9828~1~0.1570766~0~0.03093288, 
+AmbientSounds: OMNI><AM_SUB-MysticCave1.ogg><770.9736><239.5703><0.5><1, OMNI><AM_SUB-MysticCave2.ogg><696.9012><69.13394><0.5><1, OMNI><SO_IND-Turbine.ogg><740.4107><321.5785><0.5><1, OMNI><SO_NAT-Fire.ogg><759.8976><446.2275><0.5><1, DIR><SO_SFX-Pulse.ogg><575.9878><396.2556><0.3917349><0.4988861><180><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>na_37 - else6<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>1<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>0<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>1<eA>stopAtGate<eB>1<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>1026.006<tB>481.4429<tA>fireChance<tB>1<tA>entrance<tB>2<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>1681.793<tB>4623.45<tA>handlePos<tB>-43.89288<tB>-63.81372, 
+FadePalette: 75, 0, 0, 0, 0.05413288, 0.05413288, 0.05413288, 0.1082644, 0.1082644, 0.1082658, 0.1546657, 0.1546644, 0.1546644, 0.2551973, 0.2551946, 0.2551959, 0.2551959, 0.2551959, 0.2551973, 0.208796, 0.2010631, 0.2010631

@@ -1,0 +1,12 @@
+Template: SO_SettingsTemplate_inside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0.1530685
+Effects: HeatWave-0.2087978-60-60, 
+PlacedObjects: LanternOnStick><266.9738><361.6244><9.248962~-139.05, LanternOnStick><349.795><359.3803><-32.72707~-114.149, LanternOnStick><419.8035><405.8468><-80.39478~-172.4885, LanternOnStick><718.9151><321.7304><12.09479~-90.67082, LanternOnStick><665.8945><372.5138><9.248993~-140.4729, CustomDecal><142.9128><179.571><-4.268738~428.4563~863.1573~444.8198~851.0626~-35.57294~-99.60422~-185.6906~0~1~0~zgwmarks - c10~0.2370698~0.1623983~1~0.1623983~0.1701315~0.1623983~0.3917346~0.1623983, LightSource><293.7432><450.2828><0.1416102~Environment~-266.7969~-403.7125~-101.5406~-287.6246~1~1~None~0~0, LightSource><848.1417><342.2281><0.1570753~Environment~-266.7969~-403.7125~-101.5406~-287.6246~1~1~None~0~0, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><AM_IND-ElectricHum01.ogg><709.1934><184.7615><0.2138712><1><544.8496><388.175><-79.46576><-65.94806><0><0.0768008, 
+WetTerrain: OFF

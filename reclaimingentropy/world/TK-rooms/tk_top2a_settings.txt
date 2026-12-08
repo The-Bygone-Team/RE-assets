@@ -1,0 +1,17 @@
+Template: tk_settingstemplate_top
+CeilingDrips: 0
+RainIntensity: 0.04
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+Effects: Coldness-1-50-50, Fog-1-60-60, 
+PlacedObjects: FairyParticleSettings><226.1422><289.6057><-433.9698~-499.321~0~3.093288~2.319999~0~2.552535~5.62615~164.3982~222.5315~94.13346~200.5323~0~8.352237~69.59934~86.30334~0.6500244~0.7522291~0.002412879~0.5669383~0.0558538~0.3206734~1~0.1159986~10~Leaf~LINEAR~QUAD_IN~1.546578~0.07974376~3.90016, Rainbow><667.513><2024.983><-277.4688~-23.79376~-213.4376~7.114594~0,0,0.2730753,0.6288047,0.7319973,0.15, SnowSource><619.7877><1852.362><Radial~629.6407~-886.7927~-349.1281~36.80048~1~0.9511884, SnowSource><612.9166><436.3144><Radial~673.0396~446.4802~50~86.60254~1~1, SnowSource><919.2441><660.7447><Radial~-443.2385~189.6438~-470.076~16.87958~0.543739~1, DandelionPatch><354.635><356.6202><42.6875~144.8219, DandelionPatch><907.267><369.4295><0~100, DandelionPatch><369.6505><1234.424><0~100, Vine><179.6825><333.5162><69.01144~123.4781, Vine><286.2628><225.8572><-152.2521~-75.73022, Vine><340.3239><129.3747><-142.2917~90.03958, DandelionPatch><955.5168><1829.479><0~100, EEGhostSpot><603.5609><2182.344><, ClimbablePole><1002.043><1793.088><73.9917~188.9323~47.91333~46.91666~Black, ClimbablePole><1005.125><1945.28><48.37927~-20.94791~17.32051~-10~Black, ClimbablePole><955.0107><1870.732><71.85742~-28.77396~17.32051~-10~Black, ClimbablePole><943.6718><1799.767><54.07086~166.8771~-307.1043~87.46977~Black, ClimbablePole><937.6288><1788.096><59.05103~-23.79374~-91.53265~282.4094~Black, ClimbablePole><931.9402><1494.802><66.16589~295.6512~67.83398~-39.88129~Black, ClimbablePole><907.5363><1520.607><36.99585~-6.718811~-98.64716~-127.3906~Black, ClimbablePole><922.1045><1599.585><41.97595~-7.430298~-174.7732~-230.5521~Black, ClimbablePole><902.7627><1644.646><22.76666~136.9958~17.32051~-10~Black, ClimbablePole><907.2604><1698.057><71.14581~-22.37079~-162.6784~52.60834~Black, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><AM_WIN-HowlingWnd.ogg><730.1058><546.6198><0.360802><0.8886416><613.0153><2452.769><20.84985><-689.1855><0><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rememberance<eA>vol<eB>0.3<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>634.8493<tB>401.7576<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>616.6514<tB>2007.671<tA>handlePos<tB>-361.2032<tB>-719.7783, 
+FadePalette: 15, 0.6082654, 0.5010642, 0.4015963
+WetTerrain: OFF
+BackgroundOffset: -927.9865,136.0089
+BackgroundType: atc_si_saint

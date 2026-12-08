@@ -1,0 +1,20 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.309975
+Grime: 0.3066688
+BkgDroneVolume: 0.3015966
+Palette: 15
+EffectColorA: 21
+EffectColorB: 6
+Effects: DayNight-1-20-20, Darkness-0.1082654-27.15417-84.78229, 
+PlacedObjects: DangleFruit><86.42456><532.0648><-314~-121~2~3, DangleFruit><111.0509><469.0193><-300~-195~2~3, DangleFruit><447.0512><532.2281><-74~-564~2~3, CustomDecal><652.442><326.1941><-34~60~223~91~229~-2~175.9396~-299.4116~0.2934783~1~0~whitejunkscribble~0.3369565~0~0.5760869~1~0.07608695~1~0.6086956~0.3152174, LanternOnStick><251.2142><550.7959><-0.7114258~-33.75415, DayNightSettings><-206.688><-50.44016><5~8.660254~3~33, 
+AmbientSounds: SPOT><AM_WIN-SubWnd.ogg><267.3777><110.0961><0.2523213><1><273.7652><432.8284><-265.8063><-1.450134><0><0.5239132, OMNI><AM_ENV-LightWind.ogg><712.3002><637.7578><0.3026713><0.8043478, OMNI><AM_IND-Fabrik01.ogg><712.4059><549.9329><0.1520041><1, OMNI><AM_IND-Fabrik02.ogg><713.4783><464.907><0.159737><1, SPOT><AM_ENV-Outside.ogg><726.5421><256.5031><0.7010638><1><849.3899><678.2312><-351.2428><-102.2325><0><0.1, OMNI><AM_ENV-LushNight.ogg><713.1956><381.8252><0.3066678><1, 
+WetTerrain: OFF

@@ -1,0 +1,7 @@
+Template: WD_SettingsTemplate_inside
+DangerType: None
+BkgDroneVolume: 0
+EffectColorA: 5
+EffectColorB: 5
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 553, 0.7501248

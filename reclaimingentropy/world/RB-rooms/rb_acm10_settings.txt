@@ -1,0 +1,14 @@
+Template: RB_SettingsTemplate_lunadeep
+DangerType: Thunder
+RainIntensity: 1
+RumbleIntensity: 0
+WaveLength: 0
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.6520038
+Palette: 35
+Effects: Fog-0.4871946-1035.291-345.8875, DayNight-1-847.4656-506.6771, HeatWave-0.3247966-689.5219-374.3459, BrokenZeroG-0.162398-30-30, ElectricDeath-0-354.3854-24.26875, WaterDepth-0.0386661-17.8656-118.8927, 
+PlacedObjects: LightFixture><95.89551><142.7944><RedSubmersible~17.32051~-10~36, LightFixture><715.6633><567.7454><RedLight~17.32051~-10~100, LightSource><272.0446><709.5734><0.2406961~White~-102.5291~-356.575~50~86.60254~1~1~None~0~0, BubbleGrass><605.416><417.0096><0~0~4~9, DayNightSettings><226.9942><268.8537><5~8.660254~32~33, 
+AmbientSounds: OMNI><MSC-StructureStrain.ogg><721.9362><237.9758><0.6546651><0.1139192, OMNI><AM_WAT-Sea01.ogg><773.2862><170.6963><0.2293363><1, SPOT><SO_IND-Humm.ogg><412.756><403.3935><0.5><1><258.1542><450.3171><-102.9439><-70.92822><0><0.107733, SPOT><SO_IND-FlourLight.ogg><276.759><406.4092><0.5><1><259.4497><452.5904><-121.4418><-111.4814><0><0.2082652, OMNI><AM_ENV-LightWind.ogg><722.3749><506.8849><0.3530678><1, 
+FadePalette: 9, 0.170131

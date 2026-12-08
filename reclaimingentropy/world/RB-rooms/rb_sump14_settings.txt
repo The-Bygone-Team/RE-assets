@@ -1,0 +1,19 @@
+Template: RB_SettingsTemplate_underground
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.6031929
+Grime: 1
+BkgDroneVolume: 0.2072014
+Palette: 576
+EffectColorB: 6
+Effects: DayNight-1-902.2084-363.6343, RockFlea-0.2242642-30-30, Wasp-0.06959998-958.4927-470.4323, Flies-0.2165308-95.49377-73.43854, LightBurn-1-304.6625-25.05938, 
+PlacedObjects: DeathFallFocus><547.8768><152.2906><, LightSource><534.8066><2885.871><0.1957437~Environment~-670.9052~-247.9031~50~86.60254~1~1~None~0~0, DeathFallFocus><536.526><309.9453><, CustomDecal><865.3417><1444.089><23.47803~51.38333~91.9364~30.75104~67.0354~-22.05521~-115.9678~-178.576~0~1~0.9202549~scavmark arrow~1~0.162398~1~0.162398~1~0.162398~1~0.162398, LanternOnStick><656.8453><1355.362><20.63226~-126.9552, CustomDecal><-146.9808><23.28598><0~3208.124~1373.273~3209.547~1363.313~0~180.7104~318.7333~0~1~1~rust1~0.5050725~1~0.5050722~1~0.5~1~0.5~1, CustomDecal><293.5216><1145.536><-2.845795~2049.158~535.1751~2034.929~469.0093~-20.63228~0~0~0~1~0~blackrust1~0.5050725~1~0.5050725~1~1~1~1~1, DayNightSettings><226.9942><268.8537><5~8.660254~575~544, 
+AmbientSounds: SPOT><AM_WIN-SubWnd.ogg><715.5198><486.7643><0.5><0.6937633><538.7927><19.49982><-6.897095><710.9645><0><0.5098618, SPOT><AM_ENV-LightWind.ogg><762.1561><360.304><0.5><1><477.2874><2982.938><17.29266><-159.1491><0><1, OMNI><AM_SUB-CaveTone.ogg><728.4423><244.5431><0.5><1, OMNI><SO_NAT-LilDrips.ogg><720.3256><247.0468><0.5><1, 
+FadePalette: 575, 1, 0.7037261, 0.4098617, 0, 0
+MorePalette0: 10, 0, 0, 0, 0.1546651, 0.3015966

@@ -1,0 +1,13 @@
+Template: TK_SettingsTemplate_gutter
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+Effects: WaterViscosity-0.1546647-60-60, WaterDepth-0.1237315-669.7594-537.4281, 
+PlacedObjects: SteamPipe><496.0071><506.9618><-32.01563~-18.10208, SteamPipe><1840.011><282.9665><-19.92084~-45.849, SteamPipe><1746.339><111.5417><9.248962~74.38751, SteamPipe><1311.774><163.6111><-3.557312~73.67603, SteamPipe><935.2201><266.9223><-46.95627~-14.5448, SteamPipe><669.0145><137.65><-2.845825~82.92502, Hazer><542.1855><225.1517><0~0~7~10, SlimeMold><377.2576><548.162><0~0~2~3~0<lc>0, SlimeMold><193.3112><569.6461><0~0~2~3~0<lc>0, SlimeMold><190.3341><608.0768><0~0~2~3~0<lc>0, SlimeMold><442.1371><541.0704><0~0~2~3~0<lc>0, SlimeMold><333.3615><582.475><0~0~2~3~0<lc>0, CosmeticSlimeMold><409.1392><560.2474><0~100, CosmeticSlimeMold2><255.6965><572.3606><-134.4657~127.0354, LightFixture><249.5766><575.1774><SlimeMoldLight~17.32051~-10~94, LightFixture><420.7717><580.6006><SlimeMoldLight~17.32051~-10~97, SteamPipe><1469.837><104.3695><8.537537~97.15417, DayNightSettings><226.9942><268.8537><5~8.660254~552~552, 
+AmbientSounds: SPOT><SO_IND-HeatDuct.ogg><779.7123><236.729><0.4226678><0.6798441><558.9301><533.3832><-85.15747><-117.173><0><0.7495933, SPOT><SO_SFX-Drowning.ogg><449.327><414.2047><0.5><1><1125.612><-6.291077><15.1582><365.1957><0><0.2546652, SPOT><SO_SFX-Drowning.ogg><160.0365><383.9721><0.5><1><321.3074><51.69705><151.0468><229.3072><0><0.09226658, 
+FadePalette: 11, 0, 0
+WetTerrain: OFF

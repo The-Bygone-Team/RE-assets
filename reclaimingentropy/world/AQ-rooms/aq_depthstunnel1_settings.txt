@@ -1,0 +1,17 @@
+Template: NONE
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04324574
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Grime: 0
+Palette: 10
+EffectColorA: 13
+EffectColorB: 13
+Effects: VoidMelt-0.2010642-20-20, SilenceWater-0.4021288-218.5364-29.28854, VoidSpawn-0.1082654-274.0302-120.3552, 
+PlacedObjects: BubbleGrass><9740.897><585.2543><0~0~4~9, BubbleGrass><9698.341><586.442><0~0~4~9, 
+AmbientSounds: OMNI><AM_SUB-MysticCave1.ogg><746.4231><234.3819><0.2061363><0.5128041, OMNI><AM_SUB-MysticCave2.ogg><769.2678><130.2942><0.2061383><0.805124, OMNI><AM_SUB-CaveTone.ogg><722.4547><333.2225><0.4072007><1, OMNI><SO_WAT-MoreDrips.ogg><755.3118><436.434><0.5><1, OMNI><SO_WAT-LilDrips.ogg><682.8101><531.9858><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><518.1437><478.0882><0.5><1, OMNI><SO_WAT-RainishDrips.ogg><556.3596><402.1794><0.5><1, 
+Triggers: Spot<tA>event<tB>StopMusicEvent<eA>songName<eB>na_37 - else6<eA>prio<eB>1<eA>type<eB>SpecificSong<eA>fadeOut<eB>200<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>284.9117<tB>345.1025<tA>fireChance<tB>1<tA>entrance<tB>2<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>9739.397<tB>573.4171<tA>handlePos<tB>-100.098<tB>-68.08246, 
+FadePalette: 11, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0

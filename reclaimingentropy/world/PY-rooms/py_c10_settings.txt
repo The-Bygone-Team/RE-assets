@@ -1,0 +1,6 @@
+Template: PY_SettingsTemplate_deepunderground
+BkgDroneVolume: 0.05253634
+Effects: WaterDepth-1-30-30, HeatWave-0.3040082-665.3719-409.9583, WaterLights-1-50-50, WaterGlowworm-0.3943954-60-60, 
+PlacedObjects: CustomDecal><-170.6058><-43.15915><0~765.6876~3341.167~768.5334~3340.455~-2.134375~460.3135~241.1844~0~1~0~dirtywaterline~0.5~1~0.5~1~0.5~1~0.5~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, SteamPipe><525.7649><245.865><0~100, SteamPipe><369.792><131.2653><0~100, SteamPipe><209.1516><103.0977><0~100, SteamPipe><590.4121><140.7836><0~100, SteamPipe><486.294><301.9879><0~100, SteamPipe><693.8419><100.7281><0~100, SteamPipe><1017.563><134.3316><0~100, SteamPipe><1096.739><398.9258><0~100, SteamPipe><1331.687><159.7972><0~100, SteamPipe><1432.538><368.616><0~100, SteamPipe><2275.479><205.1824><0~100, SteamPipe><2707.683><126.559><0~100, 
+AmbientSounds: OMNI><SO_WAT-TubWater.ogg><719.6033><364.7273><0.5><0.8190432, 
+FadePalette: 32, 0.5026607, 0.5026607, 0.5026607

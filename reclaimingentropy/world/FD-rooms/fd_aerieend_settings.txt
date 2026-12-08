@@ -1,0 +1,15 @@
+Template: fd_settingstemplate_aerie
+DangerType: Blizzard
+WaveSpeed: 0.5028005
+WaveLength: 0.9985998
+WaveAmplitude: 0.008576307
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.2861302
+Palette: 37
+EffectColorA: 1
+EffectColorB: 10
+Effects: DayNight-1-20-20, Fog-1-35.69168-75.51111, 
+AmbientSounds: OMNI><AM_ENV-WinterHum.ogg><756.2534><400.6262><0.5><1, OMNI><AM_ENV-NatWind.ogg><736.2742><487.8423><0.5><1, 
+FadePalette: 33, 0.5026607
+BackgroundOffset: 0,-150

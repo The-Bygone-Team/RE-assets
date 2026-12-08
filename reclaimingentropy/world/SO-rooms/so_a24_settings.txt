@@ -1,0 +1,13 @@
+Template: so_settingstemplate_uginside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+Effects: DayNight-1-30-30, LightBurn-0.1082654-40-40, Desaturation-0.3015962-328.0615-159.3778, 
+PlacedObjects: LightSource><527.5632><778.0867><1~Environment~-102.45~-698.9677~-185.4927~-210.0756~1~0~None~0~0, LightSource><551.9473><773.2067><0.4122739~Environment~-207.0344~-529.6406~-447.3094~-418.5328~1~1~None~0~0, LightBeam><376.5516><272.3675><44.82184~503.1594~237.0739~509.5625~306.7969~3.557312~-315.8875~-1.422913~0.1989358~0~0~1~None~0~0, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><AM_IND-Utility02.ogg><584.0753><273.6391><0.2216027><1><775.4608><556.9734><-55.98767><-75.19699><0><0.2005323, 
+FadePalette: 11, 0.2551973
+WetTerrain: OFF

@@ -1,0 +1,10 @@
+PY_Landscape - background : 15
+PY_Landscape - wreckage : 12
+PY_Landscape - building : 10
+PY_Landscape - fence : 8
+PY_Landscape - drill : 6
+PY_Landscape - rain : 5
+PY_Landscape - foreground : 4
+PY_Landscape - pipes : 3
+
+

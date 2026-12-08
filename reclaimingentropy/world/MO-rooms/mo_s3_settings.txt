@@ -1,0 +1,16 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 5.605194E-45
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.3066691
+BkgDroneVolume: 0
+Palette: 35
+PlacedObjects: BrokenShelterWaterLevel><265.0714><325.4368><, 
+AmbientSounds: SPOT><waterGurgleLOOP1.wav><63.50726><504.9499><0.173913><1><279.5073><591.9499><-205.3553><-92.35535><0><0.1760869, SPOT><RWTW_AmbEmpty.ogg><733.5967><460.099><0.3066691><1><273.0488><293.5542><-35.35534><-35.35534><0><0.1, 
+WetTerrain: OFF

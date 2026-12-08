@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.842923
+Grime: 0.255197
+BkgDroneVolume: 0
+Palette: 5
+EffectColorB: 7
+Effects: Darkness-0.2010644-20-20, LightBurn-0.2319974-94.74271-103.9917, DayNight-1-343.7531-59.88126, 
+PlacedObjects: CustomDecal><43.46744><29.78636><-201.3427~693.1188~1018.255~683.1584~806.2405~-17.78645~0~0~0~1~0~rustb3~0.5~1~0.5~1~0.5~1~0.5~1, DayNightSettings><226.9942><268.8537><5~8.660254~33~33, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><762.5391><486.0897><0.1752041><1, OMNI><SO_WAT-LilDrips.ogg><759.7314><520.9338><0.5><1, 
+FadePalette: 576, 0.1546649

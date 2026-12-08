@@ -1,0 +1,9 @@
+Template: PY_SettingsTemplate_underground
+Grime: 0.03093288
+BkgDroneVolume: 0.1530685
+EffectColorA: 4
+Effects: WaterLights-1-20-20, WaterDepth-0.03866643-768.5729-408.575, 
+PlacedObjects: FlyLure><338.3069><945.6625><0~0~4~9, Mushroom><658.203><989.949><0~0~2~3, Mushroom><631.0732><991.6971><0~0~2~3, Mushroom><853.7584><1422.858><0~0~2~3, FlyLure><339.0395><1501.451><0~0~4~9, Mushroom><330.7383><778.7231><-321.5791~31.30417~2~3, DeadTokenStalk><488.6521><1780.623><-35.57294~-68.61563, CustomDecal><-200.0909><30.38269><155.0979~2100.383~1766.71~2421.962~1373.984~0~281.7375~162.2125~0~1~0~blackrust1~0.5~1~0.5~1~0.5~1~0.5~1, DayNightSettings><226.9942><268.8537><5~8.660254~549~549, 
+AmbientSounds: SPOT><AM_IND-Utility02.ogg><729.4361><337.7551><0.3298685><1><63.35272><1516.104><195.1572><19.42694><0><0.4015961, SPOT><AM_ENV-LushNight.ogg><776.4221><152.9486><0.5309329><1><130.9523><2525.801><330.3343><-118.596><0><0.3706639, SPOT><SO_IND-Deep50hz.ogg><447.9807><285.4256><0.206137><1><948.6702><2010.138><193.7343><-176.2241><0><0.3938632, SPOT><SO_IND-HVAC.ogg><185.5183><330.4226><0.2912027><1><745.9704><2739.558><-110.0585><-192.5876><0><0.4634625, SPOT><AM_IND-Utility01.ogg><550.7791><156.4658><0.2602698><0.8329613><507.9333><1899.713><163.853><-122.1533><0><0.3242639, 
+Triggers: RegionBump<tA>event<tB>MusicEvent<eA>songName<eB>pipegrave<eA>vol<eB>0.5010654<eA>prio<eB>0.8170624<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>12<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>714.4588<tB>381.5845<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB>, 
+FadePalette: 3, 0.100532, 0, 0, 0.2010642

@@ -1,0 +1,9 @@
+Grime: 0.3066691
+WaterReflectionAlpha: 1
+Palette: 553
+EffectColorA: 7
+EffectColorB: 16
+Effects: WaterDepth-0.03093288-806.8729-548.6136, RedSwarmer-0.1630435-59.88126-131.0271, WaterGlowworm-0.1630435-0-0, Flies-0.1304348-672-464, TinyDragonFly-0.173913-920.074-412.0927, DayNight-1-433-574, 
+PlacedObjects: LightBeam><196.8207><58.58856><457~662~-452~722~-412~-35~-324~162~0.04623662~0.3402627~0~1~None~0~0, LightBeam><361.8386><58.38177><607~670~1332~674~1327~-165~-249.9604~-49.84198~0.03866643~0.3866624~0~1~None~0~0, DayNightSettings><324.8678><412.6501><5~8.660254~4~23, LillyPuck><446.4839><226.4939><0~0~2~3, LillyPuck><385.4166><222.9478><0~0~2~3, LillyPuck><701.2397><226.35><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>oak monoliths<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>689.0436<tB>214.2474<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>570.2333<tB>449.6765<tA>handlePos<tB>-183.3386<tB>-357.646, 
+FadePalette: 3, 0

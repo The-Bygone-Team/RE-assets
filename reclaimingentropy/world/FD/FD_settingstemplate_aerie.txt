@@ -1,0 +1,22 @@
+DangerType: Blizzard
+CeilingDrips: 0
+RainIntensity: 0.3015963
+RumbleIntensity: 0.3093295
+WaveSpeed: 0.4976314
+WaveLength: 0.9988157
+WaveAmplitude: 4.21336E-05
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.4949278
+Grime: 0.5
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 37
+EffectColorA: 12
+EffectColorB: 16
+Effects: Coldness-0-279.7219-73.37778, DayNight-1-20-20, Fog-1-273.3188-0, 
+AmbientSounds: OMNI><SO_SFX-ColdNight.ogg><468.3803><577.4993><0.1056054><0.8886416, OMNI><AM_ENV-Outside.ogg><212.7617><368.6642><0><1, OMNI><AM_ENV-WinterHum.ogg><425.6055><376.429><0.2602689><1, OMNI><AM_ENV-NatWind.ogg><416.032><466.0235><0.5><1, OMNI><AM_IND-Warehouse01.ogg><398.5529><131.5382><0.2834688><1, OMNI><AM_ENV-CityTone.ogg><469.3569><218.3165><0.3530685><0.7633617, OMNI><MSC-StructureStrain.ogg><1094.538><250.0274><0.2138698><0.1, OMNI><MSC-UnrelentingBreakage.ogg><1128.337><369.1963><0.206137><0.2344094, 
+FadePalette: 33, 0.5

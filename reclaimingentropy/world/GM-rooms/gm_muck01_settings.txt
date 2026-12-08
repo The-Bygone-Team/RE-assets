@@ -1,0 +1,20 @@
+Template: gm_settingstemplate_underground
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5000176
+WaveLength: 0.9999912
+WaveAmplitude: 4.219949E-12
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 1
+BkgDroneVolume: 0.1530685
+WaterReflectionAlpha: 1
+Palette: 543
+EffectColorA: 16
+EffectColorB: 18
+Effects: Fog-0.4347826-741.7875-354.8365, Bloom-0.1855973-946.6073-438.8042, SilenceWater-0.8369565-532-480, DirtyWater-0.3586957-144.5448-109.6833, DayNight-0.7934783-281.1844-34.30833, Contrast-0.01546644-30-30, 
+PlacedObjects: LightSource><1483.054><403.7118><0.1304348~Environment~-529~30~50~86.60254~1~0~None~0~0, LightSource><1168><423><0.01086957~Environment~-529~30~50~86.60254~1~1~None~0~0, DataPearl><505.1215><355.3467><160.7896~-160.0781~0~0~Misc~0, InsectGroup><437.868><399.4197><-185.6906~151.9365~0~0~FireFly~0.1133383, Hazer><593.6959><360.2985><0~0~7~10, DeadHazer><862.2194><402.7683><0~0~7~10, WaterNut><1091.588><352.6779><0~0~2~3, WaterNut><1144.221><341.1558><-135.1771~-140.1573~2~3, WaterNut><1182.014><317.8816><-55.49377~-120.9479~2~3, WaterNut><2038.901><321.0448><0~0~2~3, WaterNut><1992.087><316.9437><0~0~2~3, WaterNut><2230.415><290.7412><0~0~2~3, KarmaFlower><2489.863><274.3502><0~0~5~7, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><SO_WAT-Splashes.ogg><737.143><328.1398><0.5><0.8630434><1510.143><556.1398><-251.3553><-285.3553><0><0.654348, SPOT><SO_WAT-Pour.ogg><701.9341><382.6718><0.4782609><0.7847826><1433.934><566.6719><-251.3553><-181.3553><0><0.6000001, 
+Triggers: Spot<tA>event<tB>PoleMimicsSubtleReveal<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>652.8247<tB>330.3463<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>1518.825<tB>379.3463<tA>handlePos<tB>-526.3553<tB>-209.3553, 
+FadePalette: 46, 0.2826087, 0.2717391, 0.2717391

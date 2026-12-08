@@ -1,0 +1,4 @@
+DangerType: None
+Effects: SkyAndLightBloom-0-50-50, DayNight-1-680.9448-535.0959, 
+PlacedObjects: BlinkingFlower><395.656><385.2181><, DayNightSettings><532.185><318.1723><5~8.660254~543~559, LightSource><365.7812><332.1343><0.1261437~EffectColor2~-173.5958~243.7146~-441.6177~-105.4912~0~0~None~0~1, 
+FadePalette: 10, 0.2165307

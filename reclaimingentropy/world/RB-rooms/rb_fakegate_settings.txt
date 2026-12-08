@@ -1,0 +1,12 @@
+Template: rb_settingstemplate_lunadeep
+DangerType: Thunder
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 1
+Palette: 45
+EffectColorA: 12
+EffectColorB: 6
+Effects: HeatWave-0.2087976-273.2792-71.225, ElectricDeath-0-20-20, WaterDepth-0.03866627-30-30, 
+PlacedObjects: LightFixture><65.09506><393.5509><RedLight~17.32051~-10~38, LightFixture><808.2852><209.0008><RedLight~17.32051~-10~46, 
+AmbientSounds: OMNI><MSC-WetConduits.ogg><715.4624><184.6048><0.3608007><1, OMNI><MSC-UnrelentingBreakage.ogg><252.1365><359.5989><0.3453349><0.3040078, SPOT><SO_WAT-OpenFlow.ogg><732.6121><491.033><0.5><1><399.7037><221.8882><-35.35534><-35.35534><0><0.3706639, SPOT><SO_WAT-OpenFlow.ogg><785.1356><247.5739><0.5><1><568.9064><203.9615><-35.35534><-35.35534><0><0.3087974, 
+FadePalette: 35, 0.3093297

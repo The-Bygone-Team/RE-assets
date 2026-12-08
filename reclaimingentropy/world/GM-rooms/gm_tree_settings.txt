@@ -1,0 +1,14 @@
+DangerType: None
+CeilingDrips: 1
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.9673913
+Grime: 0.2391304
+Palette: 543
+EffectColorA: 13
+EffectColorB: 18
+Effects: Fog-0.7311365-251-68, LightRain-0.1093863-40-104, Flies-0.173913-229.7938-133.2448, FireFlies-0.3043478-427.5594-165.8417, DayNight-1-774.9364-432.0136, 
+PlacedObjects: OEsphere><519.9486><1472.675><-84.15417~95.28857~-333~-57.39746~5~0.8530685, LanternOnStick><351.8><611.0024><-56~-123, LanternOnStick><822><590><17~-126, LanternOnStick><910><508.999><-45~-127, LanternOnStick><626><245><-3~-116, LanternOnStick><569><209.0091><20~-106, LanternOnStick><491.0056><207.9996><-30~-132, KarmaFlower><646.7244><1316.659><0~0~5~7, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><SO_WAT-RainishDrips.ogg><726.5825><355.5678><0.8804348><1><493.5825><1520.628><-292.3553><-426.3553><0><0.3173914, SPOT><AM_ENV-CricketsWnd.ogg><731.4014><46.16447><0.5><0.8826087><551.3024><159.0311><-289.3553><-24.35534><0><0.3717393, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>na_05 - sparkles<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>695.4333<tB>220.0802<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>529.6666<tB>1348.236<tA>handlePos<tB>-248.0814<tB>-493.5345, 
+FadePalette: 47, 0.2242641, 0.2242639

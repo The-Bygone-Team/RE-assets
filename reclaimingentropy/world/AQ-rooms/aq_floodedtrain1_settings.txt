@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: FloodAndRain
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.7304349
+Grime: 0.2043477
+Palette: 28
+EffectColorB: 13
+Effects: WaterDepth-0.02898506-521.8666-587.9999, HeatWave-0.1391305-71.06668-115.3333, LightRain-0.4028997-922.9333-550.1333, 
+PlacedObjects: FluxWaterfall><280><420><5~0.6623187~D~-0.03478611~0.03478003, FluxWaterfall><440><420><5~0.7318838~D~0.9391319~0.9043461, FluxWaterfall><600><420><5~0.7144928~D~1.808704~1.808692, FluxDrain><440><200><5~0.5~D~0.8347857~0.4173928, FluxDrain><320><200><3~0.5~D~0.452175~0.6956534, FluxDrain><600><200><5~0.5~D~1.286957~0.1043462, WaterCycleTop><275.108><328.3226><, WaterCycleBottom><411.6898><196.4059><, TradeOutpost><531.9382><286.9895><226.2438~75.099, 
+FadePalette: 12, 0.3971012
+WetTerrain: OFF

@@ -1,0 +1,16 @@
+Template: gm_settingstemplate_underground
+DangerType: None
+CeilingDrips: 0.8695652
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.9565217
+Grime: 0.3066688
+BkgDroneVolume: 0.2072008
+Palette: 543
+EffectColorA: 13
+EffectColorB: 18
+Effects: Contrast-0.01400624-937.7813-399.9187, Flies-0.3152174-128.8927-68.41875, DayNight-1-163.7938-148.1417, WaterDepth-0.03866577-451.1437-497.3885, 
+PlacedObjects: InsectGroup><425.5753><1107.403><-451~140~-244~-31~TinyDragonFly~0.3369565, LanternOnStick><278.5133><987.4498><-53~-123, LanternOnStick><181.9966><1041.3><51~-183, LanternOnStick><639.9498><1216.258><63~-104, LanternOnStick><579.1902><1136.312><112~-29, LanternOnStick><458.2759><1695.052><-10~-99, LanternOnStick><335.8001><2135.994><43~-136, LanternOnStick><466.5549><2191.545><-21~-217, LanternOnStick><221.9105><1943.631><-40~-91, ReliableSpear><112.1786><971.6828><, ScavengerTreasury><116.8907><981.1299><0~100, ScavengerTreasury><757.9095><1648.423><0~100, ExitSymbolHidden><34.46666><1201.107><, GlowWeed><414.9877><532.8789><0~0~2~3, GlowWeed><679.7012><458.9839><0~0~2~3, GlowWeed><726.2235><678.9778><0~0~2~3, ReliableSpear><294.1106><1028.421><, ReliableSpear><336.8887><963.8886><, CustomDecal><-86.84818><1583.99><-12.09478~649.0083~564.3447~774.9365~587.8229~-138.7344~896.4375~320.8677~0.3093302~1~0~zgwmarks - b05~0.6288041~0.1546657~0.6288041~0.1546657~0.6288041~0.1546657~0.6288041~0.1546657, FirecrackerPlant><804.0714><1128.13><0~0~2~3, FirecrackerPlant><751.7621><1151.904><0~0~2~3, VultureGrub><140.3005><1150.794><0~0~7~10, VultureGrub><89.48053><1186.574><0~0~7~10, FirecrackerPlant><697.3709><1179.43><0~0~2~3, FlyLure><373.7328><929.3923><0~0~4~9, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><MSC-ShadowGully.ogg><700.8051><232.7949><0.3043478><1, OMNI><AM_RAIN-QuietThunder.ogg><392.6238><413.593><0.2680028><1, SPOT><SO_WAT-RainishDrips.ogg><709.8123><354.3189><0.5><1><863.8123><2171.319><-240.3553><-93.35535><0><0.4260871, OMNI><AM_ENV-SubTerr.ogg><116.0741><326.8012><0.244803><1.313043, 
+Triggers: Spot<tA>event<tB>PoleMimicsSubtleReveal<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>696.3876<tB>219.0845<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>512.3876<tB>1983.085<tA>handlePos<tB>-295.3553<tB>-184.3553, 
+FadePalette: 46, 0.1855978, 0.216531, 0.4871944

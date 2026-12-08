@@ -1,0 +1,8 @@
+Template: RB_SettingsTemplate_underground
+DangerType: Rain
+RainIntensity: 0
+BkgDroneVolume: 0.05253667
+WaterReflectionAlpha: 1
+Effects: Darkness-0.502661-686.0438-552.2896, WaterGlowworm-0.2010644-30-30, HeatWave-0.06959932-336.7177-20.83021, DirtyWater-0.1082653-20-20, 
+PlacedObjects: SteamPipe><632.5153><104.7102><0~100, SteamPipe><616.3737><112.5611><0~100, SteamPipe><776.3239><118.6052><0~100, SteamPipe><739.8386><132.4417><0~100, LightFixture><717.7978><109.7941><RedSubmersible~17.32051~-10~27, GlowWeed><602.7961><329.5207><0~0~2~3, GlowWeed><661.5388><288.4312><0~0~2~3, GlowWeed><429.5272><397.8125><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~8~544, 
+FadePalette: 34, 0.30933

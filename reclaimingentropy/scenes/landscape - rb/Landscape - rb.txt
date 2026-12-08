@@ -1,0 +1,13 @@
+rb_landscape - background : 15
+rb_landscape - rightpipe : 8
+rb_landscape - chains : 6
+rb_landscape - leftpipe : 5
+rb_landscape - grass : 4
+rb_landscape - grass2 : 3
+rb_landscape - closeworm : 2
+rb_landscape - worm : 1
+
+
+
+
+

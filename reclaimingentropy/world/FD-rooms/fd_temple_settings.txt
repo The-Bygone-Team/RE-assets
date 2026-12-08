@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: None
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 2.831212E-07
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 1
+Grime: 0
+Palette: 24
+Effects: BrokenZeroG-0-50-50, ZeroG-0.9047898-311.8958-104.15, SunBlock-1-20-20, SuperStructureProjector-1-30-30, ProjectedScanLines-1-674.6208-391.4604, 
+FadePalette: 25, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0

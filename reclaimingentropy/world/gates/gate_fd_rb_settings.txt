@@ -1,0 +1,19 @@
+Template: NONE
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.5
+BkgDroneVolume: 0
+Palette: 540
+EffectColorA: 16
+EffectColorB: 12
+Effects: Fog-0.3634624-20-20, HeatWave-0.0386661-217.1136-94.74271, 
+PlacedObjects: LightSource><1393.376><854.9152><0.02561088~EffectColor2~-80.39478~297.7854~-377.5865~179.8036~0~1~None~0~0, ReliableSpear><825.1075><1155.282><, ReliableSpear><850.486><1136.453><, ReliableSpear><717.542><1126.343><, VerticalGatePosition><784.149><1059.658><0~100, WallMycelia><1083.784><521.1975><-77.54883~215.1999, WallMycelia><452.7146><559.3777><-77.54883~215.1999, WallMycelia><768.6021><331.8222><-77.54883~215.1999, WallMycelia><807.7323><784.0889><-77.54883~215.1999, LightFixture><351.7631><570.2301><ZapCoilLight~17.32051~-10~27, LightFixture><1381.747><338.0222><ZapCoilLight~-214.6149~110.8889~37, BubbleGrass><748.6776><647.7387><-284.5834~-17.06671~1~1, LightFixture><613.8893><370.0547><ZapCoilLight~17.32051~-10~17, 
+AmbientSounds: OMNI><Weird Deep Hole.wav><707.3521><326.2532><0.2525363><1, OMNI><SO_SFX-GlassGhost.ogg><688.5903><451.7515><0.05920609><1, SPOT><SO_SFX-Celia.ogg><693.2648><163.4696><0.07467121><1><836.8378><853.8541><-17.56891><86.30403><0><1, OMNI><MSC-StructureStrain.ogg><846.8268><442.1022><0.1210712><0.2900862, OMNI><MSC-UnrelentingBreakage.ogg><872.011><61.36752><0.1752047><0.1369678, OMNI><SO_WAT-Splashes.ogg><740.7169><411.3619><0.5><1, 
+FadePalette: 45, 0.5026608, 0.5026608
+WetTerrain: OFF

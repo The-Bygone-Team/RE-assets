@@ -1,0 +1,7 @@
+Template: PY_SettingsTemplate_canal
+BkgDroneVolume: 0
+Palette: 34
+Effects: WaterLights-1-50-50, 
+PlacedObjects: LillyPuck><895.434><386.9532><0~0~2~3, GlowWeed><3067.697><104.7854><0~0~2~3, GlowWeed><3528.688><234.2237><0~0~2~3, LillyPuck><3162.198><386.3798><0~0~2~3, GlowWeed><2415.727><125.2869><0~0~2~3, 
+AmbientSounds: SPOT><SO_WAT-Splashes.ogg><686.5162><345.0121><0.5><1><2550.433><382.2725><37.21344><217.2124><0><1, 
+FadePalette: 8, 0.5026608, 0.5026607, 0.5026607, 0.5026607

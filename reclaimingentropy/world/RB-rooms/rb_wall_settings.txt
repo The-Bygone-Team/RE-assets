@@ -1,0 +1,20 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0.01391986
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.06959899
+BkgDroneVolume: 0.1530682
+Palette: 575
+EffectColorA: 12
+EffectColorB: 6
+Effects: DayNight-1-20-20, AboveCloudsView-1-388.575-103.9917, TinyDragonFly-0.1314657-727.2292-414.899, Wasp-0.2010644-0-0, Dustpuffs-0.1546651-488.8906-557.1907, Fog-0.2087976-160.9084-117.5094, 
+PlacedObjects: EEGhostSpot><1731.277><5174.027><, ReliableSpear><2406.646><1810.163><, ReliableSpear><2348.635><1817.435><, ReliableSpear><2372.481><2632.781><, ReliableSpear><2158.15><2639.532><, ReliableSpear><2117.72><2618.947><, SnowSource><1707.699><5180.792><Radial~1082.839~-380.9458~50~86.60254~0.9536007~0, DeadTokenStalk><1078.45><4303.756><-7.114563~-131.9354, ClimbableWire><2089.081><2321.377><-172.1729~149.0906~17.32051~-10~Black~29, ClimbableRope><2445.031><5088.812><-9.248962^-162.2125, DayNightSettings><226.9942><268.8537><5~8.660254~560~544, 
+AmbientSounds: OMNI><AM_ENV-WallHum.ogg><740.6495><429.6737><0.3453356><1, OMNI><AM_ENV-NatWind.ogg><420.5839><425.9732><0.5><1, SPOT><AM_WIN-StrongWnd2.ogg><643.8325><280.5045><0.5><1><2443.328><5435.655><-990.1324><-619.4627><0><0.4866625, SPOT><AM_WIN-MedWind.ogg><748.252><531.3525><0.5><1><2386.247><5360.655><-652.9012><-368.3179><0><0.1, 
+FadePalette: 40, 0.3557288, 0.3557301, 0.3015973, 0.3015973, 0.2551973, 0.2087979, 0.4098617, 0.4098617, 0.4562604, 0.5026603, 0.4562617, 0.2087979
+BackgroundOffset: 0,-232
+BackgroundType: atc_si_saint

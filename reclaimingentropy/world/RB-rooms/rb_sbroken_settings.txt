@@ -1,0 +1,2 @@
+Template: RB_SettingsTemplate_underground
+PlacedObjects: CustomDecal><267.7962><70.16154><-66.87708~397.8635~358.0219~460.4719~318.1802~-6.40313~0~0~0~1~0~rust1~0.5~1~0.5~1~0.5~1~0.5~1, DayNightSettings><226.9942><268.8537><5~8.660254~575~544, 

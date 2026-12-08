@@ -1,0 +1,21 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 0.3890739
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0.04828659
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.6418597
+Grime: 0.1520041
+BkgDroneVolume: 0
+Palette: 43
+EffectColorA: 2
+EffectColorB: 16
+Effects: DayNight-1-240.5521-32.09479, SilenceWater-1-194.3469-121.7781, SkyAndLightBloom-0.1082656-27.90521-59.20937, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><-143.6948~145.9717~548~544, BlinkingFlower><700.5275><225.2928><, BlinkingFlower><745.3454><218.0017><, BlinkingFlower><391.3523><417.0686><, BlinkingFlower><193.5681><190.0048><, BlinkingFlower><251.2866><205.1913><, BlinkingFlower><249.201><326.6766><, BlinkingFlower><309.3472><234.452><, ElectricGateData><478.4694><-44.77183><308.4573~116.8771~True~True~False~True~False~True~False~False~0~1~True~0.03093421~1~0.1674712, WaterGateData><346.4399><20.56621><100~50~False~False~Hiddn~Hiddn, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><728.6963><506.8069><0.5><1, OMNI><AM_IND-12thFloor.ogg><740.4174><349.2386><0.360802><1, 
+FadePalette: 3, 0.806669
+WetTerrain: OFF

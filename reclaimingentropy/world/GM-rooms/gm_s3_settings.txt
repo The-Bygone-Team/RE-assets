@@ -1,0 +1,11 @@
+Template: GM_SettingsTemplate_underground
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.9456522
+BkgDroneVolume: 0
+Palette: 543
+EffectColorB: 18
+Effects: Contrast-0.01546644-20-20, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 45, 0.5326087

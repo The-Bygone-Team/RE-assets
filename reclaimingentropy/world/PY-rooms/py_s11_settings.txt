@@ -1,0 +1,9 @@
+Template: PY_SettingsTemplate_canal
+Clouds: 0.7733247
+BkgDroneVolume: 0
+Palette: 8
+EffectColorA: 1
+EffectColorB: 6
+PlacedObjects: CustomDecal><201.9187><55.42646><-346.4802~538.7323~386.4801~662.5261~491.0645~130.9083~0~0~0~1~0~rustb2~0.5~1~0.5~1~0.5~1~0.5~1, 
+FadePalette: 34, 0.3093298
+MorePalette0: 576, 0.1469315

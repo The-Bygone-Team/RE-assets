@@ -1,0 +1,16 @@
+Template: WT_SettingsTemplate_underground
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.2680027
+BkgDroneVolume: 0.3000004
+EffectColorA: 2
+Effects: TinyDragonFly-0.1623983-30-30, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><SO_IND-HeatDuct.ogg><396.1318><242.0713><0.3762688><0.8051228><601.7464><251.2567><-147.7657><-69.50534><0><0.3165313, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>final assembly<eA>vol<eB>0.3<eA>prio<eB>0.8093289<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>14<eA>rest<eB>5<eA>fadeIn<eB>148.4786<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>739.022<tB>361.7258<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>388.2762<tB>107.6716<tA>handlePos<tB>-154.8803<tB>-71.63971, 
+FadePalette: 15, 0.5026608
+WetTerrain: OFF

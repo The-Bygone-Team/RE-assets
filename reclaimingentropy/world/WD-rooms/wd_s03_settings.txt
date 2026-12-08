@@ -1,0 +1,6 @@
+Template: WD_SettingsTemplate_inside
+BkgDroneVolume: 0
+Palette: 553
+EffectColorB: 12
+PlacedObjects: LanternOnStick><171.0229><397.2521><-2.833313~-129.6889, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 3, 0.2065896

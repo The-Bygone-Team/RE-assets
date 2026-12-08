@@ -1,0 +1,11 @@
+aq_landscape - background : 15
+aq_landscape - caustic : 14
+aq_landscape - fireflies2 : 10
+aq_landscape - cave : 8
+aq_landscape - water : 7 
+aq_landscape - waterfall : 6
+aq_landscape - train1 : 5
+aq_landscape - train2 : 5
+aq_landscape - waterline : 4
+aq_landscape - fireflies : 2
+

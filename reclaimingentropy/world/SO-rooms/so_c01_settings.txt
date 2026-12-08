@@ -1,0 +1,14 @@
+Template: SO_SettingsTemplate_UGoutside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+EffectColorA: 9
+Effects: WaterDepth-0.09279998-541.5781-537.3093, 
+PlacedObjects: OEsphere><409.3666><1896.704><43.39899~136.2844~-382.5667~-54.2662~6~1, DangleFruit><105.9664><1220.898><0~0~2~3, DangleFruit><135.7977><1212.497><0~0~2~3, DangleFruit><163.8817><1301.981><0~0~2~3, DangleFruit><101.7993><1323.602><0~0~2~3, SeedCob><176.2278><1759.793><0~0~7~10, DeadSeedCob><142.3838><1724.214><, DeadSeedCob><224.9456><1710.045><, DeadSeedCob><780.6157><1765.509><, DeadSeedCob><708.6107><1725.775><, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><AM_IND-DeepHum.ogg><714.111><305.4594><0.2293363><0.7912024><407.9495><1905.87><-105.0782><-77.33136><0><0.3010652, SPOT><AM_IND-ElectricHum01.ogg><715.7021><122.4975><0.2680034><1><959.4978><1922.827><-134.248><-80.8887><0><0.1154672, 
+FadePalette: 11, 0.5026608, 0.5026608, 0.7037252
+WetTerrain: OFF

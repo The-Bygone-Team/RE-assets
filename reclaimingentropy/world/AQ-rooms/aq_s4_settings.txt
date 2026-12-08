@@ -1,0 +1,6 @@
+Template: AQ_SettingsTemplate_depths
+DangerType: None
+EffectColorA: 13
+EffectColorB: 13
+Effects: VoidMelt-0.5026608-30-30, 
+AmbientSounds: OMNI><AM_SUB-MysticCave1.ogg><708.4803><234.7394><0.1056041><1, OMNI><AM_SUB-MysticCave2.ogg><811.1741><384.665><0.1752041><1, OMNI><SO_WAT-Splashes.ogg><735.6107><414.8869><0.5><1, 

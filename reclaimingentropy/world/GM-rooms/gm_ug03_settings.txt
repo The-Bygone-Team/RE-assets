@@ -1,0 +1,15 @@
+Template: gm_settingstemplate_underground
+DangerType: None
+CeilingDrips: 0.5205387
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.9241287
+Grime: 0.5026607
+BkgDroneVolume: 0.1066689
+Palette: 543
+EffectColorA: 10
+EffectColorB: 18
+Effects: SilenceWater-0.8478261-20-20, FireFlies-0.3043478-21.50208-117.549, DirtyWater-1-331.026-20.11875, Contrast-0.02319999-525.2937-519.6021, Darkness-0.1005315-725.8062-542.25, HeatWave-0.5026608-797.6636-336.6385, DayNight-0-357.3104-159.525, 
+PlacedObjects: LightSource><1183.753><471.45><0.114766~EffectColor1~-343.6261~-411.1126~50~86.60254~0~1~None~0~0, LightSource><1195><475><1~EffectColor1~-158.8062~-43.76663~275.7792~-70.74121~0~0~None~0~0, InsectGroup><1334.53><321.0522><-228~66~0~0~FireFly~0.4456522, WallMycelia><227.8031><130.8289><-143.0031~86.4823, WallMycelia><514.3926><100.1954><0~100, WallMycelia><1009.838><171.2381><-11.38342~87.19376, WallMycelia><1239.988><87.39426><141.5802~58.73541, Vine><113.1186><354.7922><302.3698~127.0354, Vine><474.4301><426.5982><-282.4489~60.86981, Vine><1255.078><487.0447><314.4646~-28.0625, Vine><1429.648><488.5447><227.6666~-40.86877, Vine><888.4833><449.3914><232.6469~35.96875, CustomDecal><-0.9522858><54.89404><-70.43438~438.4167~2039.909~358.7333~1996.51~-57.62812~-4.268768~-181.4219~0.08506576~1~0~dirtywaterline~1~1~1~1~1~1~1~1, BlinkingFlower><1862.695><320.6543><, BlinkingFlower><1728.436><345.3716><, BlinkingFlower><1690.26><309.9724><, BlinkingFlower><1353.508><374.1535><, BlinkingFlower><1024.397><307.7332><, BlinkingFlower><1086.097><365.8391><, BlinkingFlower><1030.854><433.7392><, BlinkingFlower><787.3081><345.1263><, BlinkingFlower><242.9198><316.1802><, BlinkingFlower><310.6528><359.201><, BlinkingFlower><447.0333><436.2021><, BlinkingFlower><172.8719><397.8481><, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><783.8883><467.7681><0.7087979><1, SPOT><SO_WAT-TubWater.ogg><732.2708><384.5034><0.5><0.8051216><1588.943><243.7649><-132.8251><-4.762634><0><0.3551967, SPOT><SO_WAT-TapWater.ogg><621.4202><230.0928><0.5><1><715.4857><256.6814><-115.0387><-26.81784><0><0.1927994, SPOT><SO_WAT-Splashes.ogg><568.0236><538.3479><0.5><1><704.7766><263.373><-42.46991><-39.62408><0><0.2778645, 
+FadePalette: 21, 0.703725, 0.6031932

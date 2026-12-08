@@ -1,0 +1,16 @@
+Template: AQ_SettingsTemplate_depths
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Grime: 0
+Palette: 10
+EffectColorA: 13
+EffectColorB: 13
+Effects: VoidMelt-0.603193-20-20, VoidSpawn-0.5026608-66.28439-85.49375, 
+AmbientSounds: OMNI><AM_SUB-MysticCave1.ogg><733.5876><232.6212><0.5><1, OMNI><AM_ENV-SubTerr.ogg><718.0338><449.1936><0.5><1, 
+FadePalette: 75, 0.2010642

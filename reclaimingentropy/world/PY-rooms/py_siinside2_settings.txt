@@ -1,0 +1,18 @@
+Template: PY_SettingsTemplate_scaffoldinginside
+CeilingDrips: 0.2010644
+RainIntensity: 1
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.8351895
+Grime: 0.1056051
+BkgDroneVolume: 0.1530685
+Palette: 582
+EffectColorA: 8
+Effects: LightRain-0-30-30, 
+PlacedObjects: LanternOnStick><499.0529><531.1906><-24.18958~-114.149, LanternOnStick><506.7886><200.9037><25.61246~-121.2635, LanternOnStick><611.623><224.485><-39.84167~-165.3739, DangleFruit><547.9662><535.1113><0~0~2~3, DangleFruit><607.0167><590.8463><0~0~2~3, DangleFruit><634.2791><467.5236><0~0~2~3, CustomDecal><203.5885><64.91621><10.67188~137.4698~587.1115~159.525~582.8428~7.114571~-244.0302~49.09061~0.3015966~0.3504078~0~lc_scavmarks4~0.5~0.08506576~0.5~0.08506576~0.5~0.08506576~0.5~0.08506576, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><SO_WAT-MoreDrips.ogg><720.736><428.1165><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><744.2791><325.0943><0.5><1, SPOT><SO_WAT-OpenFlow.ogg><552.8348><210.9413><0.4690671><0.7494437><376.8702><722.4163><-23.26056><-166.9752><0><1, SPOT><AM_IND-Utility02.ogg><732.9738><29.56055><0.3298685><0.8608021><408.3144><176.0574><-221.0459><-137.0939><0><0.4170638, 
+FadePalette: 3, 0.3711956

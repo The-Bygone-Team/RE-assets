@@ -1,0 +1,4 @@
+Template: fd_settingstemplate_vents
+Effects: WaterDepth-0.06427798-1056.121-453.5156, 
+PlacedObjects: LightFixture><534.7247><413.9417><RedSubmersible~17.32051~-10~0, LightFixture><830.1177><271.0222><RedSubmersible~17.32051~-10~0, LightFixture><534.8625><268.8889><RedSubmersible~17.32051~-10~0, 
+FadePalette: 0, 0.1005322

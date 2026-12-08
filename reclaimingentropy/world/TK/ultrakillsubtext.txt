@@ -1,0 +1,3 @@
+base : smokestack treetop
+smokestack treetop : 1 : the true canopy
+the stump : 2 : deeproot depths

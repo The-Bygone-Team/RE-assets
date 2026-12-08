@@ -1,0 +1,13 @@
+Template: WT_SettingsTemplate_underground
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+EffectColorA: 2
+PlacedObjects: LanternOnStick><889.9827><329.0765><10.67188~-84.97916, LanternOnStick><350.7991><502.5812><-4.980225~-23.79375, LanternOnStick><515.9068><341.7712><16.36353~-63.63544, LanternOnStick><1181.443><419.4542><-12.09476~-55.80936, LanternOnStick><1589.837><426.636><19.92078~-53.67496, DeadVultureGrub><398.5181><142.0703><0~0~7~10, VultureGrub><316.4844><152.8726><0~0~7~10, VultureGrub><1851.755><396.6684><0~0~7~10, CustomDecal><-204.6385><-47.7594><-0.7114584~769.2448~2388.524~779.2053~2393.504~0~74.70314~142.2917~0~1~0~rustb2~0.5~1~0.5~1~0.5~1~0.5~1, CustomDecal><-195.8052><-49.78543><-0.7114584~769.2448~2388.524~779.2053~2393.504~0~74.70314~142.2917~0.1701315~1~0~lc_scavmarks7~0.5~0.1880095~0.5~0.1880095~0.5~0.1880095~0.5~0.1880095, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><SO_WAT-Splashes.ogg><736.8676><414.729><0.5><1><794.9728><110.1613><-315.67><-8.319916><0><1, SPOT><SO_IND-HeatDuct.ogg><563.9046><277.4362><0.3066691><1><331.7348><380.5341><-78.04282><-53.85327><0><0.3474632, 
+FadePalette: 15, 0, 0
+WetTerrain: OFF
+MorePalette0: 8, 0.3015973, 0.3093302

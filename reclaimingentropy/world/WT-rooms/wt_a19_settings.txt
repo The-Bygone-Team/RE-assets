@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.7887902
+BkgDroneVolume: 0
+Palette: 5
+EffectColorA: 2
+EffectColorB: 6
+Effects: DayNight-1-20-20, Fog-0.8506564-30-30, LightRain-0.5567934-40-40, DirtyWater-0.6882583-50-50, WaterViscosity-0.4021288-60-60, 
+PlacedObjects: LanternOnStick><160.613><717.9355><-27.03542~-126.2438, LanternOnStick><241.3564><500.7463><-1.422913~-69.32709, WaterNut><1014.679><471.1808><0~0~2~3, WaterNut><1037.467><500.646><0~0~2~3, WaterNut><1035.306><490.1542><0~0~2~3, DeadTokenStalk><304.3725><478.8154><-68.30002~-62.21255, CustomDecal><805.0812><124.8594><-41.26459~348.0615~172.3312~455.4917~160.2365~-13.5177~-538.574~252.5678~0~1~0~rust1~0.5~1~0.5~1~0.5~1~0.5~1, LanternOnStick><478.3481><597.2452><7.82605~-153.2792, LanternOnStick><719.8413><521.7181><-23.47809~-107.7458, LanternOnStick><976.3361><510.4387><12.80627~-76.44166, CustomDecal><885.0602><437.6304><-20.63239~84.11041~80.5531~105.4542~66.32397~0~-537.8625~-163.6354~0~1~0~scavmark~1~0.3015959~1~0.3015959~1~0.3015959~1~0.3015959, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><696.1475><506.6064><0.5><1, OMNI><AM_ENV-LightWind.ogg><736.3455><389.2402><0.3685349><1, OMNI><AM_ENV-Woods.ogg><706.8743><370.8022><0.5><1, OMNI><AM_ENV-Forest.ogg><715.4614><534.1083><0.5><1, OMNI><AM_ENV-CricketsWnd.ogg><435.9926><446.0432><0.7551973><1, OMNI><AM_NAT-ForestRain.ogg><726.9183><358.9819><0.5><1, 
+FadePalette: 543, 0.3557293
+WetTerrain: OFF

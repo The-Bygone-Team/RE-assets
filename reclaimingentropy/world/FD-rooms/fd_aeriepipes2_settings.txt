@@ -1,0 +1,10 @@
+Template: fd_settingstemplate_aerie2
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 5.605194E-45
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Effects: BrokenZeroG-0.1082654-65.53333-124.5333, 
+FadePalette: 33, 0.703725, 0.7037252, 0.7037254

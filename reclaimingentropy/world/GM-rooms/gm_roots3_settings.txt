@@ -1,0 +1,19 @@
+Template: gm_settingstemplate_underground
+DangerType: Rain
+CeilingDrips: 0.7815781
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04601168
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.9565217
+BkgDroneVolume: 0.2072011
+Palette: 543
+EffectColorA: 13
+EffectColorB: 18
+Effects: Contrast-0.01086957-20-20, SilenceWater-0.5760869-286.2437-64.26875, DayNight-1-167.4698-122.6479, 
+PlacedObjects: LanternOnStick><548.6786><537.1868><-65~-155, LanternOnStick><617.7677><375.6992><-48~-74, DeadVultureGrub><316.4965><545.2321><0~0~7~10, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><SO_WAT-RainishDrips.ogg><731.6501><352.9232><0.7474644><1><146.6501><649.9232><-89.35535><-37.35535><0><0.1, 
+FadePalette: 46, 0.2010644

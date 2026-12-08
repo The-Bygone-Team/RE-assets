@@ -1,0 +1,14 @@
+Template: fd_settingstemplate_subway2
+CeilingDrips: 0
+RainIntensity: 0.3040082
+RumbleIntensity: 0.3040082
+WaveSpeed: 0.4997729
+WaveLength: 0.9998865
+WaveAmplitude: 1.192535E-06
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+EffectColorA: 21
+EffectColorB: 16
+PlacedObjects: SnowSource><312.5545><1907.867><Radial~1102.049~21.77777~50~86.60254~0.7061356~0, SnowSource><820.6254><1110.709><Radial~-350.749~260~50~86.60254~0.7061369~0, SnowSource><833.7767><360.0294><Radial~230.5125~368.0889~50~86.60254~0.7061369~0, 
+FadePalette: 43, 0.5026607, 0.5026607, 0.5026608
+WetTerrain: OFF

@@ -1,0 +1,14 @@
+Template: so_settingstemplate_uginside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.2629302
+BkgDroneVolume: 0
+Effects: LightBurn-0.3015964-30-69.82222, SkyAndLightBloom-0.1082654-20-20, DayNight-1-703.0791-506.0052, 
+PlacedObjects: LightSource><356.44><311.5263><0.1493437~Environment~537.1511~166.877~-203.9906~-195.8464~1~1~None~0~0, TradeOutpost><587.7657><212.4202><0~100, LanternOnStick><419.5997><288.6082><12.80621~-120.5521, LanternOnStick><742.371><146.1087><-19.92084~-71.46149, CustomDecal><97.94177><17.99196><0.7114563~434.1479~886.6355~431.3021~856.7542~-27.03542~-256.8365~170.75~0~1~0~zgwmarks - c10~0.5463993~1~0.407201~0.04639933~0.2757361~1~0.5~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><SO_WAT-Splashes.ogg><729.1893><147.4575><0.3762685><0.8886416><196.7841><-12.68414><31.52173><72.07486><0><0.2546652, OMNI><SO_WAT-MoreDrips.ogg><721.9031><501.5689><0.5><1, OMNI><SO_WAT-LilDrips.ogg><722.1322><518.4617><0.5><1, 
+FadePalette: 11, 0.5026607
+WetTerrain: OFF

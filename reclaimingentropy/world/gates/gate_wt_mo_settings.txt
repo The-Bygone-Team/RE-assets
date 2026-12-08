@@ -1,0 +1,21 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.4562613
+Grime: 0
+Palette: 5
+EffectColorA: 15
+EffectColorB: 15
+Effects: DayNight-1-20-20, Fog-0.5722598-30-30, SilenceWater-1-40-40, Flies-0.1469315-50-50, 
+PlacedObjects: LanternOnStick><147.4722><243.0878><18.49792~-94.93954, ExitSymbolShelter><730.3562><107.1071><, LanternOnStick><826.3809><269.8121><-10.67188~-115.5718, LanternOnStick><754.5342><211.8581><7.826035~-75.73022, CustomDecal><77.18002><96.3656><735.6479~492.4875~997.6228~405.6896~962.7615~-106.7187~-168.6155~-17.78644~0~0.110677~0~lc_toll1e~0.907201~0.1237319~1~0.1237319~0.7293366~0.1237319~0~0.1237319, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><719.3214><521.9894><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><721.4271><506.9051><0.5><1, OMNI><MSC-RitualMetal.ogg><706.1184><277.7445><0.1056041><1, OMNI><AM_SUB-BlankState.ogg><749.7115><162.5803><0.3453349><1.04176, OMNI><AM_IND-Warehouse01.ogg><742.5598><411.8079><0.3530678><1, SPOT><SO_WAT-Splashes.ogg><700.6224><409.7902><0.5><1><230.5371><143.0162><-35.35534><-35.35534><0><0.3165316, 
+FadePalette: 574, 0.5050725
+WetTerrain: OFF
+MorePalette0: 8, 0.2010644

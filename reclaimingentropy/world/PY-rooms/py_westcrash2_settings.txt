@@ -1,0 +1,14 @@
+Template: PY_SettingsTemplate_underground
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.8661224
+BkgDroneVolume: 0.2010641
+EffectColorA: 10
+Effects: WaterLights-1-20-20, WaterDepth-0.03866627-50-50, 
+PlacedObjects: CustomDecal><227.4317><256.6561><-2.134338~505.2938~395.7292~506.0052~385.0573~2.845856~-415.4917~-168.6157~0.5335937~1~0~purplerain~0.6546649~0.8197237~0.5~0.06959932~0.3994678~0.4021286~0.3840013~0.3789288, DangleFruit><106.8107><1282.73><0~0~2~3, DangleFruit><125.3275><1211.138><0~0~2~3, LightSource><556.1481><828.662><0.3272073~EffectColor1~2.134277~188.2208~50~86.60254~0~0~None~0~0, CustomDecal><728.6649><1174.185><-266.7969~103.3199~-337.0728~7.272919~-63.16138~-61.18542~-342.2115~-374.2271~0~1~0~junkgraffiti2~0.2938631~0.6495925~0~0.6495925~0.3453349~0.6495925~0.3453349~0.6495925, CustomDecal><692.1866><1143.682><-29.16986~-69.56458~-299.3656~30.03961~-276.599~152.9636~-578.4155~-259.6823~0.665059~1~1~crudebubblyb&w~0.3762681~0.2783966~0.7087973~0.2783966~0~0.2783966~0~1, CustomDecal><-91.49747><1208.104><7.114601~287.5875~1231.693~276.9156~1101.496~-379.2073~141.5804~-384.899~0~1~0~rust1~0.5~1~0.5~1~0.5~1~0.5~1, DataPearl><71.29819><1138.166><0~0~0~0~Misc~0, DeadSeedCob><305.6735><1030.928><, SeedCob><365.0554><1119.666><0~0~7~10, DeadSeedCob><773.3436><971.281><, CustomDecal><-205.6801><-12.56499><0~1513.43~1372.562~1504.893~1374.696~-1.422917~0~0~0~1~0.9434556~blackrust1~1~1~1~1~1~1~1~1, DayNightSettings><226.9942><268.8537><5~8.660254~549~549, Mushroom><402.4573><785.2848><0~0~2~3, Mushroom><340.9149><789.9842><0~0~2~3, Mushroom><782.9066><489.8224><0~0~2~3, 
+AmbientSounds: SPOT><AM_IND-ElectricHum01.ogg><763.0507><213.428><0.1906698><1><555.7819><831.1522><-35.35534><-35.35534><0><0.2082652, SPOT><AM_IND-Utility02.ogg><530.2634><284.9202><0.2293369><1><688.6843><1347.306><-104.3668><-129.2679><0><0.4015967, 
+Triggers: RegionBump<tA>event<tB>MusicEvent<eA>songName<eB>hollow stream<eA>vol<eB>0.3<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>55.67919<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>662.3765<tB>396.3859<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>, 
+FadePalette: 8, 0, 0

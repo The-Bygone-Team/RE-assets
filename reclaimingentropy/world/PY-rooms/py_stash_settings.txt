@@ -1,0 +1,11 @@
+Template: PY_SettingsTemplate_underground
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Effects: WaterDepth-0.03093288-20-20, 
+PlacedObjects: ScavengerTreasury><449.7593><175.2072><0~100, ScavengerTreasury><587.0667><408.1987><0~100, LanternOnStick><406.9038><427.0581><-31.30414~-121.2636, LanternOnStick><553.4373><258.343><18.49792~-118.4177, CustomDecal><343.6101><287.1586><14.94061~340.2354~296.8364~333.1208~298.9708~-12.09479~-393.4365~-108.853~0.2474637~1~0~lc_scavmarks5~1~0.07733287~1~0.07733287~1~0.07733287~1~0.07733287, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><583.94><257.12><0><1, OMNI><AM_WIN-SubWnd.ogg><311.9652><472.6662><0><1, OMNI><AM_ENV-LightWind.ogg><696.2403><470.6059><0.3066678><0.8747224, 
+WetTerrain: OFF

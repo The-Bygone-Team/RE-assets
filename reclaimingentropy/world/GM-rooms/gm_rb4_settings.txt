@@ -1,0 +1,11 @@
+Template: gm_settingstemplate_underground
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+BkgDroneVolume: 0.1530689
+EffectColorB: 6
+Effects: Contrast-0.01546677-30-30, WaterDepth-0.03093355-621.1823-407.7448, DirtyWater-1-20-20, 
+PlacedObjects: Mushroom><370.7097><463.4607><0~0~2~3, Mushroom><329.4303><426.9865><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 45, 0

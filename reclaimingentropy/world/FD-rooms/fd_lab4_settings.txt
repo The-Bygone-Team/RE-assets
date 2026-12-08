@@ -1,0 +1,15 @@
+DangerType: None
+RainIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 3.135052E-07
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.4021285
+Palette: 27
+EffectColorA: 20
+EffectColorB: 12
+Effects: DayNight-1-20-20, BrokenZeroG-0.5258607-129.6042-117.5094, SkyBloom-1-69.84167-59.16979, RockFlea-0.1855978-30-30, Moth-0.07733237-40-40, ElectricDeath-0.1469322-711.6563-428.4958, 
+PlacedObjects: SuperStructureFuses><116.4997><437.659><32.17395~131.7781, SuperStructureFuses><833.4803><510.9456><95.4939~131.7782, SuperStructureFuses><817.5576><285.3829><20.79065~133.201, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><335.2696><434.0831><0.2912024><0.8747206, OMNI><MSC-UnrelentingBreakage.ogg><437.4109><221.0718><0.1210719><0.3318485, OMNI><MSC-StructureStrain.ogg><208.1534><255.215><0.3066705><0.1369714, OMNI><MSC-HeavyCreaking.ogg><434.6599><338.6114><0.08240343><0.3596869, OMNI><AM_ENV-LightWind.ogg><436.1071><534.3677><0.3298685><0.8468804, OMNI><SO_WAT-LilDrips.ogg><145.8496><504.0668><0.2216034><1, OMNI><SO_WAT-MoreDrips.ogg><206.817><375.2359><0.2138702><1, 
+FadePalette: 37, 0.5050724

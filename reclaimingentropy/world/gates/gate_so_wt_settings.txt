@@ -1,0 +1,17 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+Palette: 5
+EffectColorA: 7
+EffectColorB: 3
+PlacedObjects: NoSpearStickZone><474.8907><255.4347><236.9156~159.0511, WaterGateData><472.4301><555.6801><-25.92819~-187.6271~True~False~Brokn~Brokn, 
+FadePalette: 535, 0.7061366
+WetTerrain: OFF

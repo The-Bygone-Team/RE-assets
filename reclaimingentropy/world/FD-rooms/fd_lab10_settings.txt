@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.4485281
+Palette: 27
+EffectColorB: 12
+Effects: SSSwarmers-0.01546628-20-20, DayNight-1-32.84586-94, Bloom-0.5050722-272.6865-104.7823, BrokenZeroG-0.8066698-817.624-409.2469, ElectricDeath-0.1237317-41.42291-99.73334, 
+PlacedObjects: CoralNeuron><317.553><246.3288><89.64374~-82.13333, CoralStem><81.97635><633.7073><207.0344~-104.1885, WallMycelia><94.84802><619.3318><0~100, WallMycelia><214.2161><354.3459><0~100, WallMycelia><747.9257><544.5634><0~100, SuperStructureFuses><802.1843><176.4494><33.59668~57.78647, SuperStructureFuses><817.7539><453.674><17.2334~47.11456, LightFixture><50.09833><168.6267><RedLight~17.32051~-10~58, LightFixture><817.5829><635.5437><RedLight~17.32051~-10~25, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><734.7803><491.5707><0.3221349><0.7216029, OMNI><SO_SFX-Celia.ogg><687.074><160.8419><0.1442705><0.4988873, OMNI><AM_ENV-WinterHum.ogg><731.8869><402.5782><0.5><1, OMNI><MSC-UnrelentingBreakage.ogg><848.9068><302.1814><0.1133383><0.3596869, OMNI><MSC-StructureStrain.ogg><556.244><336.4935><0.3066685><0.1, SPOT><SO_IND-NoiseMech.ogg><501.5268><469.9303><0.3530678><0.5963241><84.08702><609.953><16.58112><-45.31586><0><0.2082659, SPOT><SO_WAT-OpenFlow.ogg><656.3948><427.3781><0.5><1><452.6136><606.9982><-35.35534><-35.35534><0><0.1, SPOT><SO_WAT-Splashes.ogg><684.9558><348.1085><0.5><1><453.4974><123.9355><-35.35534><-35.35534><0><0.1541337, SPOT><SO_SFX-Data3.ogg><316.7508><229.2603><0.5><1><816.4912><216.4771><-35.35534><-35.35534><0><0.1, 
+FadePalette: 33, 0.5026608
+WetTerrain: OFF

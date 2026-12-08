@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: Blizzard
+CeilingDrips: 0
+RainIntensity: 0.05434782
+RumbleIntensity: 0.03
+WaveSpeed: 0.5000585
+WaveLength: 0.9999707
+WaveAmplitude: 0.0003714029
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.3066688
+WaterReflectionAlpha: 0.5050725
+Palette: 0
+EffectColorA: 9
+EffectColorB: 9
+Effects: DayNight-1-0-0, SilenceWater-0.9047894-7.193756-56.28437, Coldness-0.3093297-8.616653-113.201, Darkness-0.3040082-269.0104-60.55313, 
+PlacedObjects: DayNightSettings><-210><46><5~8.660254~3~33, SnowSource><925.0751><371.1081><Radial~-617.5459~86.48233~50~86.60254~0.3040068~0, SnowSource><2601.231><323.502><Radial~-374.2271~361.1052~50~86.60254~0.3040082~0, DayNightSettings><1822.007><-31.94989><5~8.660254~10~33, ExitSymbolHidden><1316.7><83.50772><, ClimbableRope><284.5447><615.4453><0^-288, 
+AmbientSounds: OMNI><AM_WIN-SubWnd.ogg><729.8547><494.2176><0.3066685><1, OMNI><RWTW_AmbDrips_02.ogg><728.6862><328.7913><0.1056048><1, OMNI><AM_ENV-NatWind.ogg><728.7398><411.0479><0.2525363><1, 
+WetTerrain: OFF

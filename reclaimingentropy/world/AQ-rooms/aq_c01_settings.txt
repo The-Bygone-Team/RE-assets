@@ -1,0 +1,10 @@
+Template: AQ_SettingsTemplate_underwater
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 1
+Grime: 0
+Palette: 33
+Effects: VoidMelt-0.3557293-30-30, VoidSpawn-0.3402627-20-20, 
+PlacedObjects: GlowWeed><2663.848><378.6506><0~0~2~3, GlowWeed><2556.192><303.9481><0~0~2~3, GlowWeed><2085.471><437.4077><0~0~2~3, GlowWeed><1833.773><443.7169><0~0~2~3, GlowWeed><1709.508><372.7336><0~0~2~3, GlowWeed><1353.329><289.338><0~0~2~3, GlowWeed><1265.64><448.4797><0~0~2~3, GlowWeed><915.0724><431.0453><0~0~2~3, GlowWeed><253.932><382.8471><0~0~2~3, GlowWeed><393.4904><458.0948><0~0~2~3, Hazer><804.1709><494.9183><0~0~7~10, SteamPipe><358.3857><272.3871><0~100, SteamPipe><302.6707><243.8624><0~100, SteamPipe><744.5021><392.3546><0~100, SteamPipe><998.853><396.2126><0~100, SteamPipe><1329.995><81.54785><0~100, SteamPipe><1366.101><118.4013><0~100, SteamPipe><1570.98><143.2882><0~100, SteamPipe><2059.628><189.9012><0~100, SteamPipe><2469.127><105.0573><0~100, SteamPipe><2597.562><162.6597><0~100, SteamPipe><2654.057><189.5861><0~100, SteamPipe><2766.384><228.3555><0~100, 
+FadePalette: 0, 0, 0, 0

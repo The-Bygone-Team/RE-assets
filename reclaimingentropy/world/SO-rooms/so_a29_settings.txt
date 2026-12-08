@@ -1,0 +1,13 @@
+Template: so_settingstemplate_inside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Palette: 535
+EffectColorA: 13
+Effects: SkyAndLightBloom-0-74.22919-94.84444, Desaturation-0.3093297-60-60, 
+PlacedObjects: DangleFruit><517.7992><584.527><0~0~2~3, DangleFruit><556.6981><552.7103><0~0~2~3, DangleFruit><594.7712><546.75><0~0~2~3, LanternOnStick><533.343><502.0314><22.76666~-141.1844, CustomDecal><89.30635><411.0243><-46.24478~253.4376~240.6313~250.5917~235.6511~8.537506~377.7844~-182.8448~0~0.1648102~0~scavmark bigsun~1~0.2474631~0.5463986~0.2474631~0.2216034~0.2474631~0.5~0.2474631, CustomDecal><581.1191><369.0364><-2.134399~101.1854~558.6532~113.9917~541.5782~-1.422974~-404.8198~-125.2167~0~0.1338773~0~scav wedges2~0.8711953~0.2319973~0.268003~0.2319973~0~0.2319973~0.5927993~0.2319973, LightSource><558.9498><549.8867><0.2266753~Environment~65.4541~-405.1354~-268.0219~-214.3443~1~1~None~0~0, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 3, 0.5026608
+WetTerrain: OFF

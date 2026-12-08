@@ -1,0 +1,6 @@
+Template: WD_SettingsTemplate_inside
+BkgDroneVolume: 0.1066689
+EffectColorB: 2
+PlacedObjects: PuffBall><140.8988><604.8441><0~0~2~3, PuffBall><227.766><588.2963><0~0~2~3, PuffBall><415.5666><589.2194><0~0~2~3, PuffBall><701.846><544.1764><0~0~2~3, PuffBall><356.9119><594.2513><0~0~2~3, PuffBall><322.2064><595.5495><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><SO_WAT-Splashes.ogg><725.4975><414.2907><0.3221356><1><171.7486><589.246><-58.83347><-72.3512><0><1, 
+FadePalette: 553, 0.6031929

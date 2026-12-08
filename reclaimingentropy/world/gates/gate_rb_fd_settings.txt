@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: Thunder
+CeilingDrips: 0
+RainIntensity: 1
+RumbleIntensity: 0.09279865
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 2.027556E-06
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.4949278
+Palette: 33
+EffectColorA: 12
+EffectColorB: 6
+Effects: DayNight-1-20-20, Fog-0.2629302-30-30, Coldness-1-40-40, SilenceWater-0.378929-50-50, ElectricDeath-0.3402627-313.9906-122.6083, 
+PlacedObjects: LightFixture><769.7665><503.0357><RedLight~17.32051~-10~57, LightFixture><-17.96831><287.9661><RedLight~17.32051~-10~5, NoSpearStickZone><479.2211><247.9914><156.5208~173.2802, 
+AmbientSounds: SPOT><AM_ENV-LightWind.ogg><721.2078><514.7689><0.5><1><66.17041><185.6168><-48.16158><-67.37097><0><0.2159988, OMNI><AM_ENV-WallHum.ogg><706.8075><424.6105><0.3608007><1, OMNI><SO_SFX-ColdNight.ogg><446.4505><512.7743><0.1752041><1.000001, OMNI><AM_ENV-WinterHum.ogg><761.7527><401.602><0.4458671><1, SPOT><AM_IND-SuperStructure.ogg><785.8369><379.8661><0.5><1><884.9182><190.8714><-134.248><67.09467><0><0.1927988, 
+FadePalette: 35, 0.2474637
+WetTerrain: OFF

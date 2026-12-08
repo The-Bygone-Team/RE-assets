@@ -1,0 +1,16 @@
+Template: gm_settingstemplate_underground
+CeilingDrips: 0.5746716
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0.001649913
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+BkgDroneVolume: 0.1530682
+Palette: 543
+EffectColorB: 18
+Effects: Flies-0.1847826-29.24893-54.15, Contrast-0.007733055-20-20, 
+PlacedObjects: ScavengerTreasury><297.885><103.05><-320.9959~169.0708, DangleFruit><664.253><528.45><0~0~2~3, DangleFruit><696.8838><514.6627><0~0~2~3, LanternOnStick><207.0527><307.7172><-43~-249, LanternOnStick><126.1763><240.0945><12~-185, LanternOnStick><582.3538><397.8635><-13~-244, CustomDecal><122.2366><295.2127><-66~215~568~405~595~119~-279.1344~-3.760406~0~0.05434782~0~zgwmarks - a01~0.5~0.386662~0.5~0~0.314402~0~0.113338~0, CustomDecal><28><38><6~75~565~129~577~0~782.0824~-9.267761~0~0.09782609~0~scav wedges2~0.3943954~0.317063~0.3943954~0.317063~0.1546644~0.317063~0~0.317063, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><552.149><299.6646><0.2602692><1.313043, OMNI><AM_IND-Warehouse02.ogg><582.3517><595.6343><0.3586957><1, 
+FadePalette: 46, 0.433707

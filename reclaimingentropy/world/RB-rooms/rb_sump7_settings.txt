@@ -1,0 +1,6 @@
+Template: RB_SettingsTemplate_underground
+DangerType: Rain
+RainIntensity: 0
+BkgDroneVolume: 0.1066689
+PlacedObjects: CustomDecal><-53.91266><1.190605><-140.1573~711.6167~1179.045~713.7511~875.9635~-132.3312~731.3791~-104.5844~0~1~0~rust1~0.5~1~0.5~1~0.5~1~0.5~1, DataPearl><155.6113><566.5846><0~0~0~0~Misc~0, DayNightSettings><226.9942><268.8537><5~8.660254~575~544, 
+AmbientSounds: SPOT><Basic Mech.ogg><713.3621><442.4786><0.3685356><1><294.0787><425.3401><-35.35534><-35.35534><0.162398><0.1927988, 

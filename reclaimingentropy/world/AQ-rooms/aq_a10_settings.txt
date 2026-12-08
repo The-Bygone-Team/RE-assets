@@ -1,0 +1,17 @@
+Template: NONE
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.4794613
+Grime: 0.206137
+Palette: 15
+EffectColorA: 6
+EffectColorB: 18
+Effects: DayNight-1-20-20, 
+PlacedObjects: EEGhostSpot><557.4109><367.898><, DeadSeedCob><884.1408><318.8177><, DeadSeedCob><804.2011><266.9096><, FirecrackerPlant><307.3738><214.6343><0~0~2~3, FirecrackerPlant><343.0098><215.4973><0~0~2~3, FirecrackerPlant><414.8609><190.9599><0~0~2~3, GooieDuck><295.6326><397.5111><0~0~2~3, GooieDuck><386.8702><501.7472><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544,
+AmbientSounds: SPOT><AM_ENV-LightWind.ogg><720.7552><515.4113><0.5><1><122.4219><243.5707><191.5999><111.205><0><1, SPOT><AM_ENV-Outside.ogg><806.5952><473.1798><0.5><1><120.041><245.4496><292.627><-11.87723><0><1, SPOT><AM_ENV-Woods.ogg><709.5189><373.1671><0.5><1><125.4147><248.5983><186.6197><-12.58868><0><1, OMNI><AM_ENV-LushNight.ogg><694.5905><502.2854><0.2757356><1, OMNI><AM_ENV-SubTerr.ogg><707.1599><447.3691><0.1752047><0.8051228, OMNI><SO_WAT-LilDrips.ogg><739.3467><517.9586><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><737.9736><503.3082><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><722.8119><459.819><0.5><1, 
+FadePalette: 8, 0.2010642

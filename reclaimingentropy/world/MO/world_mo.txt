@@ -1,0 +1,196 @@
+ROOMS
+GATE_GM_MO : DISCONNECTED, MO_GW3, DISCONNECTED : GATE
+GATE_RB_MO : MO_MU1, DISCONNECTED : GATE
+GATE_WT_MO : DISCONNECTED, MO_HI1, MO_S3 : GATE
+MO_S1 : MO_SCSH7 : SHELTER
+MO_S10 : MO_MU2 : SHELTER
+MO_S12 : MO_MLC1 : SHELTER
+MO_S13 : MO_MU11 : SHELTER
+MO_S2 : MO_FLSHELTER : SHELTER
+MO_S3 : GATE_WT_MO : SHELTER
+MO_S4 : MO_RUBBLE1 : SHELTER
+MO_S5 : MO_SCBRIDGETOWN : SHELTER
+MO_S6 : MO_SCENTRANCE1 : SHELTER
+MO_S7 : MO_PEAK3 : SHELTER
+MO_S8 : MO_GW3 : SHELTER
+MO_S9 : MO_MU10 : SHELTER
+MO_CORE : MO_RUBBLE3, MO_MU10
+MO_FLSHELTER : MO_FL01, MO_S2
+MO_MU1 : MO_MU2, GATE_RB_MO
+MO_MU2 : MO_MU3, MO_MU1, MO_S10
+MO_MU6 : MO_MC3, MO_MU7, MO_MU4
+MO_MU8 : MO_MU13, MO_MU11, MO_MU7
+MO_MT2 : MO_MT3, MO_MT1, MO_MU11
+MO_MU11 : MO_MT2, MO_S13, MO_MU12, MO_MU8
+MO_MU12 : MO_RUBBLE3, MO_MU11
+MO_MU13 : MO_MLC1, MO_MT3, MO_MU9, MO_MU8
+MO_MU3 : MO_MU4, MO_MU2
+MO_MU4 : MO_MU6, MO_MU5, MO_MU3
+MO_MU5 : MO_MT4, MO_MU4
+MO_MU7 : MO_MU6, MO_MU8
+MO_MT1 : MO_MLCMC1, MO_RUBBLE3, MO_MT2
+MO_MU10 : MO_S9, MO_CORE, MO_SCEND2
+MO_MU9 : MO_MU13, MO_SCEND2 : SWARMROOM
+MO_MT3 : MO_MU13, MO_MT4, MO_MT2
+MO_MT4 : MO_MB1, MO_MT3, MO_MU5
+MO_FL01 : MO_FLSHELTER, MO_MB2
+MO_MB1 : MO_ME4, MO_MT4, MO_MB2
+MO_MB2 : MO_FL01, MO_MB1
+MO_RUBBLE3 : MO_RUBBLE2, MO_SCEND1, MO_MT1, MO_CORE, MO_MU12
+MO_MC2 : MO_MC3, MO_MLCMC1
+MO_ME2 : MO_ME1, MO_ME3
+MO_MLC1 : MO_S12, MO_MLCMC1, MO_MU13
+MO_MLC2 : MO_ME4, MO_MC4
+MO_ASCENT2 : MO_ASCENT3, MO_ASCENT1
+MO_ASCENT3 : MO_PEAK1, MO_ASCENT2
+MO_ME1 : MO_AI, MO_ME2
+MO_MLCMC1 : MO_MC1, MO_MC2, MO_MT1, MO_MLC1
+MO_ASCENT1 : MO_ASCENT2, MO_RUBBLE1
+MO_MC3 : MO_MC2, MO_MC4, MO_MU6
+MO_ME3 : MO_ME2, MO_ME4
+MO_MC1 : MO_MLCMC1, MO_RUBBLE2
+MO_ME4 : MO_ME3, MO_MLC2, MO_MB1
+MO_MC4 : MO_MC3, MO_MLC2
+MO_RUBBLE1 : MO_ASCENT1, MO_SCEDGE2, MO_S4, DISCONNECTED, MO_RUBBLE2 : SWARMROOM
+MO_RUBBLE2 : MO_SCEDGE2, MO_RUBBLE1, DISCONNECTED, MO_SCEND1, MO_MC1, MO_RUBBLE3
+MO_AI : MO_PEAK4, DISCONNECTED, MO_ME1
+MO_PEAK2 : MO_PEAK1, MO_PEAK3
+MO_PEAK4 : MO_PEAK3, MO_AI, DISCONNECTED
+MO_PEAK1 : MO_PEAK2, MO_ASCENT3
+MO_PEAK3 : MO_PEAK2, MO_S7, MO_PEAK4
+MO_GW2 : MO_GW1, MO_SCBRIDGE2
+MO_SCENTRANCE1 : MO_SCWALL1, MO_S6, MO_SCBRIDGE1
+MO_SCHOUSE1 : MO_SCMARKET2, MO_SCHOUSE2
+MO_SCHOUSE2 : MO_SCHOUSE1, MO_SCEDGE2, MO_SCHOUSE3
+MO_SCHOUSE5 : MO_SCMAINWALL, MO_SCHOUSE4, MO_SCFLATWALL
+MO_SCHOUSE6 : MO_SCHOUSE4, MO_SCPIPES
+MO_SCHOUSE7 : MO_SCEND2, MO_SCCROSSOVER
+MO_SCSH1 : MO_SCBRIDGE4, MO_SCSH2
+MO_SCSH10 : MO_SCSH9, MO_SCSH11
+MO_SCSH11 : MO_SCSH10, MO_SCSH12, MO_SCSH14
+MO_SCSH13 : MO_SCBRIDGE3, MO_SCCROSSOVER, MO_SCSH12
+MO_SCSH14 : MO_SCBRIDGE3, MO_SCSH11
+MO_SCSH2 : MO_SCSH3, MO_SCSH5, MO_SCSH1, MO_SCSH6 : SWARMROOM
+MO_SCSH3 : MO_SCSH4, MO_SCSH2
+MO_SCSH4 : MO_SCBRIDGE1, MO_SCSH3, MO_SCSH5
+MO_SCSH5 : MO_SCSH4, MO_SCSH2, MO_SCSH6 : SWARMROOM
+MO_SCSH6 : MO_SCSH2, MO_SCSH5, MO_SCSH7
+MO_SCSTASH : MO_SCFLATWALL, MO_SCCROSSOVER
+MO_SCTOP1 : MO_SCTOP2, MO_SCTOP3, MO_SCWALL2
+MO_SCTOP2 : MO_SCTOP1
+MO_SCTOP4 : MO_SCTOP3, MO_SCTOP5
+MO_GW1 : MO_GW2, MO_SCBRIDGE2
+MO_SCEDGE1 : MO_SCTOP5, MO_SCTHRONE, MO_SCHALLWAY
+MO_SCENTRANCE2 : MO_SCFLATWALL, MO_SCBRIDGE3, MO_SCCROSSOVER
+MO_SCHOUSE4 : MO_SCHOUSE5, MO_SCFLATWALL, MO_SCHOUSE6
+MO_SCKARMAGARDEN : MO_SCSH7, MO_SCSH15
+MO_SCMARKET2 : MO_SCMARKET, MO_SCWALL1, MO_SCHOUSE1
+MO_SCPIPES : MO_SCHOUSE6, MO_SCEND2
+MO_SCPIPES2 : MO_SCHOUSE3, MO_SCBRIDGETOWN
+MO_SCSH12 : MO_SCSH11, MO_SCSH13
+MO_SCSH15 : MO_SCBRIDGETOWN, MO_SCKARMAGARDEN
+MO_SCSH8 : MO_SCSH9, MO_SCSH7
+MO_SCTOP3 : MO_SCTOP4, MO_SCTOP1
+MO_HI1 : GATE_WT_MO, MO_SCBRIDGE4
+MO_SCBRIDGE1 : MO_SCENTRANCE1, MO_SCSH4
+MO_SCBRIDGE3 : MO_SCENTRANCE2, MO_SCBRIDGE2, MO_SCSH13, MO_SCSH14
+MO_SCBRIDGETOWN : MO_SCPIPES2, MO_S5, MO_SCSH15
+MO_SCCROSSOVER : MO_SCSTASH, MO_SCENTRANCE2, MO_SCHOUSE7, MO_SCSH13
+MO_SCEND1 : MO_SCHOUSE3, MO_RUBBLE2, MO_RUBBLE3
+MO_SCEND2 : MO_SCPIPES, MO_SCHOUSE7, MO_MU10, MO_MU9
+MO_SCHALLWAY : MO_SCEDGE1, MO_SCTHRONE, MO_SCEDGE2
+MO_SCHOUSE3 : MO_SCHOUSE2, MO_SCPIPES2, MO_SCEND1
+MO_SCMARKET : MO_SCTHRONE, MO_SCWALL2, MO_SCMARKET2
+MO_SCSH7 : MO_SCSH6, MO_SCKARMAGARDEN, MO_S1, MO_SCSH8
+MO_SCSH9 : MO_SCSH10, MO_SCSH8
+MO_SCTOP5 : MO_SCTOP4, MO_SCEDGE1
+MO_SCWALL2 : MO_SCTOP1, MO_SCMARKET
+MO_GW3 : GATE_GM_MO, MO_SCBRIDGE2, MO_S8
+MO_SCBRIDGE2 : MO_GW2, MO_GW3, MO_SCBRIDGE3, MO_GW1
+MO_SCBRIDGE4 : MO_SCSH1, MO_HI1
+MO_SCEDGE2 : MO_SCHALLWAY, MO_SCHOUSE2, MO_RUBBLE1, MO_RUBBLE2
+MO_SCFLATWALL : MO_SCHOUSE5, MO_SCHOUSE4, MO_SCSTASH, MO_SCENTRANCE2
+MO_SCTHRONE : MO_SCEDGE1, MO_SCMARKET, MO_SCHALLWAY
+MO_SCMAINWALL : MO_SCHOUSE5
+MO_SCWALL1 : MO_SCMARKET2, MO_SCENTRANCE1
+END ROOMS
+
+CREATURES
+MO_ASCENT1 : 2-Centipede, 4-Centiwing
+MO_CORE : 2-Eggbug-{ignorecycle}
+MO_FL01 : 2-Centiwing, 3-BigNeedleWorm-3
+MO_FLSHELTER : 2-Eggbug, 3-Cicada-3
+MO_GW1 : 2-LanternMouse-{ignorecycle}-2, 3-JungleLeech-{ignorecycle}-3, 4-JungleLeech-{ignorecycle}-3
+MO_GW2 : 2-Centiwing-2
+MO_GW3 : 3-ScavengerElite-{ignorecycle}, 4-Scavenger-2, 5-Scavenger-2, 6-Scavenger, 7-LanternMouse-{ignorecycle}, 8-GreenLizard
+MO_MB1 : 3-BigNeedleWorm, 4-SmallNeedleWorm-3
+MO_MC2 : 3-BlackLizard-2
+MO_MC3 : 3-BigSpider-{ignorecycle}-2, 4-Snail, 5-Snail
+MO_MC4 : 2-Spider-{ignorecycle}-10, 3-SmallCentipede-3, 4-Centipede, 6-BigSpider-{ignorecycle}-2, 7-BigSpider-{ignorecycle}-3, 8-SpitterSpider-{ignorecycle}, 9-Spider-{ignorecycle}-10
+MO_ME4 : 3-Centiwing, 4-Centiwing-{ignorecycle}, 5-Centiwing
+MO_MLC2 : 2-Spider-{ignorecycle}-7
+MO_MLCMC1 : 4-BigSpider-{ignorecycle}-3, 5-MotherSpider-{ignorecycle}
+MO_MT2 : 3-Leech-{ignorecycle}-3
+MO_MT3 : 4-LanternMouse-{ignorecycle}-2, 5-Eggbug
+MO_MT4 : 3-Eggbug
+MO_MU10 : 7-TentaclePlant
+MO_MU12 : 2-Hazer, 4-Leech-{night}-10, 5-EelLizard
+MO_MU13 : 4-Centipede-{ignorecycle}, 5-Centipede-2
+MO_MU3 : 2-Centipede
+MO_MU5 : 2-SmallCentipede-3, 3-Centipede-{ignorecycle}, 4-BlueLizard
+MO_MU6 : 3-Centipede-2, 4-WhiteLizard, 5-DropBug-{ignorecycle}
+MO_MU7 : 2-PoleMimic, 3-SmallCentipede-{ignorecycle}-3, 4-Centipede
+MO_MU8 : 3-DropBug-{ignorecycle}
+MO_MU9 : 3-Centiwing-2, 4-PoleMimic-{Mean:10}
+MO_RUBBLE1 : 5-Spider-{ignorecycle}-3, 7-Centipede, 8-Eggbug, 9-BigNeedleWorm
+MO_RUBBLE2 : 6-PinkLizard-2, 7-SmallCentipede-3, 8-Centipede, 9-BigSpider-{ignorecycle}-2, 10-Centiwing, 11-BlueLizard, 13-Spider-{ignorecycle}-10
+MO_RUBBLE3 : 6-Centipede-{ignorecycle}, 7-SmallCentipede-3, 8-RedCentipede-{ignorecycle}, 9-Centipede, 11-BlackLizard-2
+MO_SCBRIDGE1 : 2-Centiwing, 3-ScavengerElite-{ignorecycle}, 4-Scavenger-3, 5-Scavenger-2
+MO_SCBRIDGE2 : 4-TentaclePlant, 5-ScavengerElite-{ignorecycle}, 6-Scavenger-2, 7-Scavenger-3
+MO_SCBRIDGE3 : 4-Scavenger-3, 5-Hazer-2, 6-Hazer
+MO_SCBRIDGE4 : 2-ScavengerElite-{ignorecycle}, 3-Scavenger-2, 4-Scavenger-3, 5-ScavengerElite-{ignorecycle}
+MO_SCBRIDGETOWN : 3-Scavenger-2, 4-ScavengerElite-{ignorecycle}, 5-Scavenger-3, 6-Scavenger-3, 7-Scavenger-3, 8-Scavenger-2, 9-Scavenger-3, 10-Scavenger-3, 11-Scavenger-3, 12-ScavengerElite-{ignorecycle}, 13-ScavengerElite-{ignorecycle}, 14-Scavenger-2
+MO_SCCROSSOVER : 4-Scavenger-2, 5-Scavenger-3
+MO_SCEDGE2 : 4-Scavenger-2, 5-BigNeedleWorm, 6-SmallNeedleWorm-2, 7-SmallCentipede-3
+MO_SCEND1 : 3-Spider-{ignorecycle}-3, 4-WhiteLizard, 6-DropBug-{ignorecycle}, 7-Scavenger-2, 8-LanternMouse-{ignorecycle}-3
+MO_SCEND2 : 4-CyanLizard, 6-AquaCenti-{ignorecycle}
+MO_SCENTRANCE1 : 3-ScavengerElite-{ignorecycle}, 4-Scavenger-3, 5-Scavenger-2
+MO_SCENTRANCE2 : 3-TentaclePlant, 4-Scavenger-3, 5-Scavenger-2, 6-ScavengerElite-{ignorecycle}
+MO_SCFLATWALL : 4-Scavenger-2, 5-ScavengerElite-{ignorecycle}
+MO_SCHALLWAY : 3-Scavenger-2, 4-Scavenger-3
+MO_SCHOUSE1 : 2-Scavenger-{ignorecycle}, 3-Scavenger-{ignorecycle}, 4-Scavenger-{ignorecycle}
+MO_SCHOUSE2 : 3-Scavenger-{ignorecycle}, 4-Scavenger-{ignorecycle}, 5-Scavenger-{ignorecycle}
+MO_SCHOUSE3 : 3-Scavenger-{ignorecycle}, 4-Scavenger-{ignorecycle}, 5-Scavenger-{ignorecycle}, 6-Scavenger-{ignorecycle}, 7-Scavenger-{ignorecycle}, 8-Hazer
+MO_SCHOUSE4 : 3-Scavenger-{ignorecycle}, 4-Scavenger-{ignorecycle}, 5-Scavenger-{ignorecycle}
+MO_SCHOUSE5 : 3-Scavenger-{ignorecycle}, 4-Scavenger-{ignorecycle}, 5-Scavenger-{ignorecycle}
+MO_SCHOUSE6 : 2-Scavenger-{ignorecycle}, 3-Scavenger-{ignorecycle}, 4-Scavenger-{ignorecycle}
+MO_SCHOUSE7 : 2-Scavenger-{ignorecycle}, 3-Scavenger-{ignorecycle}, 4-Scavenger-{ignorecycle}
+MO_SCMAINWALL : 1-Eggbug
+MO_SCMARKET : 3-Scavenger-3, 4-Scavenger-3
+MO_SCMARKET2 : 3-ScavengerElite-{ignorecycle}, 4-Scavenger-2, 5-Scavenger-3
+MO_SCPIPES : 2-ScavengerElite-{ignorecycle}, 3-Scavenger-2
+MO_SCPIPES2 : 2-Scavenger-2, 3-Leech-5
+MO_SCSH1 : 2-ScavengerElite-{ignorecycle}, 3-ScavengerElite-{ignorecycle}, 4-Scavenger-2, 5-Scavenger-3, 6-Scavenger-3
+MO_SCSH11 : 3-ScavengerElite-{ignorecycle}
+MO_SCSH12 : 2-Scavenger-3, 3-WhiteLizard
+MO_SCSH13 : 3-SmallCentipede-2, 4-Scavenger-3
+MO_SCSH14 : 2-Spider-{ignorecycle}-5, 3-Eggbug, 4-BigSpider-{night}
+MO_SCSH2 : 4-Scavenger-2, 5-Scavenger-3, 6-SmallCentipede-2
+MO_SCSH3 : 2-Scavenger-2
+MO_SCSH4 : 3-WhiteLizard, 4-Scavenger-3
+MO_SCSH5 : 3-ScavengerElite-{ignorecycle}, 4-Scavenger-2
+MO_SCSH6 : 3-Scavenger-3, 4-ScavengerElite, 5-Scavenger-2
+MO_SCSH7 : 4-Scavenger-3, 5-Scavenger-2, 6-Scavenger-2, 7-LanternMouse-{Seed:0,ignorecycle}-3
+MO_SCSH8 : 2-Scavenger-3, 3-ScavengerElite-{ignorecycle}
+MO_SCSH9 : 2-SmallCentipede, 3-Scavenger-2, 4-ScavengerElite-{ignorecycle}
+MO_SCSTASH : 2-Scavenger-3
+MO_SCTHRONE : 3-ScavengerElite-{ignorecycle}, 6-ScavengerElite-{ignorecycle}, 7-ScavengerElite-{ignorecycle}, 14-ScavengerElite-{ignorecycle}, 17-ScavengerElite-{ignorecycle}, 18-Leech-{ignorecycle}-10
+MO_SCTOP1 : 3-Scavenger-2
+MO_SCTOP3 : 2-ScavengerElite-{ignorecycle}, 3-Scavenger-2, 4-Scavenger-3, 5-ScavengerElite-{ignorecycle}
+MO_SCTOP4 : 2-Scavenger-3
+MO_SCTOP5 : 2-Scavenger-3
+MO_SCWALL1 : 2-Scavenger-2, 3-Centiwing, 4-Scavenger-3
+MO_SCWALL2 : 2-ScavengerElite-{ignorecycle}
+OFFSCREEN : 0-Scavenger-15, 0-ScavengerElite-10, 0-MirosBird-3, 0-Vulture-5, 0-KingVulture, 0-MirosVulture-{night}
+
+END CREATURES

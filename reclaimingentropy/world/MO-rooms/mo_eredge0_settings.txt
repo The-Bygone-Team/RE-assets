@@ -1,0 +1,8 @@
+Template: NONE
+DangerType: None
+Grime: 0.3066691
+Palette: 43
+EffectColorA: 6
+EffectColorB: 6
+Effects: DayNight-1-20-20, Darkness-0.5026608-32.13437-86.2052, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><727.0817><499.8411><0.5><1, OMNI><AM_WIN-SubWnd.ogg><723.3776><414.0924><0.3066685><1, 

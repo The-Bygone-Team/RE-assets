@@ -1,0 +1,5 @@
+Template: PY_SettingsTemplate_canal
+BkgDroneVolume: 0
+PlacedObjects: Mushroom><281.9081><322.42><0~0~2~3, Mushroom><876.9978><370.5176><0~0~2~3, Stowaway><768.7964><542.7891><4.268799~-131.2239, CustomDecal><25.89105><-53.27869><-221.975~769.9563~984.8167~763.5532~1068.057~-0.7114583~143.7146~343.6344~0~1~0~blackrust1~0.5~1~0.5~1~0.5~1~0.5~1, 
+FadePalette: 34, 0.603193
+MorePalette0: 8, 0.5026603

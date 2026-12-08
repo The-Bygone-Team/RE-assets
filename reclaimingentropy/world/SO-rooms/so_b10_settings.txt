@@ -1,0 +1,12 @@
+Template: SO_SettingsTemplate_inside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+Effects: HeatWave-0.1314651-639.8782-508.9698, DirtyWater-1-30-30, MurkyWater-1-271.3031-141.8177, WaterDepth-0.03866577-555.2542-525.3729, 
+PlacedObjects: DangleFruit><573.1775><1396.743><0~0~2~3, DangleFruit><602.4537><1372.173><0~0~2~3, InsectGroup><471.4579><1059.947><21.34375~231.6198~0~0~GrassHopper~0.5, InsectGroup><483.7161><1045.474><4.268799~283.5563~0~0~StandardFly~1, LightSource><463.093><1284.334><0.2189424~Environment~-222.6865~-331.1437~-217.5083~-194.4235~1~1~None~0~0, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 11, 0.5026607, 0.5026608
+WetTerrain: OFF

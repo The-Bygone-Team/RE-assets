@@ -1,0 +1,14 @@
+Template: SO_SettingsTemplate_UGinside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+EffectColorA: 2
+Effects: DayNight-1-30-30, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 11, 0.4021288
+WetTerrain: OFF
+MorePalette0: 9, 0.4098623

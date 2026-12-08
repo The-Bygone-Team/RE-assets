@@ -1,0 +1,3 @@
+base : withstanding factory
+withstanding factory : 1 : but who are they standing with?
+

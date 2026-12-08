@@ -1,0 +1,20 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.3093298
+BkgDroneVolume: 0
+Palette: 35
+EffectColorA: 21
+EffectColorB: 21
+Effects: RockFlea-0.6956522-20-20, DayNight-1-19-68, 
+PlacedObjects: CustomDecal><52.9397><99.93677><-99~465~1015~576~923~-55~261.8167~236.2042~0.0326087~1~0~blackrust1~1~1~1~1~1~1~1~1, LanternOnStick><770.4736><451.1942><0~-32.33124, LanternOnStick><640.9537><433.3193><1.422974~-35.17712, LanternOnStick><210.9121><393.698><1.422913~-42.29169, LanternOnStick><170.4286><165.521><7.114594~-27.35103, DayNightSettings><-198.9136><-53.63498><5~8.660254~10~33, 
+AmbientSounds: SPOT><SO_NAT-LilDrips.ogg><520.3281><525.4341><0.1507131><1><724.2927><495.6279><-172.3553><-74.35535><0><0.4804349, OMNI><SO_WAT-DripTap.ogg><843.4291><594.8893><0.1030698><1, OMNI><AM_IND-Fabrik01.ogg><723.972><314.4396><0.1056041><1, OMNI><AM_IND-Fabrik02.ogg><723.5248><239.0428><0.1056034><1, OMNI><AM_WIN-SubWnd.ogg><559.9744><411.366><0.4226671><1, 
+FadePalette: 0, 0
+WetTerrain: OFF

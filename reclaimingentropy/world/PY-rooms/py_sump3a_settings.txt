@@ -1,0 +1,8 @@
+Template: PY_SettingsTemplate_canal
+Clouds: 0.912523
+BkgDroneVolume: 0
+Effects: WaterLights-1-50-50, 
+PlacedObjects: WaterNut><108.3566><253.9447><0~0~2~3, WaterNut><135.1224><242.2656><0~0~2~3, LillyPuck><1488.083><160.4607><0~0~2~3, 
+AmbientSounds: SPOT><SO_WAT-Splashes.ogg><702.9033><352.5858><0.5><1><530.346><82.91913><-28.95221><308.9905><0><0.4866618, SPOT><SO_WAT-Splashes.ogg><337.2901><266.7617><0.5><0.7772827><1747.089><31.53352><64.24878><268.4374><0><0.3706639, 
+FadePalette: 34, 0.7037252, 1
+MorePalette0: 8, 0.5026603, 0.5026603

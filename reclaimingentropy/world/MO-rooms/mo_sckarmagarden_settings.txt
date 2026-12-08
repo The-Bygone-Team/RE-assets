@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.3066691
+Palette: 35
+EffectColorA: 6
+EffectColorB: 6
+Effects: DayNight-1-20-20, 
+PlacedObjects: KarmaFlower><306.3347><158.9281><-294.5438~244.0302~5~7, KarmaFlower><395.3586><123.0122><-239.05~182.8448~5~7, KarmaFlower><727.9918><196.1276><80.3949~200.6312~5~7, KarmaFlower><400.6526><265.6872><-152.252~276.7573~5~7, KarmaFlower><479.9862><163.4416><0~256.125~5~7, KarmaFlower><624.4924><153.9468><202.054~83.2406~5~7, KarmaFlower><619.7811><309.2079><91.77808~8.537476~5~7, KarmaFlower><531.567><173.4083><0~0~5~7, KarmaFlower><448.327><159.094><0~0~5~7, KarmaFlower><681.1259><139.8674><132.3313~-10.66666~5~7, KarmaFlower><569.3596><176.8937><0~0~5~7, KarmaFlower><350.8912><128.8563><7.82605~448.2188~5~7, DayNightSettings><-204.1285><-49.09113><5~8.660254~10~33, KarmaFlowerPatch><273.8329><137.3306><-1.422913~80.08887~0.4936483~0~0~0.25~0.5, KarmaFlowerPatch><537.1066><169.0928><0~100~0.5~0~0~0.25~0.5, KarmaFlowerPatch><721.1647><144.2977><-9.960388~142.6667~0.5~172.8845~-76.79999~0.25~0.5, KarmaFlowerPatch><391.4823><134.3244><0.7114258~75.11111~0.5~0~0~0.25~0.5, 
+AmbientSounds: OMNI><AM_WIN-SubWnd.ogg><744.4517><491.598><0.4768><1, OMNI><AM_IND-Fabrik01.ogg><747.9533><403.5608><0.1520034><1, OMNI><AM_IND-Fabrik02.ogg><750.643><317.4511><0.1520034><1, 
+WetTerrain: OFF

@@ -1,0 +1,16 @@
+Template: NONE
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.6727922
+Grime: 0.7834691
+Palette: 576
+EffectColorA: 4
+EffectColorB: 6
+Effects: DayNight-1-20-20, RockFlea-0.1933309-195.0583-92.60835, 
+PlacedObjects: LightSource><208.6968><569.8215><0.1261437~Environment~-188.5365~-110.5916~50~-34.34537~1~1~None~0~0, LightBeam><147.2006><44.63293><45.53336~550.8271~85.53336~552.25~111.8573~-4.268753~442.527~374.9385~0.554665~0~0~1~None~0~0, CustomDecal><-27.96004><-51.27925><25.61249~764.9761~806.9521~762.8417~759.9958~0~0~0~0~1~0~rust2~1~1~0~1~1~1~0~1, CustomDecal><22.34195><0.04330826><-36.99585~229.2479~710.1937~240.6312~698.8104~-14.22917~-73.99167~263.951~0.03866643~1~0~dirtywaterline~1~1~1~1~1~1~1~1, DayNightSettings><226.9942><268.8537><5~8.660254~575~544, 
+AmbientSounds: OMNI><AM_SUB-CaveTone.ogg><746.6344><250.1732><0.5><1, SPOT><AM_ENV-LightWind.ogg><732.0852><520.9146><0.5><1><207.506><612.6292><-24.68347><-144.92><0><0.1695988, SPOT><SO_WAT-Splashes.ogg><728.8013><412.6066><0.3221356><1><544.2993><48.27635><-35.35534><-35.35534><0><0.1695994, 

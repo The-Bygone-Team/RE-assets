@@ -1,0 +1,12 @@
+Template: RB_SettingsTemplate_underground
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0
+Grime: 0.5050725
+BkgDroneVolume: 0
+Palette: 576
+Effects: DayNight-0-513.7521-27.11458, 
+PlacedObjects: CustomDecal><134.9943><-10.7223><17.78647~559.3646~700.9447~584.2656~375.8083~-44.11042~0~0~0~1~0~rust3~0.5~1~0.5~1~0.5~1~0.5~1, 
+AmbientSounds: OMNI><AM_WIN-SubWnd.ogg><750.155><488.7561><0.3298685><1, 
+FadePalette: 45, 0.5026608

@@ -1,0 +1,23 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.1855976
+Grime: 0.2448034
+BkgDroneVolume: 0
+Palette: 3
+EffectColorA: 10
+EffectColorB: 13
+Effects: SkyBloom-1-20-20, AboveCloudsView-1-30-30, DayNight-1-40-40, SkyDandelions-1-483.2781-94.82188, HeatWave-0.1005325-176.6396-126.1261, 
+PlacedObjects: DandelionPatch><544.2743><402.0091><0~100, DandelionPatch><535.7353><1042.742><1.422913~114.9406, DandelionPatch><868.0358><961.8852><0~100, DandelionPatch><205.4552><1850.382><0~100, DandelionPatch><666.2841><1903.242><44.82184~198.8927, DandelionPatch><634.8516><2316.888><80.39478~114.2292, HangingPearls><179.8907><2181.876><, HangingPearls><185.0276><1737.175><, HangingPearls><977.5615><1956.743><, HangingPearls><229.4113><1738.467><, HangingPearls><769.1116><1770.469><, HangingPearls><865.1342><2344.173><, HangingPearls><614.6166><1762.104><, HangingPearls><886.5757><1992.968><, CustomDecal><215.2352><409.6955><4.980225~131.7781~76.28439~155.2562~69.16983~-8.537537~-335.8083~-32.72711~0.3247963~1~0~whitetag~0.2912025~0.3402627~0.1520041~0.3402627~0~0.3402627~0.5463995~0.3402627, DeadTokenStalk><215.7602><1001.479><12.09479~-57.2323, DeadTokenStalk><263.0496><1052.001><-4.268677~-110.5917, DeadTokenStalk><285.4545><1008.607><-14.94061~-68.61563, KarmaFlower><817.9973><955.2388><0~0~5~7, DangleFruit><407.5257><2117.16><0~0~2~3, DangleFruit><229.1252><2116.629><0~0~2~3, DangleFruit><601.3807><2177.553><0~0~2~3, DangleFruit><445.0421><2188.637><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, RedToken><169.2118><2343.349><35.57291~-65.05835~-32.72708~-338.6542~0~WD~~0~0~1~0~0~0~1~0, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><750.9009><493.2397><0.5><1, OMNI><AM_WIN-NiceWnd.ogg><721.2455><522.5868><0.5><1, OMNI><AM_WIN-MedWind.ogg><476.9691><499.9654><0.337602><1, OMNI><AM_ENV-Outside.ogg><727.6984><472.1943><0.5><1, 
+FadePalette: 14, 0, 0.1082654, 0.1546649
+WetTerrain: OFF
+BackgroundOffset: -3041.325,200
+BackgroundType: atc_si_saint

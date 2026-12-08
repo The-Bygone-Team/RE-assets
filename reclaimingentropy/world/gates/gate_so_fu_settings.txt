@@ -1,0 +1,19 @@
+Template: NONE
+CeilingDrips: 0.5954596
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.5413271
+Grime: 0.3221356
+BkgDroneVolume: 0
+Palette: 8
+EffectColorA: 6
+EffectColorB: 11
+Effects: SilenceWater-0.5026608-30-30, HeatWave-0.1778644-303.8719-32.09479, Flies-0.08506576-94.07086-98.33958, FireFlies-0.1005322-69.92084-115.4542, Contrast-0.0154671-390.8281-101.976, DayNight-1-20-20, 
+PlacedObjects: LightSource><543.9625><626.2523><0.03334576~Environment~179.2875~-724.5802~-275.8479~-276.2412~1~1~None~0~0, LightSource><779.5017><256.9712><1~EffectColor2~25.61237~161.8969~50~86.60254~0~0~None~0~0, LightSource><782.7189><254.9397><0.2808068~EffectColor2~32.01544~70.11877~50~86.60254~0~1~None~0~0, NoSpearStickZone><473.6332><250.9572><153.675~223.7937, CustomDecal><729.3231><145.4457><-6.403137~185.1375~151.6989~178.0229~148.1418~6.403137~-480.2344~-113.1219~0.2938637~1~0~whitefs~0.5~1~0.7474644~1~0~1~0.2138705~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, WaterGateData><474.6282><504.9428><-17.39063~-268.0219~False~False~Hiddn~Hiddn, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><699.5984><504.3879><0.6056048><1, SPOT><SO_WAT-Splashes.ogg><423.1416><118.6263><0.5><0.8190408><559.7759><179.9691><-146.3428><-9.031403><0><1, OMNI><SO_WAT-LilDrips.ogg><718.6057><461.1959><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><719.0915><451.3129><0.5><1, OMNI><SO_IND-HeatDuct.ogg><725.4956><392.0858><0.206137><1, 
+FadePalette: 11, 0.5050725

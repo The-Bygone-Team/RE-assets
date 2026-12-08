@@ -1,0 +1,8 @@
+Template: WD_SettingsTemplate_inside
+DangerType: None
+BkgDroneVolume: 0
+Palette: 14
+EffectColorB: 13
+Effects: WaterDepth-0.2087975-60-60, 
+PlacedObjects: Vine><415.1266><244.3176><-208.9583~40.97778, Vine><128.3117><178.5958><320.1667~53.77777, LanternOnStick><612.1183><466.4265><-4.958374~-73.51112, LanternOnStick><319.2131><183.7184><18.41663~-146.7552, WormgrassRect><526.9634><405.3558><18^2, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 3, 0.5004529

@@ -1,0 +1,18 @@
+Template: mo_settingstemplate_citadel
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.3093298
+Grime: 0.3066688
+EffectColorA: 21
+EffectColorB: 21
+Effects: Darkness-0.2087975-20-20, Fog-0.3093298-27.8656-91.18542, Coldness-0.3043478-292-51, DayNight-1-290-120, 
+PlacedObjects: LightSource><1118.528><983.448><0.1413043~White~-1279~-289~-904~315.6025~1~0~None~0~0, LightSource><1114.906><400.6245><0.2065217~White~-660~-365~-876~-170.3975~1~0~None~0~0, DayNightSettings><-203.6192><82.33942><5~8.660254~3~33, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><852.0611><644.3157><0.5054122><1, OMNI><AM_ENV-CityTone.ogg><674.1331><643.0877><0.3058087><1, SPOT><AM_WIN-StrongWnd2.ogg><855.8026><530.218><0.3026713><1><1122.803><1086.218><-488.3553><-269.3553><0><1, SPOT><AM_WIN-SubWnd.ogg><730.1186><492.8831><0.3530685><1><312.9696><608.5942><-121.4418><-190.3775><0><0.154133, SPOT><AM_WIN-SubWnd.ogg><729.7368><493.33><0.3530685><1><284.1295><1193.93><-223.8918><-146.2887><0><0.1541324, 
+WetTerrain: OFF

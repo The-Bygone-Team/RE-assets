@@ -1,0 +1,17 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.300566
+BkgDroneVolume: 0
+Palette: 35
+Effects: DayNight-1-20-20, 
+PlacedObjects: ReliableSpear><544.0928><1151.124><, LanternOnStick><621.5219><1191.271><0~-28.0625, LanternOnStick><450.121><932.3398><0~-33.04269, LanternOnStick><469.6228><290.5146><0.7114258~-28.06248, LanternOnStick><164.717><234.1695><0~-32.33124, DayNightSettings><-199.5211><53.69888><5~8.660254~10~33, 
+AmbientSounds: SPOT><SO_NAT-LilDrips.ogg><380.8311><513.924><0.1572014><1><432.6967><870.307><-120.3553><-29.35535><0><0.5239132, SPOT><SO_NAT-LilDrips.ogg><367.4586><382.8391><0.1553106><1><96.41907><484.1432><-163.3553><-34.35535><0><0.5239132, OMNI><AM_WIN-SubWnd.ogg><865.6996><642.2628><0.424944><1, OMNI><AM_IND-Fabrik01.ogg><678.5834><535.1812><0.1520041><1, OMNI><AM_IND-Fabrik02.ogg><868.6135><535.3569><0.1520041><1, 
+WetTerrain: OFF

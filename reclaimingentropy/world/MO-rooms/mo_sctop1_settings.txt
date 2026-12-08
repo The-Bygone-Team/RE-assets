@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 8.099999E-05
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3066691
+Palette: 5
+EffectColorA: 21
+EffectColorB: 21
+Effects: Coldness-0.3015964-20-20, Darkness-0.703725-21.46252-83.35937, 
+PlacedObjects: LanternOnStick><439.3424><229.6642><0.1697998~-31.47498, LanternOnStick><265.3438><210.0772><1.118774~-35.15833, 
+AmbientSounds: SPOT><AM_ENV-NatWind.ogg><871.6792><513.937><0.2717391><1><755.6792><591.9371><-90.35535><-200.3553><0><1, SPOT><AM_WIN-StrongWnd2.ogg><879.8585><395.168><0.3586957><1><-126.1415><91.168><336.6447><39.64465><0><0.7413045, OMNI><AM_IND-Fabrik01.ogg><497.7057><636.92><0.1056054><1, OMNI><AM_IND-Fabrik02.ogg><490.3975><556.5264><0.1056048><1, 
+WetTerrain: OFF

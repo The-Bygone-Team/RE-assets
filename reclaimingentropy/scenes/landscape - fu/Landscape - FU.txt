@@ -1,0 +1,12 @@
+fu_landscape - 1 : 7
+fu_landscape - 2 : 8 
+fu_landscape - 3 : 9 
+fu_landscape - 4 : 10
+
+
+blurMin : -0.1
+blurMax : 0.4
+idleDepths : 7
+idleDepths : 8
+idleDepths : 9
+idleDepths : 10

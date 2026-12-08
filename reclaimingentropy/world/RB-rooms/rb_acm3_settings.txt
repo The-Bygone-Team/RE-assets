@@ -1,0 +1,17 @@
+Template: RB_SettingsTemplate_lunadeep
+DangerType: Thunder
+RainIntensity: 0
+RumbleIntensity: 0.007732889
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Palette: 45
+EffectColorA: 18
+EffectColorB: 6
+Effects: ElectricDeath-0.02319983-20-20, BrokenZeroG-0.01546644-270.4729-82.64791, RockFlea-0.3015959-338.0615-151.6594, SilenceWater-0.433061-836.7937-330.2354, WaterDepth-0.03093305-35.69165-121.0667, 
+PlacedObjects: LightFixture><418.2653><859.932><RedLight~17.32051~-10~0, LightFixture><710.1643><425.9175><RedLight~17.32051~-10~50, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><738.0602><488.1916><0.5><1><368.5789><412.7937><-145.6314><-63.10223><0><0.2391981, OMNI><SO_WAT-MoreDrips.ogg><771.9443><272.3231><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><738.4816><463.286><0.5><1, OMNI><MSC-StructureStrain.ogg><727.7869><233.1728><0.4072013><0.1, OMNI><MSC-UnrelentingBreakage.ogg><776.8641><200.7599><0.1984027><0.3457665, OMNI><MSC-HeavyCreaking.ogg><753.2662><323.2846><0.07467187><0.5128053, OMNI><AM_IND-SuperStructure.ogg><467.5317><425.7932><0.0978712><1, OMNI><AM_WIN-SubWnd.ogg><497.984><532.6539><0.159737><1, OMNI><AM_ENV-SubTerr.ogg><264.9805><422.8932><0.2448027><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_85 - ascent<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>1029.456<tB>456.4686<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>469.3569<tB>559.4141<tA>handlePos<tB>-159.8606<tB>-202.548, 
+FadePalette: 35, 0.3093297

@@ -1,0 +1,17 @@
+Template: NONE
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.2397308
+Grime: 0.182937
+BkgDroneVolume: 0.06026956
+Palette: 5
+EffectColorB: 6
+Effects: SkyBloom-1-20-20, DayNight-1-323.1208-123.9125, Moth-0.1778646-66.99585-86.91667, 
+PlacedObjects: LightFixture><170.166><2575.13><RedLight~-195.4056~24.86145~20, LightFixture><928.8418><604.6572><RedLight~17.32051~-10~25, ReliableSpear><902.8432><2036.12><, ReliableSpear><902.0369><1871.218><, ReliableSpear><906.7668><1867.013><, ReliableSpear><431.3806><1707.94><, ReliableSpear><443.6331><1696.572><, ReliableSpear><650.2654><1696.998><, ClimbableRope><533.2251><2575.257><-2.134399^-262.5281, DayNightSettings><226.9942><268.8537><5~8.660254~532~544, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><765.8307><491.3725><0.2216027><1, OMNI><AM_SUB-BlankState.ogg><706.9344><264.7975><0.2448027><1, OMNI><AM_WIN-NiceWnd.ogg><554.1705><374.9464><0.3608014><1, OMNI><MSC-StructureStrain.ogg><102.7051><32.69302><0.1288041><0.5128053, 
+FadePalette: 40, 0.1029439, 0.06186577, 0.0386661, 0

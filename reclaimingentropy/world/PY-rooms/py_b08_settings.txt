@@ -1,0 +1,12 @@
+Template: PY_SettingsTemplate_underground
+DangerType: None
+CeilingDrips: 1
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.9047894
+Grime: 0.0978712
+Palette: 550
+Effects: DayNight-1-335.1761-26.40312, Ant-0.2242641-209.999-84.78229, WaterLights-1-680.2333-416.2823, WaterDepth-0.03093222-663.1583-531.5386, 
+PlacedObjects: CustomDecal><-199.9979><4.851466><-10.67189~1492.798~1354.775~1499.913~1359.755~0~0~0~0~1~1~blackrust1~1~1~1~1~1~1~1~1, Mushroom><556.3049><1092.231><0~0~2~3, Mushroom><527.6768><1083.761><0~0~2~3, Mushroom><121.0491><1227.704><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~549~549, 
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><738.3265><440.6763><0.2989356><1, OMNI><AM_WIN-SubWnd.ogg><311.9652><472.6662><0.2989356><0.9304004, OMNI><MSC-WetConduits.ogg><316.3146><171.7903><0><1, OMNI><SO_WAT-RainishDrips.ogg><321.0098><419.6832><0.5><1, OMNI><SO_WAT-Splashes.ogg><175.0229><304.81><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><601.5591><526.2399><0.5><1.000001, OMNI><SO_WAT-MoreDrips.ogg><445.5251><576.3307><0.5><1, OMNI><SO_WAT-LilDrips.ogg><120.461><496.047><0.5><1, SPOT><SO_WAT-OpenFlow.ogg><561.0031><273.5617><0.5><1><115.3958><1405.556><-96.54077><-151.3231><0><0.4325289, 
+FadePalette: 2, 0, 0

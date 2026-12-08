@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Grime: 1
+BkgDroneVolume: 0
+Palette: 576
+EffectColorB: 6
+PlacedObjects: CustomDecal><118.5858><194.4361><-253.2792~419.2073~121.8177~517.3885~634.0676~83.24063~0~0~0~1~0~rust1~0.5~1~0.5~1~0.5~1~0.5~1, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><747.2087><515.8126><0.314402><1, OMNI><AM_ENV-WindGrass.ogg><726.0049><415.4989><0.8634624><1, 
+FadePalette: 10, 0.5026607

@@ -1,0 +1,6 @@
+Template: PY_SettingsTemplate_underground
+BkgDroneVolume: 0
+EffectColorB: 6
+Effects: WaterDepth-0.03866627-20-20, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~549~549, CustomDecal><393.956><11.10157><-335.8084~709.4823~533.0406~708.7709~480.3927~-12.09479~0~0~0~1~0~blackrust1~0.5~1~0.5~1~0.5~1~0.5~1, 
+FadePalette: 8, 0

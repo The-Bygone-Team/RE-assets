@@ -1,0 +1,61 @@
+albinos: true
+overseersSpawnChance: 0
+overseersMin: 0
+overseersMax: 0
+earlyCycleChance: 0.0
+earlyCycleFloodChance: 0.0
+playerGuideOverseerSpawnChance: 0.0
+pupSpawnChance: 0.2
+Room Setting Templates: beach, subway, underwater, depths, shallow
+Subregion: Aquifer Tunnels
+Subregion: Melting Depths
+Subregion: Farflung Beach
+Room_Attr: AQ_DEPTHS3B: AquaCenti-Forbidden,SpitterSpider-Forbidden,JungleLeech-Like,FireBug-Forbidden,KingVulture-Forbidden,SpitLizard-Forbidden,JetFish-Forbidden,Centipede-Forbidden,Scavenger-Forbidden,EelLizard-Forbidden,SmallCentipede-Forbidden,BigEel-Forbidden,BlackLizard-Forbidden,Salamander-Forbidden,
+Room_Attr: AQ_DEPTHS3A: FireBug-Forbidden,SpitLizard-Forbidden,EelLizard-Avoid,KingVulture-Forbidden,JetFish-Forbidden,JungleLeech-Like,Centipede-Forbidden,SmallCentipede-Forbidden,BigEel-Forbidden,Salamander-Forbidden,Scavenger-Forbidden,AquaCenti-Forbidden,
+Room_Attr: AQ_DEPTHS2C: JungleLeech-Forbidden,SpitLizard-Forbidden,EelLizard-Forbidden,KingVulture-Forbidden,JetFish-Forbidden,Centipede-Forbidden,SmallCentipede-Forbidden,Scavenger-Forbidden,AquaCenti-Forbidden,Salamander-Forbidden,BigEel-Forbidden,BlackLizard-Forbidden,
+Room_Attr: AQ_DEPTHS2B: JungleLeech-Forbidden,SpitLizard-Forbidden,EelLizard-Forbidden,KingVulture-Forbidden,JetFish-Forbidden,Centipede-Forbidden,SmallCentipede-Forbidden,Scavenger-Forbidden,AquaCenti-Forbidden,Salamander-Forbidden,BigEel-Forbidden,BlackLizard-Forbidden,
+Room_Attr: AQ_DEPTHS1B: JungleLeech-Forbidden,SpitLizard-Forbidden,EelLizard-Forbidden,KingVulture-Forbidden,JetFish-Forbidden,Centipede-Forbidden,SmallCentipede-Forbidden,Scavenger-Forbidden,AquaCenti-Forbidden,Salamander-Forbidden,BigEel-Forbidden,BlackLizard-Forbidden,
+Room_Attr: AQ_DEPTHS3C: FireBug-Forbidden,SpitLizard-Forbidden,EelLizard-Forbidden,KingVulture-Forbidden,JetFish-Forbidden,Centipede-Forbidden,SmallCentipede-Forbidden,Scavenger-Forbidden,AquaCenti-Forbidden,Salamander-Forbidden,BigEel-Forbidden,BlackLizard-Forbidden,
+Room_Attr: AQ_S1: BigEel-Forbidden,KingVulture-Forbidden,
+Room_Attr: GATE_AQ_PY: BigEel-Forbidden,KingVulture-Forbidden,
+Room_Attr: AQ_S2: BigEel-Forbidden,KingVulture-Forbidden,
+Room_Attr: AQ_DEPTHS1C: FireBug-Avoid,SpitLizard-Forbidden,EelLizard-Forbidden,KingVulture-Forbidden,JetFish-Forbidden,SpitterSpider-Forbidden,Centipede-Forbidden,SmallCentipede-Forbidden,Scavenger-Forbidden,AquaCenti-Forbidden,Salamander-Forbidden,BigEel-Forbidden,BlackLizard-Forbidden,
+Room_Attr: AQ_G03: BigEel-Forbidden,KingVulture-Forbidden,Scavenger-Forbidden,
+Room_Attr: AQ_BEACH1: EelLizard-Forbidden,KingVulture-Forbidden,BigEel-Forbidden,Salamander-Forbidden,Scavenger-Avoid,
+Room_Attr: AQ_J01: BigEel-Forbidden,JetFish-Forbidden,
+Room_Attr: AQ_GOR01: EelLizard-Forbidden,KingVulture-Forbidden,BigEel-Forbidden,Salamander-Forbidden,Scavenger-Forbidden,
+Room_Attr: AQ_S06: BigEel-Forbidden,KingVulture-Forbidden,
+Room_Attr: AQ_UP1: BigEel-Forbidden,KingVulture-Forbidden,
+Room_Attr: AQ_UP2: BigEel-Forbidden,
+Room_Attr: AQ_UP3: BigEel-Forbidden,KingVulture-Forbidden,Scavenger-Avoid,
+Room_Attr: AQ_H02: BigEel-Forbidden,KingVulture-Avoid,Scavenger-Like,
+Room_Attr: AQ_E04: BigEel-Forbidden,KingVulture-Forbidden,Scavenger-Avoid,
+Room_Attr: AQ_C06: FireBug-Forbidden,SpitLizard-Forbidden,EelLizard-Forbidden,KingVulture-Forbidden,JetFish-Forbidden,Centipede-Forbidden,SmallCentipede-Forbidden,BigEel-Forbidden,Salamander-Forbidden,Scavenger-Forbidden,AquaCenti-Forbidden,
+Room_Attr: AQ_DEPTHS1A: SpitLizard-Forbidden,EelLizard-Forbidden,KingVulture-Forbidden,JetFish-Forbidden,Centipede-Forbidden,SmallCentipede-Forbidden,BigEel-Forbidden,Salamander-Forbidden,Scavenger-Forbidden,AquaCenti-Forbidden,
+Room_Attr: AQ_C11: AquaCenti-Forbidden,Scavenger-Forbidden,SpitLizard-Forbidden,KingVulture-Forbidden,Centipede-Forbidden,SmallCentipede-Forbidden,BigEel-Forbidden,BlackLizard-Forbidden,
+Room_Attr: AQ_DEPTHSTUNNEL1: FireBug-Forbidden,SpitLizard-Forbidden,KingVulture-Forbidden,AquaCenti-Forbidden,Scavenger-Forbidden,Centipede-Forbidden,SmallCentipede-Forbidden,BigEel-Forbidden,BlackLizard-Forbidden,
+Room_Attr: AQ_H03: BigEel-Forbidden,KingVulture-Forbidden,Scavenger-Forbidden,
+Room_Attr: AQ_A09: BigEel-Forbidden,KingVulture-Forbidden,Scavenger-Forbidden,
+Room_Attr: AQ_A04: BigEel-Forbidden,KingVulture-Forbidden,Scavenger-Forbidden,
+Room_Attr: AQ_A01: BigEel-Forbidden,KingVulture-Forbidden,Scavenger-Forbidden,
+Room_Attr: AQ_A11: BigEel-Forbidden,KingVulture-Forbidden,Scavenger-Forbidden,
+Room_Attr: AQ_A03: BigEel-Forbidden,KingVulture-Forbidden,Scavenger-Forbidden,
+Room_Attr: AQ_A12: BigEel-Forbidden,KingVulture-Forbidden,Scavenger-Forbidden,
+Room_Attr: AQ_B01: BigEel-Forbidden,KingVulture-Forbidden,Scavenger-Forbidden,
+Room_Attr: AQ_S07: BigEel-Forbidden,JetFish-Forbidden,KingVulture-Forbidden,
+Room_Attr: AQ_C01: FireBug-Forbidden,KingVulture-Forbidden,BigEel-Forbidden,Scavenger-Forbidden,
+Room_Attr: AQ_B02: FireBug-Forbidden,KingVulture-Forbidden,BigEel-Forbidden,Scavenger-Forbidden,
+Room_Attr: GATE_AQ_FU: BigEel-Forbidden,KingVulture-Forbidden,
+Room_Attr: AQ_S4: BigEel-Forbidden,KingVulture-Forbidden,
+Room_Attr: AQ_J02: BigEel-Stay,SpitterSpider-Forbidden,KingVulture-Forbidden,Scavenger-Forbidden,
+Room_Attr: AQ_S5: BigEel-Forbidden,KingVulture-Forbidden,
+Room_Attr: AQ_DEPTHSTUNNEL2: BigEel-Forbidden,KingVulture-Forbidden,JetFish-Avoid,Scavenger-Forbidden,
+Room_Attr: AQ_C07: BigEel-Forbidden,JetFish-Avoid,KingVulture-Forbidden,
+Room_Attr: GATE_AQ_WD: BigEel-Forbidden,KingVulture-Forbidden,
+Room_Attr: AQ_F03: BigEel-Forbidden,Scavenger-Avoid,
+Room_Attr: AQ_A10: BigEel-Forbidden,KingVulture-Forbidden,
+Room_Attr: AQ_S8: BigEel-Forbidden,KingVulture-Forbidden,
+Room_Attr: AQ_TOPSIDE: BigEel-Forbidden,Scavenger-Stay,
+Room_Attr: AQ_BEACH2: EelLizard-Forbidden,KingVulture-Forbidden,BigEel-Forbidden,Salamander-Forbidden,Scavenger-Avoid,
+Room_Attr: AQ_DEPTHS2A: BigEel-Forbidden,Scavenger-Forbidden,
+Room_Attr: AQ_BEACH3: BigEel-Forbidden,

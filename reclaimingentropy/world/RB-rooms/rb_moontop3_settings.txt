@@ -1,0 +1,19 @@
+Template: RB_SettingsTemplate_lunatop
+DangerType: Blizzard
+RainIntensity: 0.3015966
+RumbleIntensity: 0
+WaveSpeed: 0.4984532
+WaveLength: 0.9992266
+WaveAmplitude: 1.128402E-07
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+BkgDroneVolume: 0.1066692
+Palette: 4
+EffectColorA: 12
+EffectColorB: 6
+Effects: SilenceWater-0.7965239-20-20, DayNight-1-754.2645-494.5823, Dustpuffs-0.3789291-30-30, AboveCloudsView-1-737.9406-413.5156, 
+PlacedObjects: SnowSource><2289.632><204.1345><Radial~1038.729~458.575~50~86.60254~0.5978712~0, SnowSource><5324.958><215.4938><Radial~1038.729~458.575~50~86.60254~0.5978712~0, SnowSource><3590.772><228.4344><Radial~1038.729~458.575~50~86.60254~0.5978712~0, SnowSource><1219.031><220.9983><Radial~406.9542~265.7698~50~86.60254~0.358141~0, LanternOnStick><1188.591><329.1915><-39.84161~-232.251, LanternOnStick><1264.356><266.7665><4.268738~-151.1448, LanternOnStick><2011.551><292.0469><66.87714~-208.0615, LanternOnStick><2335.323><392.9495><-54.0708~-306.9542, LanternOnStick><3413.093><341.4647><36.28442~-216.599, LanternOnStick><4028.088><343.9768><-30.59274~-220.8677, LanternOnStick><3914.707><282.9282><51.93646~-168.9312, LanternOnStick><5511.458><339.7992><37.70728~-263.5552, LanternOnStick><410.6207><431.364><-72.56879~-311.9344, KarmaFlower><619.6097><414.7703><0~0~5~7, SeedCob><498.1467><534.1322><0~0~7~10, DeadSeedCob><466.8794><500.7757><, DeadSeedCob><688.5294><552.544><, SeedCob><5049.734><310.8952><0~0~7~10, DeadSeedCob><5158.21><231.2903><, DeadSeedCob><4799.874><319.0956><, DayNightSettings><226.9942><268.8537><5~8.660254~33~544, 
+AmbientSounds: OMNI><AM_ENV-WallHum.ogg><736.5246><428.3456><0.3453356><1, OMNI><AM_ENV-NatWind.ogg><755.2063><492.2398><0.5><1, OMNI><AM_WIN-NiceWnd.ogg><465.5283><443.3802><0.5><1, OMNI><AM_WIN-StrongWnd2.ogg><661.6147><284.9164><0.5><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_78 - obverse of the old wind<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>51.74991<tB>429.9359<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>395.15<tB>436.9869<tA>handlePos<tB>-89.42621<tB>-177.647, Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_78 - obverse of the old wind<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>381.7686<tB>462.5987<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>5789.181<tB>203.4696<tA>handlePos<tB>-80.88873<tB>-94.40637, 
+FadePalette: 40, 0.5026603, 0.502661, 0.5026603, 0.502661, 0.502661, 0.5026603
+BackgroundOffset: -50,2

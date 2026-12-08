@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0
+BkgDroneVolume: 0
+Palette: 45
+EffectColorA: 12
+EffectColorB: 6
+Effects: SilenceWater-0.5413271-252.6469-89.01146, HeatWave-0.2010642-20-20, RockFlea-0.3093295-781.3-456.875, BrokenZeroG-0.01546644-803.3552-367.9427, WaterLights-1-626.202-237.7458, 
+PlacedObjects: ZapCoil><370.3236><526.5958><218.576~48.53754, LightFixture><478.7676><549.9492><ZapCoilLight~17.32051~-10~70, LightFixture><209.255><230.6551><RedLight~17.32051~-10~0, LightFixture><772.4086><262.5479><RedLight~17.32051~-10~93, LightFixture><832.9665><588.8535><RedLight~17.32051~-10~81, BrokenShelterWaterLevel><502.4298><347.4313><, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><759.3886><487.6684><0.0978712><1, OMNI><AM_WIN-SubWnd.ogg><743.1721><493.7303><0.1752041><1, OMNI><AM_ENV-SubTerr.ogg><736.9723><446.0512><0.2680027><1, OMNI><MSC-StructureStrain.ogg><691.0352><235.448><0.4226671><0.1, OMNI><MSC-UnrelentingBreakage.ogg><721.3417><201.6829><0.206137><0.304009, OMNI><MSC-HeavyCreaking.ogg><751.9518><324.8966><0.08240476><0.5128065, SPOT><SO_WAT-Splashes.ogg><520.3445><539.0886><0.5><1><822.4772><444.4042><-97.96368><-74.4856><0><0.478929, 
+FadePalette: 35, 0.3093297

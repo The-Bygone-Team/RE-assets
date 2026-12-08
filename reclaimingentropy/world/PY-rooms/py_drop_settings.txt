@@ -1,0 +1,22 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 1
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 1
+WaveLength: 0.06427765
+WaveAmplitude: 0.06196627
+SecondWaveLength: 0.4354739
+SecondWaveAmplitude: 0.2474637
+Clouds: 0.7269251
+Grime: 0.2525363
+Palette: 582
+EffectColorA: 2
+EffectColorB: 0
+Effects: DayNight-1-20-20, Fog-1-64.86148-57.03542, LightRain-1-350.9073-95.49377, AboveCloudsView-1-7.233337-205.0187, Coldness-0.5026608-49.20938-96.87709, BorderPushBack-1-424.899-57.78645, WaterLights-1-601.3011-430.551, 
+PlacedObjects: SnowSource><418.8757><16526.09><Radial~1178.175~-1044.736~50~86.60254~0.6442705~0.1082651, PlacedWind><309.5726><855.8608><-252.5677~15970.97~44.98019~14566.56~89.09061~-4.268745~1~Creatures~Horizontal, PlacedWind><1260.804><1081.837><-244.7416~14590.03~44.98019~14566.56~89.09061~-4.268745~-1~Creatures~Horizontal, DeadTokenStalk><644.2208><463.7367><-20.63229~-88.53645, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, ReliableSpear><790.925><16308.94><, ReliableSpear><751.8247><16322.5><, RectanglePopupTrigger><289.6198><650.4263><15.33643~350.2354~Pipegrave~0~6~-1~1~True~True~0~1006.16^289.801, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><434.0229><386.4857><0.5><1, SPOT><AM_WIN-StrongWnd2.ogg><692.3649><201.7001><0.5><1><1365.424><16897.17><-923.2556><-4441.417><0><1, SPOT><AM_WIN-MedWind.ogg><378.6764><206.8482><0.5><1><1366.2><16903.74><-874.165><-5855.795><0><1, DIR><AM_ENV-NatWind.ogg><744.5188><412.3578><0.5><1><7.19818><1, SPOT><AM_IND-DeepHum.ogg><521.8874><559.3397><0.3608014><1><1354.313><16790.23><-162.7064><-111.4814><0><0.3783967, SPOT><AM_IND-Utility02.ogg><896.326><235.2884><0.2989356><0.805124><1134.684><16338.83><-241.6782><25.83008><0><0.6026611, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>splinters<eA>vol<eB>0.3<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>690.471<tB>429.4865<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>660.6096<tB>12852.34<tA>handlePos<tB>-655.0355<tB>369.4645, 
+FadePalette: 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.1082651, 0.2010637, 0.3015959, 0.4021281, 0.502661, 0.6031932, 0.7037247, 0.8042576, 0.9047898, 1
+BackgroundOffset: -1600,-386.661
+BackgroundType: atc_si_saint

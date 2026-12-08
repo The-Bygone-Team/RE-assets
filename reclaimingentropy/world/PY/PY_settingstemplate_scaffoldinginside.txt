@@ -1,0 +1,22 @@
+DangerType: None
+CeilingDrips: 0.2087976
+RainIntensity: 1
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.5026603
+Grime: 0.1056051
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 582
+EffectColorA: 4
+EffectColorB: 13
+Effects: LightRain-0-30-30, DayNight-1-20-20, Fog-0.3093302-457.5864-29.28854, 
+AmbientSounds: OMNI><SO_WAT-MoreDrips.ogg><714.8244><423.0355><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><729.9072><374.178><0.5><1, OMNI><AM_RAIN-QuietThunder.ogg><731.3466><257.0449><0.3066691><0.7076837, OMNI><AM_ENV-WallHum.ogg><669.6694><418.7086><0.2061363><1, OMNI><SO_NAT-LilDrips.ogg><321.7204><255.05><0.5><1, OMNI><SO_WAT-RainishDrips.ogg><330.0812><445.3932><0.8015963><1, 
+FadePalette: 3, -1

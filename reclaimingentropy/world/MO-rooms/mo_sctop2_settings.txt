@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: Blizzard
+CeilingDrips: 0
+RainIntensity: 0.5051177
+RumbleIntensity: 0
+WaveSpeed: 0.493111
+WaveLength: 0.8968368
+WaveAmplitude: 0.02524311
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.3068387
+Grime: 0.3066688
+EffectColorA: 21
+EffectColorB: 21
+Effects: Coldness-0.3094204-18-69, Fog-0.5026607-20-20, DayNight-1-291.1052-42.80624, 
+PlacedObjects: ScavengerOutpost><37.89261><44.1098><171~420~49~76~0.6190738~38~59, ScavengerTreasury><212.9227><245.6491><0~100, ScavengerTreasury><447.2657><222.1994><0~100, SnowSource><-30.55042><730.5131><Radial~369~-306~13.00001~-239.3975~1~1, SnowSource><689.5629><780.4293><Radial~414~-304~-442~-290.3975~0.8586956~1, SnowSource><1142.423><774.3509><Radial~-338~-172~-896~-159.3975~0.5326087~1, LightSource><634.5505><788.7634><0.5978264~Environment~611~-502~-654~-206.3975~1~0~None~0~0, LightSource><-43.09753><796.6205><0.4565217~Environment~582~-255~553~-205.3975~1~0~None~0~0, SnowSource><813.3363><161.0696><Radial~429~-118~50~86.60254~0.3043478~1, ScavengerTreasury><312.1165><253.1489><163~99, DayNightSettings><-81.30145><24.02402><5~8.660254~10~33, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><728.1398><486.3919><0.7010651><1, 
+WetTerrain: OFF

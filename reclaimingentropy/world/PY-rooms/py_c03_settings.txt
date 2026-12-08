@@ -1,0 +1,5 @@
+Template: PY_SettingsTemplate_underground
+EffectColorB: 9
+Effects: WaterLights-1-20-20, 
+PlacedObjects: DeadTokenStalk><709.5614><246.9249><24.90105~43.7948, DeadTokenStalk><743.9908><210.4295><22.76666~79.36771, DeadTokenStalk><799.0638><238.5018><-14.94063~47.35211, DeadTokenStalk><830.9113><240.2679><-16.36354~39.52603, DataPearl><645.2861><1048.671><0~0~0~0~Misc~0, LillyPuck><177.9299><613.3303><0~0~2~3, LillyPuck><255.8858><613.3922><0~0~2~3, LillyPuck><611.4519><607.5386><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~549~549, 
+FadePalette: 8, 0, 0, 0

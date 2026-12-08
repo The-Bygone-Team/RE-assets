@@ -1,13 +1,18 @@
 {
-  "id": "styxnstonez.motherscug",
-  "name": "The Mother",
+  "id": "reclaimingentropy",
+  "name": "Reclaiming Entropy",
   "version": "0.2.0",
   "authors": "StyxNStonez",
   "description": "A mod held together by duct tape, gorilla glue, hopes, and dreams. Would love to expand on this but I'd need proper coders to help with that.",
   "requirements": [
     "slime-cubed.slugbase",
+    "moreslugcats",
     "watcher",
     "moreslugcats",
+    "crs",
+    "regionkit",
+    "pom",
+    "floodwaters_utilities_mini",
     "magica.extendedslugbasefeatures",
     "magica.hookinglibrary",
     "rwremix",
@@ -16,8 +21,13 @@
   ],
   "requirements_names": [
     "SlugBase",
+    "More Slugcats Expansion",
     "The Watcher",
     "More Slugcats Expansion",
+    "Custom Regions Support",
+    "RegionKit",
+    "POM",
+    "Floodwaters Utilities Mini",
     "Extended Slugbase Features",
     "Hooking Library",
     "Rain World Remix",
@@ -25,6 +35,7 @@
     "Fisobs"
   ],
   "tags": [
+    "Regions",
     "Custom Slugcat",
     "Campaigns",
     "Downpour",

@@ -1,0 +1,16 @@
+Template: NONE
+DangerType: None
+RainIntensity: 1
+WaveAmplitude: 0.1469312
+SecondWaveAmplitude: 0.9821216
+Clouds: 0.502661
+Grime: 0.3066688
+Palette: 35
+EffectColorA: 18
+EffectColorB: 13
+Effects: LightRain-0.5026612-20-20, SilenceWater-1-327.3896-0, Fog-1-30-30, FireFlies-0.2087975-108.3-99.7625, RockFlea-0.1005322-98.37915-125.4146, DayNight-1-40-40, 
+PlacedObjects: ExitSymbolHidden><2409.014><985.1182><, CustomDecal><2477.305><1115.821><-27.74689~100.4739~101.1854~101.8969~106.1656~18.49789~337.9427~-83.2406~0~1~0~scavmark arrow~0.5~0.1159987~0.5~0.1159987~1~0.1159987~1~0.1159987, CustomDecal><905.9381><792.6405><-35.57288~90.51355~180.8688~107.5885~177.3115~49.09064~0~0~0~1~0~scavmark arrow~0.5~0~0.5~0~0.5~0~0.5~0.8893234, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, RectanglePopupTrigger><725.9199><596.4395><-327.5865~0.9093628~Matriarch's lung capacity has been temporarily extended%2but the abilities of your slugpups will also help with underwater navigation.~0~11.93141~-1~1~True~True~-1~548.6927^283.3979, RectanglePopupTrigger><2345.463><1028.035><577.3885~-325.65~It is highly recommended to continue right to the WIP tutorial area.~0~8.281372~-1~1~True~True~-1~919.3625^391.5396, 
+AmbientSounds: OMNI><AM_WAT-Sea01.ogg><733.1105><192.0848><0.5><1, OMNI><AM_WAT-Sea02.ogg><732.5441><175.0023><0.5><1, OMNI><AM_WAT-Sea03.ogg><509.5768><86.17966><0.5><1, OMNI><AM_WAT-Shoreline.ogg><765.2955><564.4765><0.5><1, OMNI><AM_WAT-Lakeside.ogg><492.688><292.8621><0.5><1, OMNI><AM_ENV-LightWind.ogg><759.1202><402.5361><0.5><1, OMNI><SO_WAT-OpenFlow.ogg><742.1006><490.8671><0.6082658><0.4014469, OMNI><AM_RAIN-QuietThunder.ogg><695.594><328.0065><0.5><1, 
+Triggers: Spot<tA>event<tB>RoomSpecificTextMessage<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>686.6752<tB>213.5682<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>1254.557<tB>1001.047<tA>handlePos<tB>-381.8356<tB>-60.9679, 
+FadePalette: 29, 0.5026608, 0.5050716, 0.5026608, 0.5026608
+WetTerrain: OFF

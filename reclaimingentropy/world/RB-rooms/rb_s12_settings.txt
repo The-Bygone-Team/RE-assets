@@ -1,0 +1,8 @@
+Template: RB_SettingsTemplate_lunadeep
+Clouds: 0.4456522
+BkgDroneVolume: 0
+Palette: 45
+Effects: BrokenZeroG-0-20-20, LightBurn-0.5026603-885.1729-401.3813, 
+PlacedObjects: SuperStructureFuses><292.2993><350.3211><210~76.24893, SuperStructureFuses><409.3798><90.46347><141.8062~57, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><124.9684><467.4144><0.5><0.6241649><18.72662><322.9249><275.5519><-73.06265><0><1, OMNI><SO_WAT-Splashes.ogg><708.048><412.5949><0.3376027><1, 
+FadePalette: 35, 0.5026608

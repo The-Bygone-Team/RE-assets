@@ -1,0 +1,19 @@
+Template: NONE
+CeilingDrips: 0.5181278
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.8970559
+Grime: 0.3813407
+BkgDroneVolume: 0
+Palette: 552
+EffectColorA: 6
+EffectColorB: 2
+Effects: WaterDepth-1-501.8157-465.5313, HeatWave-0.2087979-780.7073-341.0261, Contrast-0.02319966-20-20, DayNight-1-75.53336-74.82188, 
+PlacedObjects: NoSpearStickZone><477.1483><246.0155><118.8135~220.2365, DayNightSettings><532.185><318.1723><5~8.660254~543~559, LightSource><218.5561><199.6241><0.2112088~EffectColor2~283.8719~284.2677~-317.8239~162.7286~0~0~None~0~1, WaterGateData><467.7488><542.9297><-177.4687~-240.275~True~True~Brokn~Brokn, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><409.0621><415.361><0.5><0.6520039><858.4692><716.2443><-279.3856><-351.2429><0><1, SPOT><SO_WAT-Splashes.ogg><614.8453><341.2334><0.5><0.9860808><566.2318><138.4042><-35.35534><-35.35534><0><1, OMNI><AM_ENV-LushNight.ogg><721.771><507.3581><0.5><1, 
+FadePalette: 11, 0.5026608

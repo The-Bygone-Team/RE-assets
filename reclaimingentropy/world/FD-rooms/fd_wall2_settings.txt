@@ -1,0 +1,9 @@
+Template: fd_settingstemplate_subway2
+CeilingDrips: 0
+WaveSpeed: 0.3494027
+WaveLength: 0.9247013
+WaveAmplitude: 0.0005578564
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+PlacedObjects: SnowSource><2063.362><988.3833><Radial~-756.9917~-42.2222~-311.4209~155.5803~0.5050719~0, SnowSource><1267.614><758><Radial~-27.74686~40.26667~50~86.60254~1~0, 
+WetTerrain: OFF

@@ -1,0 +1,10 @@
+Template: WD_SettingsTemplate_inside
+Clouds: 0.703725
+BkgDroneVolume: 0.2072014
+Palette: 3
+EffectColorA: 10
+EffectColorB: 12
+Effects: LightBurn-0.2165308-60-60, 
+PlacedObjects: GooieDuck><3031.27><492.5577><0~0~2~3, GooieDuck><3128.584><448.1985><0~0~2~3, InsectGroup><3310.401><187.6698><-394.1479~342.6073~0~0~GrassHopper~0.3144027, Vine><3029.05><455.4042><200.6312~-37.3114, InsectGroup><2214.422><144.4823><-394.1479~342.6073~0~0~GrassHopper~0.3144027, GooieDuck><1889.163><470.0465><0~0~2~3, GooieDuck><1916.759><419.7782><0~0~2~3, PuffBall><241.6774><625.6122><0~0~2~3, PuffBall><295.5529><242.9782><0~0~2~3, PuffBall><354.0104><235.432><0~0~2~3, PuffBall><370.1884><626.534><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_47 - maze of soil<eA>vol<eB>0.3<eA>prio<eB>0.8093295<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>153.118<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>375.075<tB>434.8411<tA>fireChance<tB>1<tA>entrance<tB>1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>3029.809<tB>506.6742<tA>handlePos<tB>-70.2168<tB>-87.29175, Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_47 - maze of soil<eA>vol<eB>0.3<eA>prio<eB>0.8093302<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>153.1188<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>719.1919<tB>373.1392<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>3993.37<tB>491.6373<tA>handlePos<tB>-55.27612<tB>-70.92828, 
+FadePalette: 553, 0.7092506, 0.7014834, 0.7015172, 0.7092164

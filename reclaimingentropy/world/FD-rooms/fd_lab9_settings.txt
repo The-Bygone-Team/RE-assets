@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 8.999999E-05
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.5335935
+Palette: 27
+EffectColorA: 12
+EffectColorB: 12
+Effects: Bloom-0.4973395-20-20, BrokenZeroG-1-214.9792-102.5687, DayNight-1-30-95.42223, ElectricDeath-0.2165308-718.0198-466.875, SSSwarmers-0.01546644-310.3145-33.55555, 
+PlacedObjects: GravityDisruptor><476.3016><350.3013><, CoralStem><412.6696><401.3618><-104.5844~136.9958, CoralStem><551.8785><397.6507><120.2365~65.85001, CoralStem><495.6922><432.8311><-13.5177~163.3198, CoralStem><368.846><365.7297><-92.48959~28.85419, CoralStem><406.1288><335.5391><-177.8645~-104.1885, CoralStem><442.1196><254.5288><-9.248962~-98.4969, CoralStemWithNeurons><576.4948><332.8923><179.2876~48.06354, CoralStem><522.3609><283.4871><39.84167~-76.44165, WallMycelia><468.3602><341.2532><44.82184~292.0937, WallMycelia><110.576><168.2717><0~100, WallMycelia><873.7844><463.8724><-36.2843~94.30835, WallMycelia><723.0331><555.2294><0~100, LightFixture><30.00206><484.5201><RedLight~17.32051~-10~66, LightFixture><906.7034><289.3906><RedLight~17.32051~-10~58, LightFixture><470.4853><360.2813><DeepProcessing~17.32051~-10~78, SuperStructureFuses><145.9507><103.0567><19.36774~32.88541, SuperStructureFuses><657.6633><43.91003><104.7427~90.51352, ExitSymbolShelter><103.7107><644.2507><, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><724.625><486.2319><0.3298685><0.8468816, SPOT><SO_SFX-AlienScythe.ogg><738.316><204.5706><0.5><1><464.1702><346.7987><-77.33136><-57.41058><0><0.4634625, OMNI><SO_SFX-Celia.ogg><775.1896><156.4979><0.2448034><0.5267245, OMNI><AM_ENV-WinterHum.ogg><712.4001><405.5108><0.5><1, OMNI><MSC-StructureStrain.ogg><434.8433><177.1841><0.3608014><0.1369696, OMNI><MSC-UnrelentingBreakage.ogg><572.5361><100.572><0.2680027><0.1508906, SPOT><so_sfx-alphawaves.ogg><914.6406><544.5974><0.5><0.4988861><461.2073><344.6141><-35.35534><-35.35534><0><0.386131, SPOT><so_sfx-heartbeat1.ogg><543.7787><462.0511><0.5><0.6520033><463.1776><343.8855><-87.29175><-86.58035><0><0.4325289, SPOT><SO_SFX-Data1.ogg><757.1276><534.2551><0.5><1><150.7308><126.526><-35.35534><-35.35534><0><0.107733, SPOT><SO_SFX-Data2.ogg><880.4313><367.6365><0.5><1><702.3325><80.20515><-70.21674><-43.18138><0><0.1386672, OMNI><SO_IND-NoiseMech.ogg><147.2592><348.5634><0.2525363><0.6102445, 
+FadePalette: 37, 0
+WetTerrain: OFF

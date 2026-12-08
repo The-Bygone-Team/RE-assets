@@ -1,0 +1,17 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 5.605194E-45
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.3066688
+Palette: 35
+EffectColorA: 21
+EffectColorB: 21
+AmbientSounds: OMNI><AM_IND-Fabrik01.ogg><742.9238><247.9994><0.1056054><1, OMNI><AM_IND-Fabrik02.ogg><744.1467><167.498><0.1056041><1, OMNI><Deep Weird Wind.wav><739.0291><332.3817><0.2061363><1, OMNI><AM_WIN-SubWnd.ogg><738.5765><409.9413><0.3530691><1, 
+FadePalette: 0, 0
+WetTerrain: OFF

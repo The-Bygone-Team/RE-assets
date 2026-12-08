@@ -1,0 +1,19 @@
+Template: gm_settingstemplate_underground
+CeilingDrips: 1
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5006328
+WaveLength: 0.9996836
+WaveAmplitude: 3.920366E-05
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.9613336
+Grime: 0.4866393
+BkgDroneVolume: 0.2072011
+Palette: 543
+EffectColorA: 2
+EffectColorB: 18
+Effects: Flies-0.5652174-858.4854-431.101, HeatWave-0.3170634-796.9916-372.2511, Contrast-0.007733221-20-20, 
+PlacedObjects: Mushroom><320.1503><110.1319><-194~52~2~3, Mushroom><295><112><-303~139~2~3, LanternOnStick><440.6403><331.1672><53~-121, Vine><520.3177><330.0823><-91~126, DataPearl><385.2443><117.1563><0~0~0~0~Misc~0, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-CricketsWnd.ogg><708.3076><548.5546><0.3804348><0.8434783, 
+FadePalette: 46, 0.255197

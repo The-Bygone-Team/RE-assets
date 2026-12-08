@@ -1,0 +1,22 @@
+DangerType: None
+CeilingDrips: 0.5
+RainIntensity: 1
+RumbleIntensity: 1
+WaveSpeed: 0.75
+WaveLength: 0.5
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.5026607
+Grime: 0.206137
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 2
+EffectColorA: 10
+EffectColorB: 17
+Effects: DayNight-1-20-20, AboveCloudsView-1-30-30, FairyParticles-0.1082653-40-40, SkyDandelions-0.5026607-212.924-99.09062, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><730.3098><487.9119><0.5><1, OMNI><AM_ENV-LightWind.ogg><654.1354><311.2759><0.5><1, OMNI><AM_ENV-Outside.ogg><537.3053><386.0315><0.5><1, OMNI><AM_ENV-WindGrass.ogg><734.8151><412.4459><0.6005322><1, OMNI><AM_WIN_Hilltop.ogg><487.5032><189.3136><0.5><1, OMNI><AM_WIN-StrongWnd2.ogg><726.1201><98.68311><0.5><1, OMNI><AM_ENV-WallHum.ogg><469.8372><477.5497><0.206137><0.8051228, 
+FadePalette: 15, 0

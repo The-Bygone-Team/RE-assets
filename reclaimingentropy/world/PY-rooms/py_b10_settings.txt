@@ -1,0 +1,7 @@
+Clouds: 0.8506559
+Grime: 0.2680027
+EffectColorB: 13
+Effects: WaterLights-1-30-30, WaterDepth-0.03093288-40-40, 
+PlacedObjects: FlyLure><176.3525><491.5876><0~0~4~9, FlyLure><606.1521><566.7632><0~0~4~9, FlyLure><743.9941><1213.397><0~0~4~9, CustomDecal><-105.8375><60.32829><-36.28437~1169.084~1319.913~1494.932~1331.297~-7.114583~0~0~0~1~0~blackrust1~0.5~1~0.5~1~0.5~1~0.5~1, LillyPuck><527.3849><424.471><0~0~2~3, LillyPuck><250.63><419.9267><0~0~2~3, LillyPuck><284.8295><419.1811><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~549~549, 
+Triggers: RegionBump<tA>event<tB>MusicEvent<eA>songName<eB>pipegrave<eA>vol<eB>0.5010641<eA>prio<eB>0.817063<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>17<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>718.7365<tB>265.5006<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>, 
+FadePalette: 550, 0.5026608, 0.8042573

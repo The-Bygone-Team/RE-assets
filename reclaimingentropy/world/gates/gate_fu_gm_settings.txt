@@ -1,0 +1,20 @@
+Template: NONE
+CeilingDrips: 0.6727918
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.4948034
+WaveLength: 1
+SecondWaveLength: 1
+Clouds: 0.860323
+Grime: 0.3704681
+BkgDroneVolume: 0
+RandomItemDensity: 0.2158034
+RandomItemSpearChance: 0.1652003
+Palette: 543
+EffectColorB: 2
+Effects: Contrast-0.02126644-20-20, HeatWave-0.3247961-28.9328-89.22891, Flies-0.2629302-312.4489-121.7781, Fog-0.2010644-371.5-54.90103, DayNight-1-653.949-439.0886, 
+PlacedObjects: BlinkingFlower><165.2507><181.2187><, BlinkingFlower><171.3597><301.4921><, BlinkingFlower><105.6171><178.9972><, BlinkingFlower><214.1023><248.8523><, BlinkingFlower><786.464><185.2132><, BlinkingFlower><131.9879><287.5132><, BlinkingFlower><116.5972><208.2712><, BlinkingFlower><243.8172><324.5473><, BlinkingFlower><695.8979><303.2392><, BlinkingFlower><132.2827><258.0378><, BlinkingFlower><823.3884><286.3718><, DayNightSettings><226.9942><268.8537><5~8.660254~543~559, ExitSymbolShelter><913.6254><267.6846><, NoSpearStickZone><480.1482><260.0085><110.276~179.6833, WaterGateData><479.0133><522.8539><-99.91986~-176.9552~True~True~Hiddn~Hiddn, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><710.8284><503.8362><0.702997><1, OMNI><SO_WAT-MoreDrips.ogg><735.6076><504.5495><0.5><1, OMNI><SO_WAT-LilDrips.ogg><727.9608><517.2568><0.5><1, OMNI><SO_WAT-OpenFlow.ogg><673.7767><278.6677><0.3144027><0.6798441, OMNI><SO_WAT-ProperDrips.ogg><723.9329><459.6025><0.5><1, OMNI><SO_WAT-RainishDrips.ogg><725.071><447.1342><0.5><1, 
+FadePalette: 11, 0.8023237
+MorePalette0: 4, 0
+MorePalette1: 8, 0.09279865

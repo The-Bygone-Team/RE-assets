@@ -1,0 +1,9 @@
+Template: FD_SettingsTemplate_vents
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Effects: WaterDepth-1-40-40, 
+WetTerrain: OFF

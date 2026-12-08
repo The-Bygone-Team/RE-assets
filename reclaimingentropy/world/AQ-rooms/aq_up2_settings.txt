@@ -1,0 +1,12 @@
+Template: AQ_SettingsTemplate_subway
+RainIntensity: 1
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04738326
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Effects: FireFlies-0.4562613-222.0938-25.01978, SilenceWater-0-30-30, DayNight-1-327.4291-118.2604, Fog-1-368.6146-273.2791, WaterDepth-0.03093288-723.6323-421.974, 
+PlacedObjects: LightBeam><575.6049><182.5912><206.3229~539.4438~1058.097~544.424~1396.04~32.72705~-186.4021~-224.8208~0.1061355~0~0~1~None~0~0, SeedCob><1255.319><396.5408><0~0~7~10, DeadSeedCob><1379.864><370.6394><, DeadSeedCob><1642.644><346.8673><, DeadSeedCob><1242.711><323.7251><, Mushroom><172.5328><272.4312><-272.4886~-2.845856~2~3, Mushroom><250.8297><279.8826><0~0~2~3, Mushroom><315.9967><276.6215><0~0~2~3, Mushroom><398.2013><255.1277><0~0~2~3, Mushroom><273.4894><276.7928><0~0~2~3, Mushroom><288.9831><275.5085><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><711.268><515.0447><0.3066691><1, SPOT><AM_ENV-NatWind.ogg><656.1061><323.8166><0.5><1><1137.74><729.0355><72.78638><-380.4126><0><0.6722605, OMNI><AM_SUB-BlankState.ogg><799.9243><43.37218><0.1288034><1, OMNI><AM_SUB-CaveTone.ogg><756.4142><154.4854><0.2448027><1, OMNI><AM_WIN-SubWnd.ogg><454.2264><181.2424><0.2216027><1, 
+FadePalette: 15, 0.2010644, 0.1546651, 0.1082654

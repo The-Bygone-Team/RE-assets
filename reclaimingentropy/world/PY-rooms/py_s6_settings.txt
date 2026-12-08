@@ -1,0 +1,5 @@
+Template: PY_SettingsTemplate_underground
+BkgDroneVolume: 0
+EffectColorB: 6
+PlacedObjects: CustomDecal><409.0228><-52.25788><-363.5552~664.6604~585.6885~752.8812~522.3688~0~358.5751~335.0969~0~1~0~blackrust1~1~1~1~1~1~1~1~1, DayNightSettings><226.9942><268.8537><5~8.660254~549~549, 
+FadePalette: 8, 0

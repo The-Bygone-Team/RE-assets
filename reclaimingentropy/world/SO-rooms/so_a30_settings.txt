@@ -1,0 +1,15 @@
+Template: so_settingstemplate_uginside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+EffectColorA: 15
+EffectColorB: 6
+Effects: LightBurn-0-30-30, DayNight-1-42.1344-130.3111, 
+PlacedObjects: LightSource><294.2878><396.1946><0.1802753~Environment~430.4323~52.33228~50~86.60254~1~1~None~0~0, DangleFruit><162.0517><350.4907><0~0~2~3, DangleFruit><212.1458><316.4565><0~0~2~3, DangleFruit><185.9802><329.2624><0~0~2~3, DeadTokenStalk><611.634><441.8987><-59.76251~26.71979, DeadTokenStalk><679.0083><425.553><-67.58853~-19.52499, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><699.5984><504.3879><0.5><1, 
+FadePalette: 11, 0.603193
+WetTerrain: OFF

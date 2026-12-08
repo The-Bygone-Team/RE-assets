@@ -1,0 +1,12 @@
+Template: PY_SettingsTemplate_scaffoldingoutside
+CeilingDrips: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.6727925
+PlacedObjects: DeadSeedCob><177.3083><301.9018><, DeadSeedCob><306.9551><247.7358><, DeadSeedCob><1347.267><404.1239><, DeadSeedCob><1478.237><338.8887><, DeadSeedCob><1419.074><341.0617><, DandelionPatch><2075.755><170.9436><66.87709~173.2802, DandelionPatch><2658.45><576.3302><0~100, DandelionPatch><1090.339><554.5983><89.64371~132.7271, DandelionPatch><556.7349><423.9661><-73.9917~208.1417, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 2, 0.2551971, 0.2551971, 0.2551971
+WetTerrain: OFF

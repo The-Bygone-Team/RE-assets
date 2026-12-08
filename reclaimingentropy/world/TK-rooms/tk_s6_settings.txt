@@ -1,0 +1,16 @@
+Template: TK_SettingsTemplate_gutter
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.8042573
+Grime: 0.358141
+BkgDroneVolume: 0
+EffectColorB: 2
+Effects: HeatWave-0.1005329-585.7677-407.9031, 
+PlacedObjects: BlinkingFlower><598.4159><412.1856><, BlinkingFlower><388.9265><449.1119><, BlinkingFlower><393.2928><388.0295><, DayNightSettings><226.9942><268.8537><5~8.660254~552~552, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><320.336><433.0178><0.5><1, OMNI><SO_WAT-OpenFlow.ogg><796.2352><587.6638><0.4226678><0.5128053, 
+FadePalette: 11, 0.409863
+WetTerrain: OFF

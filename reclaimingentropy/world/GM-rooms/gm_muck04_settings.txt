@@ -1,0 +1,18 @@
+Template: gm_settingstemplate_underground
+CeilingDrips: 1
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.9673913
+Grime: 0.3804348
+BkgDroneVolume: 0
+Palette: 543
+EffectColorB: 18
+Effects: DirtyWater-1-54.18958-99.72292, SilenceWater-0.6304348-470.4323-506.0052, Flies-0.2173913-779.2844-342.4489, TinyDragonFly-0.1521739-251.4219-19.48646, FireFlies-0.1956522-601.499-374.5438, DayNight-1-753.7906-461.3812, Contrast-0.007733221-20-20, 
+PlacedObjects: LightSource><890.4421><411.3279><0.05415543~Environment~-552~61~50~86.60254~1~0~None~0~0, CustomDecal><475.4399><186.6908><-50~124~235~277~397~112~-449~-83~0~0.07608695~0~lc_entrymarksb~0.4916667~1~0.2934783~1~0.2619901~1~0.08695652~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><waterGurgleLOOP1.wav><800.1926><282.3041><0.2934783><1><539.1926><63.30412><-298.3553><4.644661><0><0.3717393, 
+FadePalette: 46, 0.304008

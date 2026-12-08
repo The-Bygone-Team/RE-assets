@@ -1,0 +1,9 @@
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Effects: SkyBloom-0-30-30, SkyAndLightBloom-1-40-40, 
+PlacedObjects: FlyLure><632.2899><84.75583><0~0~4~9, FlyLure><379.4075><74.50815><0~0~4~9, LanternOnStick><380.2172><197.3725><36.28433~-138.3386, LanternOnStick><512.2532><225.7927><-31.30414~-168.9312, CustomDecal><667.168><445.9139><0.7114258~100.4739~108.3~96.20526~90.51349~0.7114258~-418.3375~-30.5927~0~1~0~scavmark arrow~1~0.09279931~1~0.09279931~1~0.09279931~1~0.09279931, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+WetTerrain: OFF

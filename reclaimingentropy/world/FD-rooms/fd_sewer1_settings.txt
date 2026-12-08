@@ -1,0 +1,9 @@
+Template: fd_settingstemplate_aerie2
+DangerType: Blizzard
+WaveSpeed: 0.5008433
+WaveLength: 0.9995784
+WaveAmplitude: 4.407523E-10
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Effects: BrokenZeroG-0.1082654-28.61664-111.8222, 
+PlacedObjects: ReliableSpear><232.4183><324.8445><, ReliableSpear><165.9086><298.6906><, ReliableSpear><390.1823><270.5612><, 

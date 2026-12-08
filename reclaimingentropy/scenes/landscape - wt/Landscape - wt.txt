@@ -1,0 +1,7 @@
+WT_Landscape - 1 : 10
+WT_Landscape - 2 : 6
+WT_Landscape - 3 : 4
+WT_Landscape - 4 : 3
+WT_Landscape - 5 : 2
+
+

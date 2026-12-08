@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0.03
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3066688
+Palette: 43
+EffectColorA: 6
+EffectColorB: 6
+Effects: DayNight-1-0-0, Moth-0.5026608-5.059387-54.84445, FireFlies-0.5026607-26.40305-118.8445, Beetle-0.502661-272.5679-62.66669, 
+PlacedObjects: DayNightSettings><-203><-52><5~8.660254~10~33, LightBeam><93.87778><251.5643><94.62384~483.9503~399.2865~488.2188~609.1667~-101.0271~81.81778~111.699~0.206669~0~0~1~None~0~0, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><745.702><581.6011><0.5><1, 
+WetTerrain: OFF

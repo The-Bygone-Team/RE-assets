@@ -1,0 +1,86 @@
+ROOMS
+GATE_AQ_FU : FU_D02, DISCONNECTED, FU_S03 : GATE
+GATE_FU_GM : DISCONNECTED, FU_B10, DISCONNECTED : GATE
+GATE_FU_TK : DISCONNECTED, FU_GUTTER03 : GATE
+GATE_SO_FU : DISCONNECTED, FU_B02 : GATE
+FU_S01 : FU_A20 : SHELTER
+FU_S02 : FU_C01 : SHELTER
+FU_S03 : GATE_AQ_FU : SHELTER
+FU_S04 : FU_A08 : SHELTER
+FU_A02 : FU_A09, DISCONNECTED, FU_B03, FU_SHORTCUT
+FU_A08 : FU_B07, FU_B04, FU_S04
+FU_A09 : FU_A19, FU_A23, FU_A02
+FU_A11 : FU_A24 : SCAVTRADER
+FU_A16 : FU_B03, FU_A07, DISCONNECTED
+FU_A19 : FU_B04, FU_A09 : SWARMROOM
+FU_A20 : FU_SHORTCUT, FU_S01, FU_B03
+FU_A21 : FU_GUTTER05, FU_C01
+FU_A23 : FU_A09, FU_A22
+FU_A24 : FU_B07, FU_A11, FU_A07
+FU_Filters : FU_A25, FU_TOLL : SWARMROOM
+FU_GUTTER04a : FU_GUTTER03, FU_RIVisfuckingdeadsosad
+FU_GUTTER04b : FU_GUTTER03, FU_GUTTER05
+FU_SHORTCUT : FU_A02, FU_A20
+FU_A22 : FU_A23, FU_B02, FU_A26
+FU_B02 : DISCONNECTED, GATE_SO_FU, FU_A22, DISCONNECTED
+FU_B03 : FU_A02, FU_A16, FU_A20, FU_A05
+FU_B04 : FU_A19, FU_A08
+FU_B07 : FU_A08, FU_C04, FU_A24, FU_RIVisfuckingdeadsosad : SWARMROOM
+FU_B10 : GATE_FU_GM, FU_GUTTERJOINT
+FU_GUTTER05 : FU_GUTTER04b, FU_A21
+FU_A07 : FU_A24, FU_A16, DISCONNECTED
+FU_C01 : DISCONNECTED, FU_A21, FU_C04, FU_S02, FU_D01, FU_GUTTERJOINT
+FU_C04 : FU_B07, FU_C01, FU_A25
+FU_GUTTER02 : FU_GUTTER03, FU_GUTTERJOINT
+FU_RIVisfuckingdeadsosad : FU_B07, FU_GUTTER04a
+FU_TOLL : FU_Filters, FU_B06, FU_A05
+FU_A25 : FU_Filters, FU_C04, FU_GUTTERJOINT
+FU_D01 : DISCONNECTED, FU_C01, FU_A05
+FU_GUTTERJOINT : FU_GUTTER02, FU_A25, FU_B10, FU_C01
+FU_GUTTER03 : GATE_FU_TK, FU_GUTTER04b, FU_GUTTER04a, FU_GUTTER02
+FU_A26 : FU_A22, FU_B06, FU_C02
+FU_D02 : FU_D03, GATE_AQ_FU
+FU_DARK02 : FU_DARK03, FU_DARK01
+FU_DARK03 : FU_A05, FU_DARK02
+FU_DARK01 : FU_D03, FU_DARK02
+FU_A05 : FU_B03, FU_TOLL, FU_HEART, FU_D01, FU_DARK03 : SWARMROOM
+FU_B06 : FU_A26, FU_TOLL, FU_HEART, FU_D03
+FU_C02 : DISCONNECTED, FU_A26, DISCONNECTED, FU_D03
+FU_D03 : FU_B06, FU_C02, FU_HEART, FU_D02, FU_DARK01
+FU_HEART : FU_B06, FU_D03, FU_A05
+END ROOMS
+
+CREATURES
+FU_A02 : 4-Salamander, 4-EelLizard-{Night}, 5-JungleLeech-{IgnoreCycle}-7
+FU_A05 : 5-DropBug, 6-PoleMimic-{IgnoreCycle,10}
+FU_A07 : 3-JungleLeech-{IgnoreCycle}-8, 4-EelLizard-{IgnoreCycle}, 5-PoleMimic-{IgnoreCycle,12}
+FU_A08 : 3-Snail-2
+FU_A09 : 5-JungleLeech-{IgnoreCycle}-6
+FU_A16 : 3-JungleLeech-{IgnoreCycle}-9, 4-TentaclePlant-{IgnoreCycle}
+FU_A19 : 2-Centipede-{0.3}-2, 2-SmallCentipede-3
+FU_A21 : 2-PoleMimic-{IgnoreCycle,15}, 3-BlueLizard
+FU_A22 : 3-DropBug
+FU_A23 : 2-BlueLizard
+FU_A25 : 4-GreenLizard-{IgnoreCycle}
+FU_B06 : 5-JungleLeech-{IgnoreCycle}-4
+FU_B07 : 4-SmallCentipede-3, 4-Centipede-{0.2}-2, 5-SmallCentipede-4, 5-Centipede-{0.8}
+FU_C04 : 3-TentaclePlant-{IgnoreCycle}
+FU_D01 : 4-BigSpider-{IgnoreCycle}, 5-BlackLizard-{IgnoreCycle}, 7-BlackLizard-{IgnoreCycle}-2
+FU_D03 : 5-TentaclePlant-{IgnoreCycle}, 7-SmallCentipede-3
+FU_DARK01 : 3-TentaclePlant-{IgnoreCycle}, 4-BigSpider-{IgnoreCycle}
+FU_DARK03 : 3-MotherSpider-{IgnoreCycle}
+FU_Filters : 2-Snail-3, 5-JungleLeech-{IgnoreCycle}-8
+FU_GUTTER02 : 2-Eggbug
+FU_GUTTER03 : 4-Snail-2, 5-DropBug, 6-Snail-4
+FU_GUTTER04b : 2-MotherSpider-{IgnoreCycle}, 4-BigSpider-{IgnoreCycle}
+FU_GUTTERJOINT : 5-Snail-3, 6-JungleLeech-{IgnoreCycle}-13
+FU_RIVisfuckingdeadsosad : 3-Snail-4
+FU_TOLL : 3-Snail-2, 4-JungleLeech-{IgnoreCycle}-6, 6-Salamander, 6-EelLizard-{Night}, 7-Salamander, 7-EelLizard-{Night}, 9-JungleLeech-{IgnoreCycle}-7
+OFFSCREEN : 0-Scavenger-{Seed:11612}, 0-Scavenger-{Seed:6831}, 0-Scavenger-{Seed:8851}
+LINEAGE : FU_A19 : 4 : SmallCentipede-0.99, Centipede-{0.5}-0.4, Centipede-0.5, NONE-0
+LINEAGE : FU_B03 : 4 : PoleMimic-{14}-0.7, TentaclePlant-0
+LINEAGE : FU_B07 : 5 : NONE-0.4, RedCentipede-0.99, NONE-0
+LINEAGE : FU_C01 : 6 : NONE-0.3, PoleMimic-{19}-0
+LINEAGE : FU_C01 : 8 : NONE-0.8, PoleMimic-{23}-0.5, TentaclePlant-0
+
+END CREATURES

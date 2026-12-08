@@ -1,0 +1,14 @@
+Template: SO_SettingsTemplate_UGinside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.6727918
+BkgDroneVolume: 0
+Effects: DayNight-1-30-30, 
+PlacedObjects: CustomDecal><-199.6797><-54.1308><-7.826027~766.399~1352.641~767.1105~1349.795~0.7114583~354.3062~108.1416~0~1~0~rust1~0.5~1~0.5~1~0.5~1~0.5~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><699.7214><444.7964><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><705.4929><428.63><0.5><1, OMNI><SO_WAT-Splashes.ogg><677.5902><341.4854><0.5><1, 
+FadePalette: 11, 0.5026608
+WetTerrain: OFF

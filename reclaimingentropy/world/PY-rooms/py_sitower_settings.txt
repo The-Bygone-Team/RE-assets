@@ -1,0 +1,10 @@
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Effects: WaterLights-1-30-30, WaterDepth-0.03093288-40-40, 
+PlacedObjects: CustomDecal><656.8286><3309.612><4.268738~114.7031~71.3042~111.1458~66.32397~0.7114563~-353.5948~-123.1521~0.3325288~1~0~vulturewarning~0.6210719~0.2397302~0.6210719~0.2397302~0.6210719~0.2397302~0.6210719~0.2397302, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 3, 0.3015966, 0.2551971, 0.2087976, 0.1546649, 0.1082654
+WetTerrain: OFF

@@ -1,0 +1,15 @@
+Template: PY_SettingsTemplate_scaffoldingoutside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+Effects: Fog-0.2551968-30-30, LightRain-0.5026608-40-40, AboveCloudsView-1-351.6584-177.351, SkyDandelions-0.185598-50-50, 
+PlacedObjects: DataPearl><324.5709><175.8451><0~0~0~0~Misc~0, DataPearl><569.9168><141.1967><0~0~0~0~Misc~0, DataPearl><480.2461><278.8138><0~0~0~0~Misc~0, EEGhostSpot><848.9996><592.8368><, DandelionPatch><353.1719><170.318><32.72705~70.11874, DandelionPatch><655.433><235.4508><0~100, DeadTokenStalk><445.1812><319.0362><7.825989~-52.9635, DeadTokenStalk><496.672><342.8126><-14.22919~-75.01877, DeadTokenStalk><527.8787><277.2249><-24.18951~-43.7146, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_WIN-HowlingWnd.ogg><663.593><362.5457><0.3685349><1, OMNI><AM_WIN-MedWind.ogg><738.313><467.8731><0.5><1, 
+FadePalette: 2, 0.603193
+WetTerrain: OFF
+BackgroundOffset: -1100,-200
+BackgroundType: atc_si_saint

@@ -1,0 +1,16 @@
+Template: SO_SettingsTemplate_UGoutside
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.3170634
+Grime: 0.3530685
+BkgDroneVolume: 0.1066689
+Effects: WaterDepth-0.0850651-662.5261-562.9219, 
+PlacedObjects: LightSource><696.3528><718.0748><0.3349404~Environment~-494.4635~-470.5896~-291.5001~-212.9214~1~1~None~0~0, LightBeam><200.4538><369.799><291.6979~345.2156~902.2875~353.0417~455.4917~-24.18954~493.752~14.94067~0.05413288~0~0~1~None~0~0, CustomDecal><568.4581><79.87988><-53.35938~312.4886~494.6219~353.0417~402.8438~-14.94062~-409.8~34.86151~0.3015969~1~0~ghostgraffiti~0.3685349~0.09279898~0.7165302~0.2629302~0.04373832~0.7269247~0~0.5877268, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 11, 0.5026608
+WetTerrain: OFF

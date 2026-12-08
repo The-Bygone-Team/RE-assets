@@ -1,0 +1,2 @@
+Template: fd_settingstemplate_ms2
+PlacedObjects: BubbleGrass><446.5493><409.4455><0~0~1~1, 

@@ -1,0 +1,14 @@
+Template: fd_settingstemplate_aerie2
+DangerType: None
+CeilingDrips: 0
+WaveSpeed: 0.5005064
+WaveLength: 0.9997468
+WaveAmplitude: 1.719038E-06
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.1086956
+EffectColorA: 12
+EffectColorB: 16
+Effects: BrokenZeroG-0-59.28854-106.2222, 
+FadePalette: 33, -1
+WetTerrain: OFF

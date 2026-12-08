@@ -1,0 +1,7 @@
+Template: FU_SettingsTemplate_dark
+Palette: 10
+EffectColorA: 11
+Effects: HeatWave-0-30-30, VoidMelt-0.2087976-40-40, Bloom-0-50-50, FireFlies-0.4949274-20-20, 
+PlacedObjects: LightSource><804.0013><513.4321><1~EffectColor1~327.9824~159.0511~-199.7219~-174.5027~0~0~None~0~0, LightSource><813.4502><521.0976><0.1338766~EffectColor1~285.2949~178.9719~-22.56873~-152.4475~0~1~None~0~0, 
+AmbientSounds: OMNI><AM_SUB-MysticCave2.ogg><383.0889><268.0758><0.3530679><1, OMNI><Weird Deep Hole.wav><697.281><319.7799><0.1520041><1, 
+FadePalette: 10, 0

@@ -1,0 +1,11 @@
+Template: fd_settingstemplate_artery
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 5.605194E-45
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Palette: 12
+PlacedObjects: LightFixture><165.1822><71.6413><RedSubmersible~17.32051~-10~100, SteamPipe><150.9767><104.4486><-10~99, SteamPipe><169.5407><106.4678><14~69, 
+AmbientSounds: OMNI><MSC-WetConduits.ogg><168.9517><139.8636><0><1, OMNI><SO_SFX-Heartbeat1.ogg><374.2044><99.95285><0.1847826><0.7065217, OMNI><SO_SFX-Heartbeat2.ogg><544.9634><130.2699><0.1956522><0.6673913, OMNI><SO_SFX-DeepLake.ogg><480.1859><415.2646><0><1, OMNI><SO_SFX-LakeBottom.ogg><537.0497><568.962><0><1, OMNI><SO_IND-Boiler.ogg><559.1696><479.8169><0.3369565><0.9021739, 
+FadePalette: 33, 0.5031363
+MorePalette0: 45, 0

@@ -1,0 +1,4 @@
+Template: PY_SettingsTemplate_canal
+BkgDroneVolume: 0
+Palette: 8
+FadePalette: 34, 0.5050725

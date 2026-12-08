@@ -1,0 +1,16 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Palette: 29
+EffectColorA: 18
+EffectColorB: 21
+Effects: Ant-0.4289854-937.8666-437.0667, 
+PlacedObjects: LanternOnStick><412.5498><1192.932><-68.2666~-47.19995, LightFixture><343.0845><1291.399><RedLight~-290.4128~17.20001~27, Geyser><735.8667><305.9492><-41.59998~0.8000183~0.5, Stowaway><361.4667><501.8719><81.06665~-13.06671, 
+AmbientSounds: OMNI><AM_WIN-SubWnd.ogg><732.0508><528.5566><0.3066691><1, OMNI><Deep Weird Wind.wav><731.2659><428.9838><0.159737><1, 
+FadePalette: 45, 0.8086956, 0.921739
+WetTerrain: OFF

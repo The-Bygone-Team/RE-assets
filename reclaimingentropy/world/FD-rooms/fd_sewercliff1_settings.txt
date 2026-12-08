@@ -1,0 +1,8 @@
+Template: fd_settingstemplate_aerie
+WaveSpeed: 0.5005876
+WaveLength: 0.9997062
+WaveAmplitude: 1.008981E-08
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Effects: BrokenZeroG-0.3015953-355.1761-57.77777, 
+PlacedObjects: SnowSource><368.8206><2144.644><Radial~444.6614~-8.088928~50~86.60254~0.7067884~0, SnowSource><1398.682><2222.668><Radial~310.1958~11.11115~50~86.60254~0.7061416~0, 

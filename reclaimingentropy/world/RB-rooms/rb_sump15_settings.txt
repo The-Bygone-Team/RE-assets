@@ -1,0 +1,16 @@
+Template: RB_SettingsTemplate_underground
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.6805254
+Grime: 0.6056051
+Palette: 576
+EffectColorB: 6
+Effects: DayNight-1-20-20, SilenceWater-0.3247966-257.6667-123.9125, DirtyWater-0.6031929-308.1802-74.11043, MurkyWater-0.317063-30-30, RockFlea-0.2551971-0-0, 
+PlacedObjects: LightSource><500.6144><628.5216><0.1570766~White~3.557373~332.6469~-6.205261~-268.4152~1~1~None~0~0, CustomDecal><-199.4228><-55.71529><-9.248959~765.6876~1359.044~767.1105~1361.178~4.26875~71.14587~36.99583~0~1~1~rust1~0.6623982~1~0.1984038~1~0.8247966~1~0.5927992~1, ReliableSpear><475.7524><145.5795><, DayNightSettings><226.9942><268.8537><5~8.660254~575~544, ReliableSpear><505.7513><201.9472><, ReliableSpear><545.8204><200.6685><, ReliableSpear><508.9907><154.2244><, ReliableSpear><499.3365><179.7635><, 
+AmbientSounds: SPOT><SO_WAT-RunningWater.ogg><753.7567><431.527><0.5><0.7912024><484.591><571.1762><1.640442><-73.06268><0><0.3474638, SPOT><waterGurgleLOOP1.wav><696.1251><372.2845><0.5><1><488.1449><126.7679><-50.2959><-24.68349><0><0.1773323, 

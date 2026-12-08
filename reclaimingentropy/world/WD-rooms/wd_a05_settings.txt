@@ -1,0 +1,7 @@
+Template: WD_SettingsTemplate_inside
+BkgDroneVolume: 0.2072011
+EffectColorA: 12
+EffectColorB: 5
+PlacedObjects: PuffBall><362.2317><527.8372><0~0~2~3, PuffBall><356.8982><521.2156><0~0~2~3, PuffBall><308.6393><518.2293><0~0~2~3, PuffBall><613.8442><365.7924><0~0~2~3, PuffBall><294.664><128.6123><0~0~2~3, PuffBall><227.8927><168.7285><0~0~2~3, PuffBall><101.8689><447.5604><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><AM_ENV-WindGrass.ogg><557.4254><213.0088><0.5><1><864.5411><559.4254><-79.46582><-97.25226><0><0.2623981, SPOT><AM_ENV-WindGrass.ogg><704.1666><411.6042><0.5><1><69.31149><631.3813><-40.33556><-104.3668><0><0.362931, 
+FadePalette: 553, 0.7037252

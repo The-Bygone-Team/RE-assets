@@ -1,0 +1,5 @@
+Template: WD_SettingsTemplate_inside
+BkgDroneVolume: 0.1530682
+EffectColorB: 16
+PlacedObjects: Mushroom><461.0197><349.2297><0~0~2~3, Mushroom><486.9521><324.2254><0~0~2~3, PuffBall><626.6864><326.2858><0~0~2~3, PuffBall><722.9644><308.7937><0~0~2~3, PuffBall><776.5046><310.2051><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 553, 0.7578578

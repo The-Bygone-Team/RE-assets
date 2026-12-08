@@ -1,0 +1,133 @@
+GM_MARSH04: -471><367.5><-456><202><1><Gloomy Marshland
+GM_HIGHCAVE: -225><360><-198><204><1><Gloomy Marshland
+GM_MARSH02: 90><372><-78><244><1><Gloomy Marshland
+GM_MUCK08: 489><300><270><150><1><Gloomy Marshland
+GM_MARSH05: 891><373.5><418><306><1><Gloomy Marshland
+GM_POND: 1326><297><816><134><1><Gloomy Marshland
+GM_SECRET: 1347><130.5><840><16><1><Gloomy Marshland
+GM_MARSH01: 1665><361.5><954><205><1><Gloomy Marshland
+GM_ROOTS5: 2004><355.5><1278><198><1><Gloomy Marshland
+GM_UNDERMUSH: 1789.5><205.5><1059><81><2><Gloomy Marshland
+GM_ACTUBES: 1314><6><488><-70><2><Gloomy Marshland
+GM_MUCK02: 1501.5><181.5><951><85><2><Gloomy Marshland
+GM_MUCK06: 153><243><10><122><1><Gloomy Marshland
+GM_MUCK07: -96><253.5><-118><124><1><Gloomy Marshland
+GM_MUCK05: 345><243><134><58><1><Gloomy Marshland
+GM_MUCK04: 666><226.5><266><64><1><Gloomy Marshland
+GM_Hill: 2016><451.5><1264><272><1><Gloomy Marshland
+GM_TREE: 2160><429><1422><364><0><Gloomy Marshland
+GM_ROOTS2: 2316><291><1544><274><0><Gloomy Marshland
+GM_ROOTS1: 2469><370.5><1646><358><0><Gloomy Marshland
+GM_ROOTS4: 2088><198><1374><-46><2><Gloomy Marshland
+GM_RB1: 3597><385.5><2254><120><2><
+GM_RB3: 2796><252><1754><38><2><Gloomy Marshland
+GM_RB4: 2445><270><1632><36><2><Gloomy Marshland
+GM_STASH: 2559><318><1664><280><0><Gloomy Marshland
+GM_FARM1: 2484><457.5><1540><444><0><Gloomy Marshland
+GM_RB5: 2265><270><1498><34><2><Gloomy Marshland
+GM_TRADER: 504><514.5><304><310><1><Gloomy Marshland
+GM_UG01: 519><243><382><42><2><Gloomy Marshland
+GM_MUCK01: 1815><82.5><1056><2><2><Gloomy Marshland
+GM_STOREROOM: 1155><330><614><60><0><Gloomy Marshland
+GM_UG02: 366><0><40><-36><2><Gloomy Marshland
+GM_FARM2: 1668><444><840><350><0><Gloomy Marshland
+GM_MO7: 2958><454.5><1866><442><0><Gloomy Marshland
+GM_M06: 3267><454.5><2180><452><0><Gloomy Marshland
+GM_S3: 2187><333><1442><290><0><
+GM_M05: 3498><339><2298><316><0><Gloomy Marshland
+GM_M03: 3717><198><2502><312><0><
+GM_M04: 3723><396><2508><394><0><Gloomy Marshland
+GM_M08: 4923><384><3314><324><0><
+GM_RB09: 2283><211.5><1432><114><1><Gloomy Marshland
+GM_S4: 2043><363><1378><192><1><
+GM_RB2: 3189><388.5><1926><120><2><Gloomy Marshland
+GM_STASH02: 1002><318><510><132><0><Gloomy Marshland
+GM_UG03: -120><6><-184><-32><2><Gloomy Marshland
+GM_MO1: 4620><471><3056><476><0><
+GM_S05: 1275><342><714><140><0><
+GM_S07: 351><321><142><132><1><
+GM_S06: 1518><79.5><952><6><2><
+GATE_GM_RB: 3831><385.5><2492><130><2><
+GATE_WT_GM: -771><427.5><-560><274><1><
+GM_MUCK03: 921><219><506><58><1><Gloomy Marshland
+GM_ROOTS3: 2013><366><1332><118><0><Gloomy Marshland
+GM_M02: 4155><90><2714><226><0><
+GM_M09: 4098><405><2644><410><0><Gloomy Marshland
+GM_S2: 4449><141><3078><308><0><
+GM_RB06: 2697><369><1804><120><1><Gloomy Marshland
+GM_S6: -654><424.5><-454><286><1><
+GM_S7: 3768><285><2448><34><2><
+GATE_GM_MO: 4926><498><3364><482><0><
+GATE_FU_GM: -399><42><-294><-10><2><
+GM_SFU: -294><18><-190><46><2><
+OffScreenDen_GM: 90><573><-10><452><0><
+Connection: GM_MARSH04,GM_HIGHCAVE,104,16,3,19,0,2
+Connection: GM_MARSH04,GATE_WT_GM,5,12,36,5,2,3
+Connection: GM_HIGHCAVE,GM_MARSH02,46,23,3,19,0,2
+Connection: GM_HIGHCAVE,GM_MUCK07,43,8,10,27,0,1
+Connection: GM_MARSH02,GM_MUCK08,151,16,4,56,0,2
+Connection: GM_MUCK08,GM_TRADER,19,67,4,3,2,3
+Connection: GM_MUCK08,GM_MARSH05,49,54,10,14,0,2
+Connection: GM_MARSH05,GM_POND,197,17,4,57,0,2
+Connection: GM_MARSH05,GM_MUCK03,93,5,24,31,3,1
+Connection: GM_POND,GM_MARSH01,48,56,5,20,0,2
+Connection: GM_POND,GM_SECRET,31,2,21,27,3,1
+Connection: GM_SECRET,GM_ACTUBES,17,14,148,2,2,3
+Connection: GM_MARSH01,GM_ROOTS5,149,16,9,16,0,2
+Connection: GM_ROOTS5,GM_Hill,22,24,37,5,1,2
+Connection: GM_ROOTS5,GM_ROOTS4,38,4,3,66,3,2
+Connection: GM_UNDERMUSH,GM_RB09,129,37,3,25,0,2
+Connection: GM_UNDERMUSH,GM_MUCK02,6,25,46,23,2,0
+Connection: GM_UNDERMUSH,GM_ACTUBES,37,12,178,29,2,1
+Connection: GM_ACTUBES,GM_UG02,7,12,188,28,2,0
+Connection: GM_MUCK02,GM_S06,38,18,38,24,3,1
+Connection: GM_MUCK02,GM_MUCK01,33,4,5,27,3,1
+Connection: GM_MUCK06,GM_MUCK07,5,11,48,8,2,0
+Connection: GM_MUCK06,GM_MUCK05,49,10,5,10,0,2
+Connection: GM_MUCK05,GM_S07,32,29,24,11,2,3
+Connection: GM_MUCK05,GM_MUCK04,46,29,5,26,0,2
+Connection: GM_MUCK04,GM_MUCK03,49,22,2,25,0,2
+Connection: GM_Hill,GM_ROOTS3,17,14,7,32,3,1
+Connection: GM_Hill,GM_S4,57,2,38,24,3,0
+Connection: GM_TREE,GM_FARM1,49,59,8,27,0,2
+Connection: GM_TREE,GM_FARM2,4,55,258,21,2,0
+Connection: GM_TREE,GM_ROOTS2,49,25,10,63,0,2
+Connection: GM_TREE,GM_ROOTS3,4,14,45,12,2,0
+Connection: GM_ROOTS2,GM_ROOTS1,45,64,4,23,0,2
+Connection: GM_ROOTS2,GM_S3,4,44,36,5,2,0
+Connection: GM_ROOTS1,GM_FARM1,43,32,89,13,1,3
+Connection: GM_ROOTS1,GM_STASH,27,16,13,16,3,2
+Connection: GM_ROOTS4,GM_RB5,46,62,7,23,0,3
+Connection: GM_ROOTS4,GM_MUCK01,5,9,142,30,2,0
+Connection: GM_RB1,GM_RB2,4,28,149,27,2,0
+Connection: GM_RB1,GATE_GM_RB,105,9,2,9,0,2
+Connection: GM_RB3,GM_RB2,137,31,10,6,1,3
+Connection: GM_RB3,GM_RB4,4,19,50,20,2,0
+Connection: GM_RB4,GM_RB5,4,20,49,20,2,0
+Connection: GM_FARM1,GM_MO7,151,17,4,18,0,2
+Connection: GM_TRADER,GM_UG01,40,2,35,115,3,1
+Connection: GM_UG01,GM_UG02,7,7,136,32,3,1
+Connection: GM_STOREROOM,GM_FARM2,43,108,4,28,0,2
+Connection: GM_STOREROOM,GM_STASH02,1,60,40,28,2,0
+Connection: GM_STOREROOM,GM_S05,45,58,18,18,0,2
+Connection: GM_STOREROOM,GM_MUCK03,3,24,44,24,2,0
+Connection: GM_UG02,GM_UG03,2,17,98,15,2,0
+Connection: GM_MO7,GM_M06,146,30,3,30,0,2
+Connection: GM_M06,GM_M05,50,20,3,90,0,2
+Connection: GM_M05,GM_M04,97,94,4,55,0,2
+Connection: GM_M05,GM_M03,76,11,7,12,3,3
+Connection: GM_M03,GM_M02,88,23,6,65,0,1
+Connection: GM_M03,GM_M04,41,10,16,14,1,3
+Connection: GM_M04,GM_M09,43,53,4,50,0,2
+Connection: GM_M08,GATE_GM_MO,4,30,11,5,2,3
+Connection: GM_M08,GM_M02,4,3,168,18,2,0
+Connection: GM_RB09,GM_RB06,159,3,14,3,3,3
+Connection: GM_RB2,GM_RB06,2,13,46,13,2,0
+Connection: GM_UG03,GATE_FU_GM,3,12,36,5,2,3
+Connection: GM_MO1,GATE_GM_MO,143,18,2,9,0,2
+Connection: GM_MO1,GM_M09,3,17,193,51,2,0
+Connection: GATE_GM_RB,GM_S7,11,5,32,24,3,1
+Connection: GATE_WT_GM,GM_S6,45,11,15,12,0,2
+Connection: GM_M02,GM_M09,103,77,133,11,1,3
+Connection: GM_M02,GM_S2,164,50,15,16,0,2
+Connection: GATE_FU_GM,GM_SFU,45,13,16,21,0,2

@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0.03
+Grime: 0.3066688
+Palette: 5
+EffectColorA: 21
+EffectColorB: 21
+Effects: DayNight-1-0-0, Darkness-0.5026607-11.46251-69.80208, SilenceWater-0.703725-276.8365-42.05521, 
+PlacedObjects: DayNightSettings><-203><10><5~8.660254~10~33, 
+AmbientSounds: OMNI><RWTW_AmbEmpty.ogg><741.8><385.0624><0.5><1, OMNI><AM_WIN-SubWnd.ogg><745.993><466.8908><0.5><1, OMNI><RWTW_AmbDrips_02.ogg><746.314><306.8445><0.1056048><1, 
+FadePalette: 10, 0.2010642, 0.2010642, 0.2087975, 0.2087975

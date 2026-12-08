@@ -1,0 +1,9 @@
+Template: AQ_SettingsTemplate_underwater
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Palette: 21
+EffectColorA: 13
+EffectColorB: 13
+Effects: VoidMelt-0.100532-20-20, 
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><718.3836><444.8837><0.2525363><0.91648, OMNI><SO_WAT-Splashes.ogg><828.912><372.2457><0.2525356><0.7633628, OMNI><waterGurgleLOOP1.wav><489.8129><316.192><0><1, 

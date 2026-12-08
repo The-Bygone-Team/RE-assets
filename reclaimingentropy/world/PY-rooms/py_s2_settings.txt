@@ -1,0 +1,13 @@
+Template: PY_SettingsTemplate_underground
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+EffectColorB: 13
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><738.3265><440.6763><0><1, OMNI><AM_WIN-SubWnd.ogg><311.9652><472.6662><0><1, OMNI><AM_ENV-LightWind.ogg><694.5403><412.172><0.4149349><0.7772833, 
+FadePalette: 3, 0.603193
+WetTerrain: OFF

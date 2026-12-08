@@ -1,0 +1,123 @@
+ROOMS
+GATE_AQ_WD : WD_C03, DISCONNECTED, WD_S04 : GATE
+GATE_WD_PY : WD_SI3D, DISCONNECTED : GATE
+GATE_WD_SO : WD_A14, DISCONNECTED : GATE
+WD_S01 : WD_D06 : SHELTER
+WD_S03 : WD_B04 : SHELTER
+WD_S04 : GATE_AQ_WD : SHELTER
+WD_S05 : WD_A14 : SHELTER
+WD_S06 : WD_A15 : SHELTER
+WD_S07 : WD_B02 : SHELTER
+WD_S4 : WD_SIHOUSE2 : SHELTER
+WD_A03 : WD_H01, WD_SI1, WD_D02
+WD_A05 : WD_J01, WD_H01, WD_D08
+WD_A14 : GATE_WD_SO, WD_D04, WD_S05
+WD_A15 : WD_H01, DISCONNECTED, WD_S06
+WD_A17 : WD_B02 : SCAVTRADER
+WD_M03 : WD_M04, WD_M02, WD_D08
+WD_B02 : WD_SI6, WD_D01, WD_S07, WD_A17, WD_C01
+WD_B04 : WD_D08, WD_S03, WD_E05
+WD_M05 : WD_M04, WD_C03
+WD_C03 : GATE_AQ_WD, WD_J01, WD_M05
+WD_D01 : WD_E01, WD_B02
+WD_D02 : WD_A03, WD_A10, WD_D06, WD_E01
+WD_D06 : WD_S01, WD_D02, WD_A01, WD_D09 : SWARMROOM
+WD_D08 : WD_A05, WD_M03, WD_B04
+WD_M01 : WD_H01, WD_SI1, WD_M02, DISCONNECTED
+WD_E01 : WD_D02, WD_D01
+WD_A01 : WD_E05, WD_H02, WD_D06 : SWARMROOM
+WD_A02 : WD_C02, WD_H02
+WD_A11 : WD_A13, WD_D04
+WD_A12 : WD_B01, WD_A13
+WD_A13 : WD_C02, WD_A12, WD_A11
+WD_B01 : WD_D07, WD_A12
+WD_B03 : WD_C02, WD_C01, WD_B05
+WD_B05 : WD_B03, WD_D04
+WD_C01 : WD_B03, WD_B02 : SCAVOUTPOST : SWARMROOM
+WD_C02 : WD_A02, WD_B03, WD_A13
+WD_D04 : WD_A14, WD_B05, WD_A11
+WD_D07 : WD_D09, WD_B01 : PERF_HEAVY
+WD_D09 : DISCONNECTED, WD_D06, WD_D07 : PERF_HEAVY
+WD_E05 : WD_A01, WD_B04 : PERF_HEAVY
+WD_M02 : DISCONNECTED, WD_M03, WD_M01
+WD_M04 : WD_M05, WD_M03
+WD_H01 : WD_A05, WD_A15, WD_M01, WD_A03 : PERF_HEAVY
+WD_H02 : WD_A01, WD_A02 : PERF_HEAVY
+WD_J01 : WD_A05, WD_C03 : PERF_HEAVY
+WD_A10 : WD_SI1, WD_D02 : SWARMROOM
+WD_SIHOUSE2 : WD_SI3B, WD_SI3C, WD_S4
+WD_SI4 : WD_SI5, WD_SI3D : SWARMROOM
+WD_SIHOUSE1 : WD_SI2, DISCONNECTED : SCAVTRADER
+WD_SI2 : WD_SIHOUSE1, WD_SI3C, WD_SI1
+WD_SI3A : WD_SI3B : SWARMROOM
+WD_SI3B : WD_SI3A, WD_SIHOUSE2, DISCONNECTED
+WD_SI3C : WD_SI2, WD_SIHOUSE2, WD_SI3D
+WD_SI5 : WD_SI4, WD_SI3D, WD_SI6
+WD_SI3D : WD_SI4, WD_SI5, WD_SI6, WD_SI1, WD_SI3C, GATE_WD_PY
+WD_SI6 : WD_SI5, DISCONNECTED, WD_SI3D, DISCONNECTED, WD_B02 : PERF_HEAVY
+WD_SI1 : WD_SI3D, WD_A03, WD_SI2, WD_M01, WD_A10 : PERF_HEAVY
+END ROOMS
+
+CREATURES
+WD_A03 : 3-SmallCentipede-{Ignorecycle}-2, 3-MotherSpider-{Night}
+WD_A05 : 3-SmallCentipede-4
+WD_A13 : 3-BigSpider-{Night}, 4-BigSpider-{Ignorecycle}
+WD_B03 : 3-RedCentipede, 3-Centipede-{0.3}-2, 3-Centipede-{0.8}, 3-SmallCentipede-4
+WD_B04 : 4-SmallCentipede, 5-SmallCentipede-2
+WD_C01 : 2-YellowLizard-2, 4-SpitLizard
+WD_C02 : 3-Cicada-3, 5-GreenLizard-2, 6-Yeek-6, 8-Yeek-3
+WD_C03 : 3-JungleLeech-{Ignorecycle}-8
+WD_D01 : 2-BlackLizard-{Ignorecycle}, 3-Centipede, 6-SmallCentipede-{Ignorecycle}-4, 8-BlackLizard-{Ignorecycle}-2, 8-BigSpider-{Night}-2, 9-BlackLizard-{Ignorecycle}
+WD_D02 : 7-Centiwing-{Ignorecycle}-2
+WD_D04 : 3-Centiwing-2
+WD_D06 : 4-SmallCentipede-{Ignorecycle}-2
+WD_D07 : 2-Yeek-8, 6-JungleLeech-{Ignorecycle}-3, 7-JungleLeech-{Ignorecycle}-6
+WD_D08 : 5-BlueLizard, 7-SpitterSpider-{Night}, 7-BigSpider-{Ignorecycle}-2, 9-Yeek-4
+WD_D09 : 3-Yeek-3, 4-JungleLeech-2
+WD_E01 : 5-WhiteLizard-{Night}, 6-SpitLizard, 6-SpitterSpider-{Night}
+WD_E05 : 3-JungleLeech-{Ignorecycle}-9, 5-JungleLeech-{Ignorecycle}-5, 7-JungleLeech-{Ignorecycle}-8, 9-JungleLeech-{Ignorecycle}-4
+WD_H01 : 4-Yeek-6
+WD_H02 : 3-JungleLeech-{Ignorecycle}-8
+WD_M01 : 10-JungleLeech-{Ignorecycle}-4, 11-JungleLeech-{Ignorecycle}-6, 14-EelLizard-{Ignorecycle}
+WD_M02 : 3-SpitLizard, 4-Yeek-4
+WD_M03 : 4-JungleLeech-{Ignorecycle}-5
+WD_M04 : 2-JungleLeech-{Ignorecycle}-3
+WD_M05 : 3-JungleLeech-{Ignorecycle}-4
+WD_SI1 : 5-Centiwing-{Night}-3, 6-CicadaB-2, 6-CicadaA, 6-Yeek-3, 7-CicadaB-2, 8-SmallCentipede-{Night}-2, 9-SmallCentipede-{Night}-4, 11-Centiwing-{Night}, 15-SpitLizard
+WD_SI2 : 3-CicadaA, 3-CicadaB-2
+WD_SI3B : 3-Cicada
+WD_SI3D : 10-WhiteLizard-{Ignorecycle}
+WD_SI4 : 2-Centiwing-{Ignorecycle}, 2-CicadaB, 2-CicadaA
+WD_SI5 : 3-YellowLizard-5, 4-CicadaA, 4-CicadaB-2, 5-SmallCentipede-{Night}-4, 6-Centiwing-{Ignorecycle}-2
+WD_SI6 : 5-CyanLizard-{Ignorecycle}, 8-BigSpider-{Night}-2, 8-Centiwing-{Ignorecycle}, 13-Centiwing-{Night}-2, 14-SpitLizard
+OFFSCREEN : 0-Vulture-{Ignorecycle}-5, 0-Deer-{Ignorecycle}-7, 0-Scavenger-14, 0-ScavengerElite-{Night}-4, 0-KingVulture-{Night}
+
+(Inv)WD_A03 : 3-Yeek
+(Inv)WD_B02 : 5-Yeek, 6-Yeek
+(Inv)WD_B03 : 3-Yeek
+(Inv)WD_B04 : 3-Yeek, 4-Yeek, 5-Yeek
+(Inv)WD_C02 : 3-Yeek, 4-Yeek, 5-Yeek, 6-Yeek, 7-Yeek, 8-Yeek
+(Inv)WD_D01 : 2-Yeek, 3-Yeek, 4-Yeek, 5-Yeek, 6-Yeek, 7-Yeek, 8-Yeek, 9-Yeek
+(Inv)WD_D02 : 4-Yeek, 5-Yeek, 6-Yeek, 7-Yeek, 8-Yeek
+(Inv)WD_D04 : 3-Yeek
+(Inv)WD_D06 : 4-Yeek
+(Inv)WD_D08 : 3-Yeek, 4-Yeek, 5-Yeek, 6-Yeek, 7-Yeek, 8-Yeek, 9-Yeek
+(Inv)WD_E01 : 2-Yeek, 3-Yeek, 4-Yeek, 5-Yeek, 6-Yeek
+(Inv)WD_E05 : 2-Yeek, 3-Yeek, 4-Yeek, 5-Yeek, 6-Yeek, 7-Yeek, 8-Yeek, 9-Yeek
+(Inv)WD_H01 : 4-Yeek, 5-Yeek
+(Inv)WD_H02 : 2-Yeek, 3-Yeek, 4-Yeek
+(Inv)WD_M01 : 4-Yeek, 5-Yeek, 6-Yeek, 7-Yeek, 8-Yeek, 9-Yeek, 10-Yeek, 11-Yeek, 12-Yeek, 13-Yeek, 14-Yeek
+(Inv)WD_SI1 : 5-Yeek, 6-Yeek, 7-Yeek, 8-Yeek, 9-Yeek, 10-Yeek, 11-Yeek, 12-Yeek, 13-Yeek, 14-Yeek, 15-Yeek, 16-Yeek, 17-Yeek, 18-Yeek, 19-Yeek, 20-Yeek, 21-Yeek
+(Inv)WD_SI2 : 3-Yeek, 4-Yeek, 5-Yeek
+(Inv)WD_SI3A : 1-Yeek, 2-Yeek
+(Inv)WD_SI3B : 3-Yeek, 4-Yeek, 5-Yeek
+(Inv)WD_SI3C : 3-Yeek, 4-Yeek, 5-Yeek, 6-Yeek
+(Inv)WD_SI3D : 6-Yeek, 7-Yeek, 8-Yeek, 9-Yeek, 10-Yeek, 11-Yeek, 12-Yeek
+(Inv)WD_SI4 : 2-Yeek
+(Inv)WD_SI5 : 3-Yeek, 4-Yeek, 5-Yeek, 6-Yeek
+(Inv)WD_SI6 : 5-Yeek, 6-Yeek, 7-Yeek, 8-Yeek, 9-Yeek, 10-Yeek, 11-Yeek, 12-Yeek, 13-Yeek, 14-Yeek
+(Inv)WD_SIHOUSE1 : 2-Yeek, 3-Yeek
+(Inv)WD_SIHOUSE2 : 3-Yeek
+(Inv)OFFSCREEN : 0-Scavenger
+
+END CREATURES

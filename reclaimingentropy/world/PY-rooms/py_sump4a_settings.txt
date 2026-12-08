@@ -1,0 +1,7 @@
+Template: PY_SettingsTemplate_canal
+Clouds: 0.9125227
+BkgDroneVolume: 0
+Palette: 34
+Effects: WaterLights-1-752.2094-486.8354, 
+PlacedObjects: LillyPuck><336.5825><239.7016><0~0~2~3, LillyPuck><495.1774><239.3496><0~0~2~3, LillyPuck><645.9625><248.8752><0~0~2~3, Stowaway><386.7053><480.6913><0.7114258~-84.2677, 
+FadePalette: 8, 0.502661

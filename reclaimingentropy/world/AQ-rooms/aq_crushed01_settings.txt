@@ -1,0 +1,17 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.8753622
+Palette: 29
+EffectColorA: 13
+EffectColorB: 7
+PlacedObjects: CosmeticSlimeMold2><804.7277><577.3962><0~100, SlimeMold><342.0563><102.1952><0~0~2~3, SlimeMold><820.0509><537.0186><0~0~2~3, SlimeMold><766.7906><603.4568><0~0~2~3, SlimeMold><835.0881><574.9983><0~0~2~3, LightSource><783.933><555.5599><0.3623193~EffectColor1~-184~-81.33337~-567.0667~34.33585~1~0~None~0~0, LightFixture><777.736><406.9066><RedLight~17.32051~-10~92, LanternOnStick><593.632><442.3768><22.93329~-95.19998, SeedCob><566.6669><428.5536><0~0~7~10, 
+FadePalette: 45, 0.6753623
+WetTerrain: OFF

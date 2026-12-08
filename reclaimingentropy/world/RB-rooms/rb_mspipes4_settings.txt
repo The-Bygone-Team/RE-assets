@@ -1,0 +1,13 @@
+Template: RB_SettingsTemplate_lunadeep
+DangerType: Thunder
+RainIntensity: 1
+RumbleIntensity: 0.0386661
+WaveSpeed: 0.4984387
+WaveLength: 0.9992194
+WaveAmplitude: 0.04781343
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Effects: BrokenZeroG-0.3100204-20-20, WaterDepth-0.04347826-694-383, ElectricDeath-0.1029434-259.8011-76.2448, 
+PlacedObjects: LightFixture><649.0871><471.8481><RedSubmersible~17.32051~-10~98, LightFixture><83.98065><881.6085><RedSubmersible~17.32051~-10~15, LightFixture><695.3524><1212.618><RedSubmersible~17.32051~-10~0, LightFixture><44.091><1356.985><RedSubmersible~17.32051~-10~0, LightFixture><174.6661><1976.049><RedSubmersible~17.32051~-10~0, LightFixture><626.1823><1604.831><RedSubmersible~17.32051~-10~0, LightFixture><265.9146><2623.568><RedSubmersible~17.32051~-10~3, LightFixture><717.205><2357.847><RedSubmersible~17.32051~-10~0, LightFixture><624.4265><3426.559><RedLight~17.32051~-10~0, 
+AmbientSounds: OMNI><MSC-WetConduits.ogg><734.0826><191.6821><0.3043478><1, 
+FadePalette: 5, 0.2065217, 0.2065217, 0.2065217, 0.2065217, 0.2065217

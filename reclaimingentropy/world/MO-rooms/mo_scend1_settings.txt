@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.3066691
+Palette: 5
+EffectColorA: 21
+EffectColorB: 6
+Effects: Darkness-0.7037247-64.11047-27.11459, DayNight-1-40-82, 
+PlacedObjects: LightSource><2140.801><1034.906><0.2934783~White~-958~-921~-395~-262.3975~1~0~None~0~0, SnowSource><2145.413><810.8661><Radial~-881~-405~-693.5916~436.9285~0~0, DangleFruit><490.3438><1115.491><0~0~2~3, DangleFruit><429.6489><1147.427><0~0~2~3, DangleFruit><355.9632><1187.829><0~0~2~3, LanternOnStick><240.5685><892.6204><6.103516E-05~-32.33125, LanternOnStick><798.5133><993.1439><-6.103516E-05~-25.21664, LanternOnStick><335.0896><887.3227><0~-26.63956, LanternOnStick><1173.981><1186.249><-0.7114563~-26.63959, CustomDecal><1716.394><487.3778><0~40~40~40~40~0~148~-292.0077~0~1~0~scavmark cross~0.5~0~0.5~0~0.5~0~0.5~0, CustomDecal><1710.084><611.8885><0~40~40~40~40~0~99~-628~0~1~0~scavmark cross~0.5~0~0.5~0~0.5~0~0.5~0, DayNightSettings><-173.4493><702.4832><5~8.660254~10~33, 
+AmbientSounds: OMNI><AM_WIN-SubWnd.ogg><727.105><483.4631><0.5077335><1, OMNI><RWTW_AmbDrips_02.ogg><731.3499><574.5428><0.1056048><1, OMNI><RWTW_AmbEmpty.ogg><727.7933><400.2368><0.5><1, OMNI><AM_IND-Fabrik01.ogg><724.9692><316.275><0.05920344><1, OMNI><AM_IND-Fabrik02.ogg><727.9191><238.6777><0.05147188><1, 
+WetTerrain: OFF

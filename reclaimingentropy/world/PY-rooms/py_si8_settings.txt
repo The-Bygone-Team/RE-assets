@@ -1,0 +1,7 @@
+Template: PY_SettingsTemplate_underground
+BkgDroneVolume: 0.1530685
+EffectColorA: 4
+Effects: WaterLights-1-20-20, WaterDepth-0.03866643-671.1031-543.752, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~549, 
+AmbientSounds: SPOT><AM_ENV-LightWind.ogg><562.4568><359.9587><0.5><0.819042><824.0391><496.4952><-144.9199><-125.7105><0><0.1773317, SPOT><AM_IND-Utility03.ogg><749.8713><130.1042><0.2602698><1><556.1202><6.958328><-164.1293><178.0822><0><0.3010639, SPOT><SO_SFX-Data5.ogg><328.1243><272.26><0.3762678><0.8051222><550.5764><278.5997><-107.9241><-79.46579><0><0.1541327, 
+FadePalette: 3, 0.255197

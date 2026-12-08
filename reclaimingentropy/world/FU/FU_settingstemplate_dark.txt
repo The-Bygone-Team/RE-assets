@@ -1,0 +1,22 @@
+DangerType: Rain
+CeilingDrips: 0.5
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.75
+WaveLength: 0.5
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.8685349
+Grime: 0.5
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 11
+EffectColorA: 6
+EffectColorB: 2
+Effects: Contrast-0.01546644-326.6781-86.20521, SilenceWater-0.4253281-79.80209-108.2604, WaterDepth-0.03866627-195.7698-44.94063, HeatWave-0.3040083-368.6937-19.36771, RockFlea-1-836.1218-404.9781, Ant-1-957.7813-327.4292, RedSwarmer-0.09279865-571.4594-457.626, WaterGlowworm-0.1391985-590.6687-342.3698, Flies-0.1391986-940.7458-181.6198, Bloom-0.4794608-20-20, FireFlies-0.1237315-683.1188-513.7917, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><747.7426><500.2708><0.5077329><0.902562, OMNI><SO_WAT-MoreDrips.ogg><504.2775><439.6753><0.4072013><0.6520033, OMNI><SO_WAT-LilDrips.ogg><694.5936><593.5203><0.5><0.902562, OMNI><MSC-Subtundra.ogg><719.6569><218.4252><0.2061383><0.8468792, OMNI><AM_SUB-CaveTone.ogg><721.3964><55.7281><0.5><0.5406461, OMNI><SO_WAT-ProperDrips.ogg><734.1662><459.5547><0.3917342><0.5963241, OMNI><AM_SUB-MysticCave2.ogg><383.0889><268.0758><0.2293363><0.9025608, 
+FadePalette: 10, 0

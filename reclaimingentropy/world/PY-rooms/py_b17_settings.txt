@@ -1,0 +1,7 @@
+Template: PY_SettingsTemplate_deepunderground
+BkgDroneVolume: 0
+EffectColorA: 18
+Effects: VoidMelt-0.1005322-30-30, VoidSpawn-0.1082656-40-40, 
+PlacedObjects: VoidSpawnEgg><149.813><287.4848><182.1334~69.01151~0~3~1, CustomDecal><-169.9039><-40.24608><0~761.4188~2351.528~765.6875~2350.817~0~0~0~0~1~0~blackrust1~0.5~1~0.5~1~0.5~1~0.5~1, Mushroom><932.2309><507.9848><0~0~2~3, Mushroom><956.7775><510.08><0~0~2~3, Mushroom><1303.808><600.2831><0~0~2~3, Mushroom><1897.704><345.2303><0~0~2~3, VoidSpawnEgg><599.7239><329.6156><182.1334~69.01151~0~3~1, VoidSpawnEgg><1638.969><636.2542><182.1334~69.01151~0~3~1, VoidSpawnEgg><1600.55><345.9792><182.1334~69.01151~0~3~1, 
+AmbientSounds: OMNI><AM_SUB-MysticCave1.ogg><719.8997><234.7467><0.1056054><0.7216029, 
+FadePalette: 0, 0, 0

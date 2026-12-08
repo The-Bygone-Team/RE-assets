@@ -1,0 +1,22 @@
+DangerType: None
+CeilingDrips: 0.5
+RainIntensity: 1
+RumbleIntensity: 1
+WaveSpeed: 0.75
+WaveLength: 0.5
+WaveAmplitude: 0.3325295
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0.9821216
+Clouds: 0.502661
+Grime: 0.3066688
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 35
+EffectColorA: 18
+EffectColorB: 13
+Effects: LightRain-0.5026612-20-20, SilenceWater-1-327.3896-0, Fog-1-30-30, FireFlies-0.2087975-108.3-99.7625, RockFlea-0.1005322-98.37915-125.4146, DayNight-1-40-40, 
+AmbientSounds: OMNI><AM_WAT-Sea01.ogg><733.1105><192.0848><0.5><1, OMNI><AM_WAT-Sea02.ogg><732.5441><175.0023><0.5><1, OMNI><AM_WAT-Sea03.ogg><509.5768><86.17966><0.5><1, OMNI><AM_WAT-Shoreline.ogg><765.2955><564.4765><0.5><1, OMNI><AM_WAT-Lakeside.ogg><492.688><292.8621><0.5><1, OMNI><AM_ENV-LightWind.ogg><759.1202><402.5361><0.5><1, OMNI><SO_WAT-OpenFlow.ogg><742.1006><490.8671><0.6082658><0.4014469, OMNI><AM_RAIN-QuietThunder.ogg><695.594><328.0065><0.5><1, 
+FadePalette: 29, 0.5026608

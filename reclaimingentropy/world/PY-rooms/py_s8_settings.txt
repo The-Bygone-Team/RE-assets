@@ -1,0 +1,7 @@
+Template: PY_SettingsTemplate_deepunderground
+BkgDroneVolume: 0
+EffectColorA: 15
+EffectColorB: 15
+Effects: VoidMelt-0.502661-652.526-476.0844, 
+AmbientSounds: OMNI><AM_SUB-MysticCave1.ogg><520.6415><232.5948><0.4149342><1, 
+FadePalette: 75, 0.4021285

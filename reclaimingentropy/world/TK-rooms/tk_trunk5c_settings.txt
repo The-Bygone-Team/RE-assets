@@ -1,0 +1,16 @@
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0.2072011
+Palette: 554
+EffectColorB: 2
+Effects: SkyAndLightBloom-0.185598-30-30, AboveCloudsView-1-40-40, 
+PlacedObjects: FairyParticleSettings><-17.30011><44.32466><38.43857~-132.1918~0~3.093288~2.319999~0~4.396797~8.105543~164.3982~222.5315~94.13346~200.5323~0~8.352237~69.59934~86.30334~0.6500244~0.7522291~0.002412879~0.5669383~0.0558538~0.3206734~1~0.1159986~10~Leaf~LINEAR~QUAD_IN~1.546578~0.07974376~3.90016, Vine><569.4512><1176.465><-32.01563~274.3073, Vine><300.1051><1453.454><226.9551~-35.17706, Vine><591.777><1167.983><359.2864~250.8292, Vine><1036.019><1265.223><-78.97186~165.4542, Vine><910.84><591.7467><106.0073~38.81458, Vine><996.8965><1291.372><-439.6813~126.324, Vine><560.1536><1465.72><369.9583~114.9407, DandelionPeach><735.6082><1437.965><0~0~2~3, DandelionPeach><988.5092><1525.652><0~0~2~3, DandelionPatch><737.3763><1408.36><0~100, DandelionPatch><955.0145><1484.753><0~100, BlinkingFlower><59.43905><600.5663><, BlinkingFlower><63.15644><549.9817><, BlinkingFlower><811.6925><663.7329><, BlinkingFlower><1066.29><316.7481><, BlinkingFlower><1100.588><245.5985><, BlinkingFlower><1047.457><272.1696><, BlinkingFlower><1028.668><365.8218><, BlinkingFlower><1179.098><415.0887><, BlinkingFlower><519.5524><746.1801><, BlinkingFlower><492.6589><800.7081><, BlinkingFlower><1082.625><838.2644><, BlinkingFlower><1081.91><986.984><, BlinkingFlower><1026.564><980.2891><, BlinkingFlower><613.3162><1215.126><, BlinkingFlower><353.917><1423.586><, BlinkingFlower><476.7671><1348.146><, BlinkingFlower><317.9077><1387.812><, BlinkingFlower><512.2179><1055.451><, BlinkingFlower><526.267><1098.996><, BlinkingFlower><1094.264><1065.892><, BlinkingFlower><108.0888><988.0754><, BlinkingFlower><43.49928><1024.63><, BlinkingFlower><78.5805><863.631><, BlinkingFlower><151.471><1467.101><, BlinkingFlower><1177.946><1253.637><, BlinkingFlower><1296.744><1260.943><, BlinkingFlower><1068.246><1520.855><, BlinkingFlower><937.2828><1554.059><, OEsphere><620.5802><579.8708><66.16559~108.5374~-388.2583~-155.2933~5~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><702.338><500.1695><0.5><1, OMNI><AM_ENV-WindGrass.ogg><717.5305><413.1793><0.7551966><1, OMNI><AM_ENV-NatWind.ogg><830.5939><597.0061><0.3066691><1, 
+FadePalette: 10, 0, 0.1546651
+WetTerrain: OFF
+BackgroundOffset: -695.9933,58.6766
+BackgroundType: atc_si_saint

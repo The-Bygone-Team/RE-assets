@@ -1,0 +1,20 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.6031929
+Grime: 0.206137
+BkgDroneVolume: 0.1005322
+Palette: 542
+EffectColorA: 10
+EffectColorB: 5
+Effects: DayNight-1-20-20, Fog-0.5103942-30-30, Flies-0.2165308-40-40, TinyDragonFly-0.2938631-50-50, Beetle-0.2087976-60-60, 
+PlacedObjects: LanternOnStick><338.4908><633.1897><7.114594~-99.20834, LanternOnStick><503.597><593.6557><-5.69165~-46.56044, CustomDecal><145.3962><505.769><-14.94061~163.7938~833.2759~163.7938~829.7188~0~-46.95622~-401.9739~0.185598~1~0~lc_scavmarks4~0.9381343~0.06186643~1~0.06186643~0.7989356~0.06186643~1~0.06186643, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><721.4483><507.9681><0.5><1, OMNI><AM_ENV-Woods.ogg><712.6788><366.8246><0.5><0.6798453, OMNI><AM_IND-Factory01.ogg><712.8252><218.763><0.2989349><1, OMNI><AM_ENV-Forest.ogg><722.7292><573.939><0.5><0.4849657, OMNI><AM_NAT-ForestRain.ogg><449.8035><366.0383><0.5><1.361916, OMNI><AM_ENV-LightWind.ogg><721.9686><516.5085><0.2448027><1, 
+FadePalette: 543, 0.3093298
+WetTerrain: OFF

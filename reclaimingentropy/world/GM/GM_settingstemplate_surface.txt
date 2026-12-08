@@ -1,0 +1,22 @@
+DangerType: None
+CeilingDrips: 0.5
+RainIntensity: 1
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04556853
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.8260869
+Grime: 0.3994675
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 543
+EffectColorA: 0
+EffectColorB: 18
+Effects: Fog-1-809.0073-414.1479, LightRain-0.7061369-456.875-537.9813, DirtyWater-0.423913-41.26459-33.43855, Flies-0.25-595.7281-328.9313, FireFlies-0.1195652-314.7417-84.94063, DayNight-1-255.7698-141.225, RedSwarmer-0.2474641-251.9355-17.86562, 
+AmbientSounds: OMNI><SO_WAT-RainishDrips.ogg><713.6817><352.938><0.5><1, OMNI><SO_WAT-LilDrips.ogg><526.1301><466.1747><0.2065217><1, OMNI><MSC-ShadowGully.ogg><707.9446><236.5459><0.1697474><1.234783, OMNI><AM_RAIN-Rumbles.ogg><579.595><598.324><0.09013831><1, OMNI><AM_ENV-CricketsWnd.ogg><589.5798><311.1087><0.5077335><0.8329624, OMNI><AM_NAT-ForestRain.ogg><409.4468><359.6124><0.3994678><0.707683, OMNI><AM_ENV-LushNight.ogg><719.4515><506.6349><0.6082658><1, OMNI><AM_ENV-Woods.ogg><339.3344><231.3509><0.4050719><0.3040083, 
+

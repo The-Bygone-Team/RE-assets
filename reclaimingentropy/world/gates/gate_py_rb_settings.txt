@@ -1,0 +1,15 @@
+Template: NONE
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 1
+BkgDroneVolume: 0
+Palette: 34
+Effects: SilenceWater-0.5026607-20-20, Fog-0.1082658-744.3438-371.5396, Darkness-0.6031929-133.1614-118.2208, 
+PlacedObjects: CustomDecal><-197.219><-95.43716><0~771.3792~1362.601~774.9365~1353.352~0~122.3708~-282.449~0~1~0~rust2~0.5~1~0.5~1~0.5~1~0.5~1, CustomDecal><-191.2027><3.745232><-16.36354~322.4489~1325.605~335.2552~1330.585~0.7114582~434.701~-133.0427~0~1~0~dirtywaterline~1~1~1~1~0~1~0~1, NoSpearStickZone><474.9681><261.1689><150.8291~185.3751, WaterGateData><476.4779><534.1669><-163.2396~-165.5719~True~True~Brokn~Brokn, 
+AmbientSounds: OMNI><AM_WIN-SubWnd.ogg><754.3027><490.2543><0.2448027><0.9304016, OMNI><AM_SUB-CaveTone.ogg><739.741><250.0362><0.5><0.5128053, OMNI><AM_ENV-SubTerr.ogg><718.3898><443.7982><0.2525356><1, OMNI><SO_WAT-LilDrips.ogg><768.4087><524.5084><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><762.3254><503.3862><0.5><1, 
+FadePalette: 576, 0.5026607

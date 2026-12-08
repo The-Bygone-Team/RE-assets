@@ -1,0 +1,20 @@
+Template: NONE
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.3015963
+Grime: 0.08240543
+BkgDroneVolume: 0.1530685
+Palette: 3
+EffectColorA: 4
+EffectColorB: 2
+Effects: DayNight-1-20-20, SkyAndLightBloom-0.1029434-314.5833-29.28854, 
+PlacedObjects: LightBeam><1446.477><984.8955><80.39484~546.5582~123.952~540.8668~177.3115~56.2052~-109.5654~-219.8405~0.1138704~0.4330617~0~1~None~0~0, LightSource><1544.945><1452.524><0.2808028~White~109.5646~-151.1447~133.334~-154.5818~1~1~None~0~0, DangleFruit><319.414><1141.734><0~0~2~3, DangleFruit><396.0452><1178.686><0~0~2~3, LanternOnStick><2571.276><1225.27><21.34369~-131.9354, LanternOnStick><3448.953><1093.084><-19.92078~-116.2833, LanternOnStick><3306.911><1062.585><6.403137~-90.67084, LanternOnStick><1216.674><1164.36><-29.88129~-110.5917, LanternOnStick><251.4922><1125.403><26.32407~-150.4333, LanternOnStick><1874.908><431.172><-13.5177~-125.5323, CustomDecal><2635.867><1221.251><99.60413~-33.99173~10.83014~-101.5802~-16.91656~-73.28024~-559.9176~-227.6666~0~1~0~scavmark arrow~0.5~0.1933309~0.5~0.1933309~0.5~0.1933309~0.5~0.1933309, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><732.447><509.498><0.5><1, OMNI><AM_ENV-Outside.ogg><730.0114><472.209><0.5><1, OMNI><AM_ENV-Pasture.ogg><789.5056><353.2599><0.5><1, OMNI><AM_ENV-Forest.ogg><257.6032><344.8568><0.5><1, SPOT><SO_SFX-DataTrans.ogg><492.9047><554.3872><0.206137><0.6380853><2299.561><1383.533><-141.3626><-191.1647><0><0.5485283, SPOT><AM_ENV-LightWind.ogg><351.581><519.8876><0.5><0.7772827><1547.903><1458.732><-113.6158><-175.5126><0><0.316531, OMNI><AM_ENV-LightWind.ogg><808.7098><607.0453><0.2989363><1.292318, OMNI><AM_ENV-WallHum.ogg><446.7971><230.1506><0.1984034><0.8886404, SPOT><AM_ENV-Woods.ogg><208.2713><185.9525><0.5><1><-50.22266><1054.9><271.2832><81.32385><0><1, SPOT><AM_ENV-NatWind.ogg><646.1808><581.7085><0.5><1><-67.6463><1099.908><238.5561><-14.0116><0><0.5717276, SPOT><AM_ENV-NatWind.ogg><1114.376><439.4815><0.5><1><4117.319><1081.514><-295.749><-0.4938965><0><0.4402625, SPOT><Weird Deep Hole.wav><585.9938><284.0049><0.182937><0.805124><3896.893><15.45697><-487.8428><339.5832><0><0.1154666, SPOT><SO_WAT-Splashes.ogg><701.3152><413.3824><0.5><1><3950.316><146.2574><-108.6354><-47.45013><0><0.2701316, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>na_23 - speaking systems<eA>vol<eB>0.3<eA>prio<eB>0.6469315<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>27.8396<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>360.597<tB>310.8788<tA>fireChance<tB>1<tA>entrance<tB>5<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>2541.103<tB>332.1319<tA>handlePos<tB>-166.9751<tB>162.4301, 
+FadePalette: 549, 0, 0, 0, 0.3015964, 0, 0.6031927

@@ -1,0 +1,20 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.3015963
+Grime: 0.3066691
+Palette: 15
+EffectColorA: 21
+EffectColorB: 6
+Effects: DayNight-1-20-20, 
+PlacedObjects: LightSource><998.947><729.9429><0.06521739~White~-1141~-740~-716~-226.3975~1~1~None~0~0, ScavengerOutpost><1021.908><297.9672><42~330~96~-21.00073~0.4031419~2~46, ScavengerTreasury><1412.349><333.6312><46~242, DayNightSettings><-174.5237><-22.05139><5~8.660254~3~33, 
+AmbientSounds: SPOT><AM_WIN-SubWnd.ogg><580.3799><581.9525><0.3306838><1><108.3872><166.6713><415.6447><257.6447><0><1, SPOT><AM_WIN-HowlingWnd.ogg><865.897><372.6144><0.1086956><1><1013.897><860.6144><467.6447><-41.35535><0><0.6217393, OMNI><AM_ENV-Outside.ogg><856.2541><504.4141><0.7010633><1, OMNI><AM_IND-Fabrik01.ogg><696.2048><308.0445><0.3066685><1, OMNI><AM_IND-Fabrik02.ogg><700.9525><235.5364><0.3066685><1, 
+FadePalette: 37, 0.5037817, 0.5083786
+WetTerrain: OFF

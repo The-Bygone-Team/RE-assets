@@ -1,0 +1,4 @@
+Template: PY_SettingsTemplate_underground
+Clouds: 0.9047885
+Effects: WaterLights-1-20-20, WaterDepth-0.03093355-494.6615-465.4917, 
+PlacedObjects: CustomDecal><-203.578><-55.89376><0~778.4938~1369.004~773.5135~1368.293~0~242.6073~-15.65214~0~1~1~blackrust1~1~1~1~1~1~1~1~1, DayNightSettings><226.9942><268.8537><5~8.660254~549~549, Mushroom><309.4183><549.7761><0~0~2~3, Mushroom><287.0507><551.1099><0~0~2~3, 

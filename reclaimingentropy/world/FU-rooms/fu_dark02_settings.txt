@@ -1,0 +1,7 @@
+Template: fu_settingstemplate_dark
+Palette: 11
+EffectColorA: 11
+Effects: Bloom-0-30-30, VoidMelt-0.1082654-20-20, FireFlies-0.4253288-703.0792-558.6531, 
+PlacedObjects: LightSource><443.7167><157.4262><1~EffectColor1~-50.51349~300.6312~50~86.60252~0~0~None~0~0, LightSource><444.4678><155.7039><0.07974442~EffectColor1~-129.4854~275.7302~-85.17706~-92.68501~0~1~None~0~0, 
+AmbientSounds: OMNI><Weird Deep Hole.wav><713.2137><329.6376><0.159737><1, 
+FadePalette: 10, 0.7065217

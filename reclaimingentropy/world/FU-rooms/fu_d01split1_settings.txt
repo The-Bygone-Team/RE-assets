@@ -1,0 +1,2 @@
+Template: FU_SettingsTemplate_dark
+FadePalette: 10, 0.9536003, 0.9047893, 0.8042573

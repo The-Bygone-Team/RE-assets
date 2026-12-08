@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.7810576
+BkgDroneVolume: 0
+Palette: 543
+EffectColorA: 6
+EffectColorB: 18
+Effects: DayNight-1-20-20, Fog-0.1082654-89.05103-75.53334, RedSwarmer-0.1082654-30-30, Darkness-0.3093295-760.7073-386.4802, 
+PlacedObjects: WaterNut><301.3903><268.4222><0~0~2~3, WaterNut><355.2563><299.6077><0~0~2~3, KarmaFlower><715.9866><335.2919><0~0~5~7, CustomDecal><-123.1578><-55.9515><0~774.9365~1366.158~765.6876~1358.332~0~-111.699~60.47396~0~1~0~rust1~0~1~0.5~1~0.5000001~1~0.5~1, DayNightSettings><226.9942><268.8537><5~8.660254~544~544, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><745.2571><500.7097><0.4149349><1, OMNI><Basic Mech.ogg><388.0826><274.7495><0.2525359><1, OMNI><SO_NAT-LilDrips.ogg><697.0536><251.6606><0.5><1, 
+FadePalette: 576, 0.5026608

@@ -1,0 +1,4 @@
+Template: PY_SettingsTemplate_underground
+BkgDroneVolume: 0
+PlacedObjects: CustomDecal><143.1467><103.4425><-244.7416~609.8782~670.3521~620.55~796.9917~-51.22501~0~0~0~1~0~blackrust1~1~1~1~1~1~1~1~1, DayNightSettings><226.9942><268.8537><5~8.660254~549~549, 
+AmbientSounds: SPOT><AM_IND-Utility02.ogg><715.7169><374.8389><0.3066685><0.8329613><237.3825><284.4201><-155.5918><-179.7814><0><0.3938645, 

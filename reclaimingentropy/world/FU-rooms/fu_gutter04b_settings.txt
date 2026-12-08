@@ -1,0 +1,6 @@
+Clouds: 0.7578579
+Grime: 0.3994681
+Effects: SkyAndLightBloom-0-50-50, Fog-0.193331-20-20, DayNight-1-666.1625-565.1354, 
+PlacedObjects: ReliableSpear><341.3289><212.7113><, ReliableSpear><389.6844><217.0699><, WaterNut><950.5266><228.9625><0.7114258~-115.9677~2~3, WaterNut><918.1452><238.8596><-34.15002~-141.5802~2~3, WaterNut><819.6179><217.2157><-44.11053~-130.1969~2~3, WallMycelia><1056.721><115.6851><0~100, WallMycelia><423.6475><94.68292><0~100, WallMycelia><242.3678><89.00358><0~100, BlinkingFlower><109.0487><385.6499><, BlinkingFlower><236.575><389.4344><, BlinkingFlower><200.4539><462.2237><, BlinkingFlower><250.7432><358.4817><, BlinkingFlower><201.8775><271.1961><, BlinkingFlower><426.479><230.3515><, BlinkingFlower><539.823><232.9506><, BlinkingFlower><1063.644><549.2585><, DayNightSettings><532.185><318.1723><5~8.660254~543~559, LightSource><225.8786><274.6><0.1570773~EffectColor2~239.05~334.7813~404.3062~-323.1974~0~0~None~0~1, LightSource><952.6492><243.7952><0.2112095~EffectColor2~-424.7406~299.9198~-288.6542~-223.5933~0~0~None~0~1, LightSource><517.6464><211.877><0.1261437~EffectColor2~56.20523~275.7302~50~86.60254~0~0~None~0~1, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><727.1488><487.3376><0.4690664><0.6659225><133.9664><635.0282><101.9561><-245.947><0><1, 
+FadePalette: 4, 0.2087975

@@ -1,0 +1,5 @@
+Template: GM_SettingsTemplate_underground
+BkgDroneVolume: 0
+Effects: Contrast-0.01546644-60-60, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 576, 0.409862

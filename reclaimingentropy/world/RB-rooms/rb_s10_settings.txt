@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.5026607
+Grime: 0.1288044
+BkgDroneVolume: 0
+Palette: 35
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~33~544, 
+AmbientSounds: OMNI><AM_ENV-WallHum.ogg><733.5007><426.5646><0.291202><1, 
+FadePalette: 37, 0.3093298

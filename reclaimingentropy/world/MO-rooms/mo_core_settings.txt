@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.3066691
+Palette: 5
+EffectColorA: 0
+EffectColorB: 6
+Effects: Darkness-0.7091826-20-20, DayNight-1-25-70, 
+PlacedObjects: DevToken><477.6523><371.3705><132.924~-23.48126~226.3709~20.04376~0~Default~~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1, ExitSymbolHidden><645.6826><369.8848><, DayNightSettings><-206.1733><-51.09985><5~8.660254~10~33, 
+AmbientSounds: OMNI><SO_NAT-LilDrips.ogg><779.5705><408.7256><0.1520041><1, OMNI><SO_WAT-MoreDrips.ogg><777.0773><495.1238><0.1520041><1, OMNI><SO_WAT-ProperDrips.ogg><778.3472><585.6593><0.1520047><1, OMNI><AM_ENV-LushNight.ogg><779.4243><315.4847><0.5077329><1, 
+WetTerrain: OFF

@@ -1,0 +1,12 @@
+Template: AQ_SettingsTemplate_subway
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+Grime: 0.1752044
+EffectColorA: 14
+EffectColorB: 14
+Effects: LightRain-0-15.09897-70.59271, FireFlies-0-254.1885-89.13021, Fog-0-96.24478-104.0708, VoidMelt-0.1082656-30-30, WaterDepth-0.03866643-668.2177-442.6854, WaterLights-1-548.6136-561.4199, 
+PlacedObjects: BubbleGrass><548.1597><1775.08><0~0~4~9, BubbleGrass><403.5177><1947.127><0~0~4~9, BubbleGrass><467.38><1636.383><0~0~4~9, 
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><815.9872><327.4565><0.5><1, 
+Triggers: RegionBump<tA>event<tB>MusicEvent<eA>songName<eB>bm_sb_filter<eA>vol<eB>0.3<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>0<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>883.2609<tB>384.0808<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB>, 
+FadePalette: 10, 0.2087975, 0.5026608, 0.9047893

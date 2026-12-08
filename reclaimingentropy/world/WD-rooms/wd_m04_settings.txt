@@ -1,0 +1,4 @@
+Effects: SilenceWater-0.510394-30-30, WaterDepth-0.03093353-861.0229-513.1198, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, Vine><739.0367><319.7164><-256.8364~167.5885, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>triptrap<eA>vol<eB>0.3<eA>prio<eB>0.8557295<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>448.3811<tB>408.0713<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>4347.968<tB>209.6848<tA>handlePos<tB>-93.69482<tB>-84.44594, 
+FadePalette: 0, 0, 0, 0, 0, 0

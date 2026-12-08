@@ -1,0 +1,7 @@
+Template: fu_settingstemplate_dark
+EffectColorA: 11
+Effects: VoidMelt-0.1082656-66.99582-64.15, Bloom-0-390.749-223.5563, HeatWave-0-20-20, FireFlies-0.5799932-30-30, 
+PlacedObjects: LightSource><755.6838><380.9872><0.4354739~EffectColor1~-231.9354~254.3864~-539.799~-25.80786~0~0~None~0~0, LightSource><754.4448><384.2784><0.04881121~EffectColor1~78.97186~148.3792~-403.9104~145.6536~0~1~None~0~0, Vine><854.5793><391.0254><-66.87708~164.0313, WaterNut><655.0251><338.9551><0~0~2~3, WaterNut><685.4761><330.2002><0~0~2~3, WaterNut><601.5794><333.069><0~0~2~3, 
+AmbientSounds: OMNI><AM_SUB-MysticCave2.ogg><383.0889><268.0758><0.3066693><1, SPOT><SO_WAT-Splashes.ogg><729.7958><410.2685><0.4072007><0.763364><802.1302><384.9445><-118.5959><-21.83765><0><0.5407954, OMNI><Weird Deep Hole.wav><715.0995><324.0468><0.1597376><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_94 - weathered steps<eA>vol<eB>0.3077326<eA>prio<eB>0.9407952<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>699.1479<tB>396.1151<tA>fireChance<tB>1<tA>entrance<tB>1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>296.2282<tB>377.9057<tA>handlePos<tB>-62.39075<tB>-140.6512, 
+FadePalette: 10, 0.7065217

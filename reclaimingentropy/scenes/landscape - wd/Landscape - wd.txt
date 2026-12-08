@@ -1,0 +1,11 @@
+wd_landscape - background : 15
+wd_landscape - grass : 10
+wd_landscape - midsprouts : 8 
+wd_landscape - vine : 7
+wd_landscape - midthing : 6
+wd_landscape - rightsprout : 4
+wd_landscape - tree : 5
+wd_landscape - wormgrass : 2
+wd_landscape - palms : 3
+
+

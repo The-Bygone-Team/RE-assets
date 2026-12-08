@@ -1,0 +1,15 @@
+CeilingDrips: 0
+RainIntensity: 1
+RumbleIntensity: 0
+WaveSpeed: 0.8811957
+WaveLength: 0.08747731
+WaveAmplitude: 0.05423239
+SecondWaveLength: 0
+SecondWaveAmplitude: 0.6187595
+Clouds: 0.9047898
+Palette: 582
+Effects: BorderPushBack-1-1048.808-377.9031, 
+PlacedObjects: DeadSeedCob><1374.486><377.7199><, SeedCob><1003.837><431.3244><0~0~7~10, DeadSeedCob><753.2654><533.2041><, DeadSeedCob><858.0332><446.514><, LanternOnStick><807.2227><499.9943><-38.41875~-119.8406, CustomDecal><486.6127><483.9611><-29.88125~235.6511~138.8927~233.5167~116.126~-1.422913~-396.2822~-327.761~0~1~0~lc_entrymarksb~0.8022768~0.1392139~1~0.1392139~0.8216304~0.1392139~1~0.1392139, CustomDecal><227.1079><587.2936><-13.51773~358.0219~259.1291~351.6187~181.5802~-14.94062~564.1835~270.3864~0~1~0~lc_scavmarks8~0.7757356~0.0386671~1~0.0386671~1~0.0386671~0.7912014~0.0386671, CustomDecal><205.5786><538.1635><-2.845825~69.1698~74.86145~71.30414~61.34375~-4.980164~208.4573~-72.47128~0~1~0~scavmark cross~0.5~0.1546651~0.5~0.1546651~0.5~0.1546651~0.5~0.1546651, ExitSymbolHidden><231.921><650.1579><, LanternOnStick><594.037><1062.552><-9.248901~-98.49686, LanternOnStick><274.9875><1107.439><27.0354~-156.125, LanternOnStick><84.98416><513.3292><-15.6521~-115.5719, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, ReliableSpear><34.27202><451.7408><, ReliableSpear><151.5068><465.9966><, ReliableSpear><149.3332><490.6775><, ReliableSpear><123.6171><445.1146><, ReliableSpear><123.7766><485.9324><, ReliableSpear><61.14107><443.2161><, ReliableSpear><15.46219><475.7865><, ReliableSpear><92.9241><470.3741><, 
+Triggers: RegionBump<tA>event<tB>MusicEvent<eA>songName<eB>grey curtains<eA>vol<eB>0.3<eA>prio<eB>0.8247966<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>14<eA>rest<eB>5<eA>fadeIn<eB>46.39932<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>688.9017<tB>422.9174<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>, 
+FadePalette: 2, 0.05413271, 0.05413271, 0.05413271
+WetTerrain: OFF

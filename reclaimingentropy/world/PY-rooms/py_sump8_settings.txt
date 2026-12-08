@@ -1,0 +1,10 @@
+Template: PY_SettingsTemplate_canal
+Clouds: 0.8815898
+BkgDroneVolume: 0
+Palette: 34
+EffectColorA: 10
+Effects: HeatWave-0.2010642-50-50, 
+PlacedObjects: CustomDecal><-203.0845><-2.565984><0~775.6479~2360.777~772.0906~2360.066~0~224.1094~283.8718~0~1~0~rust2~0.5~1~0.5~1~0.5~1~0.5~1, Stowaway><1348.885><340.3024><-3.557312~-99.20833, 
+AmbientSounds: SPOT><AM_WIN-HowlingWnd.ogg><658.0084><102.6078><0.3298685><0.4014457><1169.848><-0.9766231><-1.916748><170.2561><0><0.3010639, 
+FadePalette: 8, 0.603193, 0.603193
+MorePalette0: 576, 0.08506576, 0.09279865

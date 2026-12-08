@@ -1,0 +1,12 @@
+Template: AQ_SettingsTemplate_depths
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 1
+Palette: 10
+EffectColorA: 13
+EffectColorB: 13
+Effects: VoidMelt-0.703725-20-20, VoidSpawn-0.5181274-22.88544-89.05104, FairyParticles-0.7423912-265.4927-84.7823, 
+PlacedObjects: FairyParticleSettings><0.6391144><153.7754><4.999985~8.660248~1~7.065217~37.5~0~3.534896~5.863743~60~180~40~100~0~27.91722~164.2541~198.8681~0.1086956~0.1413043~1~1~0.4347826~0.5217391~0.7065217~0.2717391~9.51087~Star_Thin~SIN_IO~SIN_IO~64.78259~1~0.6521739, 
+AmbientSounds: OMNI><AM_SUB-MysticCave1.ogg><708.4803><234.7394><0.5><1, OMNI><AM_SUB-MysticCave2.ogg><811.1741><384.665><0.5><1, OMNI><AM_ENV-SubTerr.ogg><713.249><445.48><0.5><1, OMNI><AM_SUB-CaveTone.ogg><809.8149><311.3668><0.5><1, OMNI><AM_SUB-BlankState.ogg><803.1706><153.0956><0.5><1, OMNI><SO_WAT-LilDrips.ogg><744.5182><514.8088><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><747.7371><503.0283><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><748.9967><463.6189><0.5><1, OMNI><SO_WAT-RainishDrips.ogg><748.4984><441.4444><0.5><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>na_37 - else6<eA>vol<eB>0.3<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>1<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>0<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>1<eA>stopAtGate<eB>1<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>983.3748<tB>287.7208<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>474.4478<tB>1999.12<tA>handlePos<tB>-147.0543<tB>-99.3866, 
+FadePalette: 75, 0, 0.03093305, 0.09279881

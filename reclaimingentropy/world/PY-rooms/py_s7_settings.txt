@@ -1,0 +1,4 @@
+Template: PY_SettingsTemplate_deepunderground
+BkgDroneVolume: 0
+Effects: HeatWave-0.1957429-30-30, 
+FadePalette: 8, 0.4021286

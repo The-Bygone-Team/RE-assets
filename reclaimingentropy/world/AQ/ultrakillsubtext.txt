@@ -1,0 +1,4 @@
+base : aquifer tunnels
+aquifer tunnels : 1 : drowning in entropy
+melting depths : 0 : melting depths
+farflung beach : -1 : farflung beach

@@ -1,0 +1,7 @@
+Template: AQ_SettingsTemplate_subway
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+Effects: LightRain-0-30-30, DayNight-1-20-20, 
+PlacedObjects: LightSource><181.6434><392.4674><0.1648102~Environment~266.7969~178.9718~50~86.60254~1~1~None~0~0, InsectGroup><720.3149><304.3578><-187.825~161.1854~0~0~RockFlea~0.5, KarmaFlower><398.3474><349.1962><0~0~5~7, GooieDuck><103.5175><338.2067><0~0~2~3, GooieDuck><295.0002><417.4061><0~0~2~3, GooieDuck><224.7818><387.3627><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544,
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><786.6209><334.3708><0.2602698><1, OMNI><AM_WIN-SubWnd.ogg><499.7598><488.5925><0><1, 

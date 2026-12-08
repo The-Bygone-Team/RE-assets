@@ -1,0 +1,18 @@
+Template: AQ_SettingsTemplate_depths
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Grime: 0
+Palette: 10
+EffectColorA: 14
+EffectColorB: 15
+Effects: VoidMelt-0.6031939-477.4677-79.05104, VoidSpawn-0.6031929-444.0292-136.6792, FairyParticles-0.5026607-20-20, 
+PlacedObjects: LightSource><40.08612><27.57266><1~EffectColor2~621.1034~418.0219~853.2365~544.0702~0~1~None~0~0, LightSource><42.77187><33.36874><1~EffectColor2~1356.751~774.4625~306.8365~513.4776~0~0~None~0~0, FairyParticleSettings><328.9818><202.7922><4.999985~8.660248~1~7.065217~37.5~0~3.534896~5.863743~60~180~40~100~0~27.91722~164.2541~198.8681~0.1086956~0.1413043~1~1~0.4347826~0.5217391~0.7065217~0.2717391~9.51087~Star_Thin~SIN_IO~SIN_IO~64.78259~1~0.6521739, GooieDuck><436.2863><880.7849><-83.95203~-156.5208~2~3, GooieDuck><410.4412><968.4073><0~0~2~3, GooieDuck><528.5225><911.4946><-88.93231~-133.0427~2~3, GooieDuck><658.1833><1200.61><-88.93231~-133.0427~2~3, GooieDuck><604.1125><1162.903><-88.93231~-133.0427~2~3, BubbleGrass><920.0755><835.7216><0~0~4~9, Mushroom><484.3452><741.5026><0~0~2~3, Mushroom><532.6904><681.2943><0~0~2~3, Mushroom><463.8394><737.8578><0~0~2~3, 
+AmbientSounds: OMNI><AM_SUB-MysticCave1.ogg><563.3351><229.6122><0.5><1, OMNI><AM_ENV-SubTerr.ogg><736.3448><447.6781><0.5><0.6659237, OMNI><AM_IND-Utility01.ogg><546.4197><424.3375><0.5077335><1, SPOT><SO_SFX-Pulse.ogg><787.7233><206.7053><1><0.5963241><44.96497><37.22824><138.9519><146.0666><0><0.4634618, OMNI><SO_WAT-LilDrips.ogg><758.8231><521.3005><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><758.4006><502.8921><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><755.7133><459.8651><0.5><1, OMNI><SO_WAT-RainishDrips.ogg><758.737><441.8081><0.5><1, OMNI><SO_WAT-Splashes.ogg><809.4851><329.8921><0.3066685><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>na_37 - else6<eA>vol<eB>0.3<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>1<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>0<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>1<eA>stopAtGate<eB>1<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>378.4235<tB>407.0878<tA>fireChance<tB>1<tA>entrance<tB>2<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>961.1119<tB>433.9733<tA>handlePos<tB>-76.61987<tB>-186.1845, 
+FadePalette: 75, 0.03866594, 0.1082654, 0.06959932
+MorePalette0: 75, 0.1082658, 0.3015966, 0.2010651

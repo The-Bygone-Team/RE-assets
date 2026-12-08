@@ -1,0 +1,6 @@
+Template: fd_settingstemplate_aerie2
+WaveSpeed: 0.4991497
+WaveLength: 0.9995748
+WaveAmplitude: 3.799357E-07
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0

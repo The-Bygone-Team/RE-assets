@@ -1,0 +1,15 @@
+Template: NONE
+DangerType: None
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04676946
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 1
+Grime: 1
+Palette: 41
+EffectColorA: 5
+EffectColorB: 17
+Effects: SSSwarmers-1-20-20, Contrast-0-30-30, SunBlock-1-40-40, ZeroG-1-50-50, 
+PlacedObjects: UpsideDownWaterFall><457.4325><330.0225><102.0552~328.2989~1~5~1~291.6979~-25.61255~5~Water~True~1, CustomDecal><2640.998><281.132><-132.3313~277.6271~234.2281~402.1323~345.2156~38.41876~-249.7219~-183.5563~0~1~0~matriarchfanartnobg~1~0~1~0~1~0~1~0, 
+FadePalette: 10, 0, 0, 1

@@ -1,0 +1,19 @@
+Template: RB_SettingsTemplate_underground
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.57226
+Grime: 0.5
+BkgDroneVolume: 0.03093288
+WaterReflectionAlpha: 1
+EffectColorA: 16
+Effects: WaterLights-1-40-40, WaterGlowworm-0.317063-30-30, HeatWave-0.06186593-50-50, 
+PlacedObjects: LightSource><810.9223><102.9951><1~EffectColor1~293.8323~693.3563~50~86.60254~1~0~None~0~0, LightFixture><447.2216><592.2607><RedLight~17.32051~-10~85, LightFixture><810.898><122.9688><DeepProcessing~17.32051~-10~34, LightFixture><731.6689><277.4221><RedSubmersible~17.32051~-10~19, LightFixture><1030.578><1078.699><RedLight~-80.86072~128.7344~51, SteamPipe><1134.428><986.1672><57.62817~98.57709, ReliableSpear><1014.693><598.7993><, ReliableSpear><1169.721><668.8906><, 
+AmbientSounds: SPOT><Weird Deep Hole.wav><733.523><326.7524><0.5><1><811.6293><108.2992><-74.4856><97.68738><0><0.772792, SPOT><AM_IND-SuperStructure.ogg><659.9332><457.9784><0.2602685><0.7633617><814.1655><113.5971><-35.35534><-35.35534><0><0.6722598, SPOT><AM_IND-SuperStructure.ogg><779.8985><209.2599><0.3066685><0.8190408><1279.9><948.8566><-35.35534><-35.35534><0><0.1, 
+FadePalette: 45, 0.3093298, 0.3015964, 0.4021285, 0.5026607, 0.4098619
+MorePalette0: 540, 0, 0, 0.2010651, 0.3015959, 0

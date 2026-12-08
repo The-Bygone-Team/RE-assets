@@ -1,0 +1,9 @@
+Template: PY_SettingsTemplate_canal
+Clouds: 0.6186596
+Grime: 0.1752037
+BkgDroneVolume: 0
+Effects: WaterLights-1-50-50, 
+PlacedObjects: CustomDecal><-201.0287><-50.43042><-1.422917~767.1105~1369.716~770.6677~1365.447~0~318.7333~261.8167~0~1~0~blackrust1~0.5~1~0.5~1~0.5~1~0.5~1, Mushroom><173.8978><326.1083><0~0~2~3, Mushroom><152.3065><324.0067><0~0~2~3, Mushroom><754.0311><307.9707><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+Triggers: RegionBump<tA>event<tB>MusicEvent<eA>songName<eB>subsubsub<eA>vol<eB>0.3<eA>prio<eB>0.8325301<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>14<eA>rest<eB>5<eA>fadeIn<eB>27.8392<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>934.6598<tB>387.2666<tA>fireChance<tB>1<tA>entrance<tB>1<tA>karma<tB>0<tA>slugcats<tB>, 
+FadePalette: 34, 0.5026608
+MorePalette0: 8, 0.5026616

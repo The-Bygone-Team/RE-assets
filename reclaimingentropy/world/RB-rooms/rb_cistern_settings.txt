@@ -1,0 +1,16 @@
+Template: RB_SettingsTemplate_underground
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.8970566
+Grime: 1
+Palette: 576
+EffectColorB: 6
+Effects: DayNight-1-20-20, RockFlea-0.1778647-191.501-77.66771, 
+PlacedObjects: WaterNut><809.0193><306.0119><0~0~2~3, WaterNut><780.7524><281.33><0~0~2~3, CustomDecal><-201.3778><-52.40833><0~765~1366~764~1357~0~1089~283~0~1~1~rust1~1~1~0.3586957~1~1~1~1~1, CustomDecal><-99.30246><-18.47495><-57.62813~451.9344~1215.329~441.974~1066.634~18.49791~0~0~0~1~0~dirtywaterline~1~1~1~1~0~1~0~1, DayNightSettings><226.9942><268.8537><5~8.660254~575~544, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><734.2031><491.5664><0.5><1><640.0564><589.6841><-15.43457><-157.7262><0><0.316531, OMNI><SO_WAT-Splashes.ogg><736.6868><420.3366><0.2370692><1, OMNI><SO_WAT-ProperDrips.ogg><741.8665><457.0224><0.5><1, OMNI><SO_WAT-LilDrips.ogg><735.8263><518.7806><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><736.769><504.9357><0.5><1, OMNI><am_sub-cavetone.ogg><733.8616><179.0171><0.5><1, SPOT><SO_WAT-Splashes.ogg><552.6821><153.0078><0.5><1><665.6457><138.1129><-210.3553><-49.35535><0><0.2086958, 

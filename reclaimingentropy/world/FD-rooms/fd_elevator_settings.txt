@@ -1,0 +1,8 @@
+Template: fd_settingstemplate_aerie2
+WaveSpeed: 0.49818
+WaveLength: 0.99909
+WaveAmplitude: 3.127764E-05
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+AmbientSounds: OMNI><MSC-Subtundra.ogg><437.0516><327.2752><0.3066691><1, 
+FadePalette: 33, 0.5026608, 0.5026608, 0.5026608, 0.5026607, 0.5026607

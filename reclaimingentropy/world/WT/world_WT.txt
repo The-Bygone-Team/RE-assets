@@ -1,0 +1,82 @@
+ROOMS
+GATE_SO_WT : DISCONNECTED, WT_B04 : GATE
+GATE_TK_WT : DISCONNECTED, WT_C11 : GATE
+GATE_WT_GM : WT_A19, DISCONNECTED, DISCONNECTED, DISCONNECTED : GATE
+GATE_WT_MO : WT_C13, DISCONNECTED, DISCONNECTED : GATE
+GATE_WT_PY : WT_A28, DISCONNECTED : GATE
+WT_S1 : WT_A20 : SHELTER
+WT_S2 : WT_A21 : SHELTER
+WT_S3 : WT_B04 : SHELTER
+WT_S4 : WT_A24 : SHELTER
+WT_S5 : WT_A10 : SHELTER
+WT_S6 : WT_C13 : SHELTER
+WT_A06 : WT_A24, WT_C05 : SWARMROOM
+WT_A10 : WT_C11, WT_S5, WT_B06
+WT_A18 : WT_C05, WT_A17
+WT_A19 : WT_A24, GATE_WT_GM, DISCONNECTED
+WT_A21 : WT_C04, WT_S2
+WT_A24 : WT_A06, WT_A19, WT_S4
+WT_C05 : WT_A06, WT_A18 : SCAVOUTPOST
+WT_C11 : GATE_TK_WT, WT_B09, WT_A10
+WT_C13 : WT_D01, GATE_WT_MO, WT_S6
+WT_D01 : WT_C13, WT_B14 : SCAVOUTPOST
+WT_A04 : WT_A26, WT_B15
+WT_A07 : WT_A14, WT_B04, WT_C02
+WT_A11 : WT_B06, WT_C03
+WT_A14 : WT_A15, WT_C02, WT_A07
+WT_A15 : WT_B13, WT_A20, WT_A14
+WT_A16 : WT_A25, WT_B05, WT_A17, WT_A27
+WT_A17 : WT_A18, WT_A23, WT_A16
+WT_A20 : WT_S1, WT_A15
+WT_A22 : WT_B02, WT_C14
+WT_A23 : WT_C02, WT_A17
+WT_A25 : WT_C04, WT_A16
+WT_A26 : WT_B05, WT_A04
+WT_A27 : WT_A16 : SCAVTRADER
+WT_A28 : WT_C15, DISCONNECTED, GATE_WT_PY
+WT_B02 : WT_C01, WT_A22 : SWARMROOM
+WT_B03 : WT_C01, WT_C04
+WT_B04 : WT_B12, WT_A07, GATE_SO_WT, WT_S3
+WT_B05 : WT_C14, WT_A26, WT_A16
+WT_B06 : WT_A10, WT_C04, WT_A11
+WT_B07 : WT_B09, WT_B14
+WT_B08 : WT_C01, WT_C04, WT_C02
+WT_B09 : WT_C11, WT_B07 : SWARMROOM
+WT_B12 : WT_B13, WT_B04
+WT_B13 : WT_A15, WT_B12 : SWARMROOM
+WT_B14 : WT_B07, WT_C03, WT_D01 : SCAVTRADER
+WT_B15 : WT_C03, WT_A04
+WT_C01 : WT_B02, WT_B03, WT_B08
+WT_C02 : WT_A14, WT_B08, WT_A07, WT_A23, DISCONNECTED
+WT_C03 : WT_B14, WT_A11, WT_B15
+WT_C04 : WT_B03, WT_B08, WT_B06, WT_A21, WT_A25
+WT_C14 : WT_A22, WT_C15, WT_B05
+WT_C15 : WT_C14, DISCONNECTED, WT_A28
+END ROOMS
+
+CREATURES
+WT_A04 : 2-RedLizard-{Ignorecycle}
+WT_A10 : 3-Centiwing
+WT_A16 : 5-SmallCentipede-2, 6-Centipede-{0.5}
+WT_A17 : 3-CyanLizard, 3-LanternMouse-{Ignorecycle}-4
+WT_A23 : 2-Centipede, 2-Centipede-{Night}-2
+WT_A24 : 3-ZoopLizard-{Ignorecycle}
+WT_A25 : 2-Centipede, 2-Centipede-{Night}-2, 3-SmallCentipede-3
+WT_B03 : 2-CyanLizard-{Ignorecycle}, 3-Centiwing-2
+WT_B05 : 3-CyanLizard-{Night}-2
+WT_B06 : 4-YellowLizard-5
+WT_B07 : 2-Centiwing, 3-ZoopLizard-{Ignorecycle}
+WT_B08 : 4-TrainLizard-{Ignorecycle}
+WT_B09 : 2-Centiwing, 3-WhiteLizard-{Ignorecycle}
+WT_B12 : 3-Centiwing-2
+WT_B13 : 2-YellowLizard-5
+WT_B15 : 2-Centipede-{0.2}-2, 2-Centipede-{Night}-2, 3-SmallCentipede-4
+WT_C01 : 4-YellowLizard-5
+WT_C02 : 5-YellowLizard-3
+WT_C04 : 5-LanternMouse-{Ignorecycle}-6, 6-EelLizard-{Ignorecycle}, 7-TentaclePlant
+WT_C05 : 3-YellowLizard-3, 4-YellowLizard-3
+WT_C11 : 3-CyanLizard, 4-WhiteLizard-{Ignorecycle}
+WT_D01 : 2-LanternMouse-{Ignorecycle}-5
+OFFSCREEN : 0-Vulture-4, 0-Scavenger-16, 0-ScavengerElite-{Ignorecycle}-4, 0-MirosVulture-{Night}-2
+
+END CREATURES

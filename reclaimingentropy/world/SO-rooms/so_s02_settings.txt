@@ -1,0 +1,21 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.3247963
+Grime: 0.182937
+BkgDroneVolume: 0
+Palette: 3
+EffectColorB: 19
+Effects: DayNight-1-20-20, SkyAndLightBloom-0.5205388-30-30, HeatWave-0.1005322-40-40, Ant-1-50-50, 
+PlacedObjects: LightSource><342.8561><403.4797><0.06427798~Environment~424.0291~-287.7448~471.8948~33.95465~1~1~None~0~0, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><712.134><503.0198><0.5><1.208797, OMNI><SO_IND-HVAC.ogg><737.7455><415.9523><0.206137><1, 
+FadePalette: 535, 0.2087976
+WetTerrain: OFF
+MorePalette0: 14, 0.502661

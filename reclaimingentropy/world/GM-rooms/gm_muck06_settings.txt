@@ -1,0 +1,18 @@
+Template: gm_settingstemplate_underground
+DangerType: Rain
+CeilingDrips: 1
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+BkgDroneVolume: 0
+Palette: 543
+EffectColorA: 6
+EffectColorB: 18
+Effects: Fog-0.4730186-20-20, DirtyWater-1-13.63647-88.33958, SilenceWater-0.5869565-192.2521-123.2406, Flies-0.3478261-299.0104-21.54166, DayNight-1-156.0469-106.9563, Contrast-0.007733718-30-30, 
+PlacedObjects: LightSource><659.4677><393.6974><0.173913~Environment~-384~72~50~86.60254~1~0~None~0~0, WaterNut><779.0642><366.176><0~0~2~3, WaterNut><805><383><0~0~2~3, WaterNut><757><361><0~0~2~3, InsectGroup><495.1954><347.7924><-221~96~0~0~FireFly~0.5, LightSource><656.3007><581.1848><0.173913~Environment~-779~18~50~86.60254~0~0~None~0~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><SO_WAT-Pour.ogg><721.2592><387.4498><0.1847826><0.8043478, OMNI><SO_WAT-LilDrips.ogg><707.3438><514.1251><0.5><1, OMNI><AM_ENV-CricketsWnd.ogg><341.9171><411.8233><0.326087><0.8043478, OMNI><waterGurgleLOOP2.wav><561.2666><297.5694><0.3043478><1, OMNI><SO_SFX-LakeBottom.ogg><825.7123><91.21638><0.3221356><0.9304004, SPOT><SO_WAT-TubWater.ogg><723.5989><384.7031><0.3917342><0.8747224><468.2478><306.549><-83.02304><-63.81366><0><1, 
+FadePalette: 46, 0.3716709

@@ -1,0 +1,8 @@
+priming : true
+size : 1
+minkarma : -1
+minkarmacap : 1
+radius : 2
+echosong : NA_42 - Else8
+room : RB_WALL
+defaultflip : 1

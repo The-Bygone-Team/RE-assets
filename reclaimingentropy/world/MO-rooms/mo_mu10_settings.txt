@@ -1,0 +1,20 @@
+Template: mo_settingstemplate_citadel
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0.06
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 1
+Grime: 0.3066688
+Palette: 5
+EffectColorA: 13
+EffectColorB: 6
+Effects: Darkness-0.5026608-20-76.91667, DayNight-1-20-20, 
+PlacedObjects: DayNightSettings><1652><-36><5~8.660254~10~33, RottenDangleFruit><2229.671><535.844><0~0~0~3, 
+AmbientSounds: OMNI><RWTW_AmbEmpty.ogg><308.9461><254.2554><0.5><1, OMNI><RWTW_AmbDrips_01.ogg><309.5504><181.212><0.3066688><1, OMNI><SO_WAT-OpenFlow.ogg><309.47><107.478><0.3066688><1, OMNI><SO_WAT-LightFlow.ogg><309.2332><28.79966><0.5077335><1, OMNI><AM_ENV-SubTerr.ogg><309.6505><330.9477><0.5><1, OMNI><AM_WIN-SubWnd.ogg><312.3854><406.3922><0.5><1, OMNI><AM_ENV-LushNight.ogg><313.6541><481.9592><0.5><1, 
+FadePalette: 10, 0.5026608, 0.5026607, 0.5026608
+WetTerrain: OFF

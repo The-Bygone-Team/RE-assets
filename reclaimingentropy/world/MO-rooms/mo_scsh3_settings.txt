@@ -1,0 +1,20 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.4699477
+WaveLength: 0.9849738
+WaveAmplitude: 1.933574E-07
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3093298
+BkgDroneVolume: 0
+Palette: 15
+EffectColorA: 6
+EffectColorB: 21
+Effects: Darkness-0.3015964-20-20, 
+PlacedObjects: LightSource><382.883><237.3994><0.326087~Environment~-451~294~-552~307.6025~1~0~None~0~0, LightSource><446.1412><189.4178><0.1413043~Environment~-66~210~-621~266.6025~1~1~None~0~0, LightSource><536.9219><727.3978><0.2717388~White~4~-94~-709~-356.3975~1~1~None~0~0, LightSource><700.5114><372.1765><0.1195652~Environment~17~129~-870~-95.39746~1~1~None~0~0, LightSource><606.9603><117.9808><0.06521723~Environment~-92~11~-779~58.60254~1~1~None~0~0, DangleFruit><92.80884><548.9412><-367~-509~2~3, DangleFruit><129.2696><573.301><105~-633~2~3, DangleFruit><378.2078><581.9455><-403~-633~2~3, DangleFruit><319.6033><580.3287><-494~-458~2~3, DangleFruit><239.0521><365.5289><-262~-343~2~3, InsectGroup><129.098><234.0757><0~100~27.26044~187.5396~Moth~0.3804348, InsectGroup><788.6509><114.9237><-1~92~0~0~RockFlea~0.2391304, BlueToken><834.0121><575.4496><5~59~35~-616~1~BigSpider~White|Yellow|Red|Rivulet|Artificer|Spear|Gourmand~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0, DeadTokenStalk><872.8019><551.0273><4~83, LanternOnStick><214.9418><548.9618><0~-29.48535, LanternOnStick><257.0358><149.6842><0~-35.17709, 
+AmbientSounds: SPOT><AM_WIN-SubWnd.ogg><882.2062><565.8812><0.3049925><1><602.9573><694.8572><-219.3553><-117.3553><0><0.3391306, SPOT><SO_NAT-LilDrips.ogg><699.9282><562.144><0.1304348><1><226.3115><64.56691><-161.3553><-49.35535><0><0.4152175, OMNI><AM_IND-Fabrik01.ogg><741.9023><309.2522><0.1597383><1, OMNI><AM_IND-Fabrik02.ogg><739.1845><237.8694><0.1520041><1, OMNI><AM_WIN-SubWnd.ogg><744.0009><493.307><0.3762691><1, OMNI><AM_ENV-LushNight.ogg><745.3256><415.4595><0.3066691><1, SPOT><AM_ENV-Outside.ogg><547.0319><369.2014><0.5><1><604.4255><709.9264><-286.5001><-216.0658><0><0.1, 
+WetTerrain: OFF

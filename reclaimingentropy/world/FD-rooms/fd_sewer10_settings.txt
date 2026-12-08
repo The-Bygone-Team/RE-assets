@@ -1,0 +1,15 @@
+Template: fd_settingstemplate_aerie2
+DangerType: Blizzard
+WaveSpeed: 0.5018889
+WaveLength: 0.9990556
+WaveAmplitude: 0.001045347
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.5722597
+Grime: 0
+Palette: 12
+EffectColorA: 12
+EffectColorB: 16
+Effects: DayNight-1-32.84586-52.75556, 
+AmbientSounds: OMNI><AM_IND-Warehouse01.ogg><267.6446><137.9413><0.2834688><1, OMNI><MSC-StructureStrain.ogg><1094.538><250.0274><0.1210725><0.1230498, OMNI><MSC-UnrelentingBreakage.ogg><1128.337><369.1963><0.1674685><0.3227167, OMNI><AM_ENV-CityTone.ogg><457.6714><560.4502><0.3530685><0.7633617, 
+FadePalette: 33, 0.502661, 0.502661

@@ -1,0 +1,8 @@
+Template: FD_SettingsTemplate_ms2
+RumbleIntensity: 0
+Palette: 45
+EffectColorB: 16
+Effects: WaterDepth-1-670.3917-391.5, BrokenZeroG-0.3170629-323.9115-152.45, LightBurn-0.1546646-50-50, WaterLights-1-70-70, 
+PlacedObjects: LightFixture><463.4449><558.9696><RedLight~17.32051~-10~0, LightFixture><135.4983><465.3553><RedLight~17.32051~-10~9, LightFixture><387.7639><159.2709><RedLight~17.32051~-10~0, LightFixture><126.563><964.7213><RedLight~17.32051~-10~0, LightFixture><672.3018><1147.415><RedLight~17.32051~-10~40, LightFixture><168.8203><1723.127><RedLight~17.32051~-10~32, MSArteryPush><293.7612><631.6893><-3~-182, MSArteryPush><301.4003><389.7638><57~-160, MSArteryPush><387.6861><228.2614><9~-51, MSArteryPush><244.1608><200.5725><93~12, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><335.2696><434.0831><0.08240443><0.972161, OMNI><AM_WIN-SubWnd.ogg><517.1132><469.5386><0.1442705><1, OMNI><AM_ENV-LightWind.ogg><436.1071><534.3677><0><1, OMNI><AM_ENV-SubTerr.ogg><499.2242><424.5381><0.2293363><1, SPOT><SO_SFX-Heartbeat1.ogg><496.9272><329.124><0.5><1><361.8195><43.59716><107.6478><484.0093><0><1, 
+FadePalette: 27, 0.3040082, 0.2551971, 0.2010642, 0.1546649

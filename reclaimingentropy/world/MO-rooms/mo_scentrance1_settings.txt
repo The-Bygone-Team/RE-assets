@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3066688
+EffectColorA: 21
+EffectColorB: 6
+Effects: Darkness-0.5026608-20-20, DayNight-1-24-74, 
+PlacedObjects: DevToken><729.4104><117.8212><-50~-61~110.2761~105.2958~0~~~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1~0~0~0~1, LanternOnStick><169.2605><549.7749><0~-32.33124, LanternOnStick><767.219><530.0038><0.7114258~-28.06256, LanternOnStick><216.9195><352.9515><6.103516E-05~-28.06253, LanternOnStick><777.6205><329.6662><0~-30.19687, LanternOnStick><831.9855><106.5732><-0.7115479~-32.33124, LanternOnStick><348.3774><249.9079><-0.7114868~-25.21667, LanternOnStick><574.4581><250.0673><-0.7114258~-33.04266, LanternOnStick><362.8834><84.52852><0.7114258~-26.63957, DayNightSettings><-204.1306><-49.83928><5~8.660254~10~33, 
+AmbientSounds: SPOT><AM_ENV-NatWind.ogg><852.2857><526.5532><0.1557405><1><-65.71429><335.5532><388.6447><1.644653><0><1, OMNI><AM_WIN-SubWnd.ogg><842.3655><451.0735><0.4226685><1, 
+WetTerrain: OFF

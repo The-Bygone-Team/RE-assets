@@ -1,0 +1,21 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3066688
+WaterReflectionAlpha: 0.5050722
+Palette: 5
+EffectColorA: 21
+EffectColorB: 6
+Effects: SilenceWater-0.5026608-20-20, Darkness-0.5026605-29.28854-96.87709, DayNight-1-31-54, 
+PlacedObjects: CentipedeAttractor><1253.635><1120.648><89~166, CentipedeAttractor><1454.984><882.9493><0~100, CosmeticSlimeMold2><1646.593><549.7375><-5.69165~107.826, SlimeMold><1639.916><575.6032><156.5209~102.45~2~3, SlimeMold><1678.241><547.3605><138.7344~26.32396~2~3, SlimeMold><1606.069><561.8607><-14.94067~139.4458~2~3, LanternOnStick><317.6302><432.8255><0.7114563~-33.04269, LanternOnStick><692.6593><489.1136><0.7114868~-30.90833, LanternOnStick><1240.454><547.32><0.7114868~-30.90839, LanternOnStick><891.6965><589.0571><-1.422974~-31.61975, LanternOnStick><1522.987><390.0406><6.103516E-05~-34.46564, LanternOnStick><498.5085><1172.361><0~100, LanternOnStick><1088.405><769.2735><0.7114868~-32.33125, LanternOnStick><1135.834><946.8417><0.7114258~-28.06248, LanternOnStick><1615.39><911.6559><0.7115479~-31.6198, LanternOnStick><1691.356><1067.92><0.7113037~-31.61981, LanternOnStick><1081.645><1091.259><0.7113953~-32.33121, LanternOnStick><1461.372><1067.002><0.7114258~-28.0625, LanternOnStick><1251.2><1273.551><-6.103516E-05~-33.75415, LanternOnStick><1389.617><785.476><0.7115479~-31.61981, LanternOnStick><838.6233><888.887><-0.7114868~-30.90834, LanternOnStick><831.2379><1228.185><0~-23.79376, DayNightSettings><566.8079><715.3057><5~8.660254~10~33, 
+AmbientSounds: OMNI><RWTW_AmbEmpty.ogg><670.8718><395.1292><0.5><1, OMNI><RWTW_AmbDrips_02.ogg><742.1604><508.1139><0.1056048><1, OMNI><AM_WIN-SubWnd.ogg><869.3065><418.1375><0.5><1, OMNI><AM_IND-Fabrik01.ogg><748.37><316.0248><0.1520047><1, OMNI><AM_IND-Fabrik02.ogg><748.8975><238.1226><0.159737><1, 
+FadePalette: 10, 0.2010642, 0.2087975, 0.2010642
+WetTerrain: OFF

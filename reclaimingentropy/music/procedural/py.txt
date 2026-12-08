@@ -1,0 +1,16 @@
+TH_PY - KICK : NEUTRAL
+TH_PY - NOISE : NEUTRAL
+TH_PY - DEEPKICK : NEUTRAL
+TH_PY - ARPS : NEUTRAL
+TH_PY - BASS : NEUTRAL
+TH_PY - WEIRD : NEUTRAL
+TH_PY - LEAD : NEUTRAL
+TH_PY - SHAKER : NEUTRAL
+
+
+Layer : TH_PY - NOISE, {D}TH_PY - KICK, {N}TH_PY - DEEPKICK
+Layer : TH_PY - NOISE, {D}TH_PY - KICK, {D}TH_PY - SHAKER, {N}TH_PY - DEEPKICK, {Crumpled Scaffolding}TH_PY - SHAKER
+Layer : TH_PY - NOISE, {D}TH_PY - KICK, {D}TH_PY - SHAKER, {Pipegrave}TH_PY - BASS, {Pipegrave}TH_PY - DEEPKICK, {N}TH_PY - DEEPKICK, {Crumpled Scaffolding}TH_PY - WEIRD, {Crumpled Scaffolding}TH_PY - ARPS
+Layer : TH_PY - NOISE, {D}TH_PY - KICK, {D}TH_PY - SHAKER, {Pipegrave}TH_PY - BASS, {Pipegrave}TH_PY - DEEPKICK, {N}TH_PY - DEEPKICK, TH_PY - ARPS, TH_PY - LEAD, {Crumpled Scaffolding}TH_PY - WEIRD
+Layer : TH_PY - NOISE, {D}TH_PY - KICK, {D}TH_PY - SHAKER, {Pipegrave}TH_PY - BASS, {Pipegrave}TH_PY - DEEPKICK, {N}TH_PY - DEEPKICK, TH_PY - ARPS, TH_PY - LEAD, {N}TH_PY - WEIRD, {Crumpled Scaffolding}TH_PY - WEIRD
+Layer : TH_PY - NOISE, {D}TH_PY - KICK, {D}TH_PY - SHAKER, {Pipegrave}TH_PY - BASS, {Pipegrave}TH_PY - DEEPKICK, {N}TH_PY - DEEPKICK, TH_PY - ARPS, TH_PY - LEAD, TH_PY - WEIRD

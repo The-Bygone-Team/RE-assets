@@ -1,0 +1,11 @@
+Template: tk_settingstemplate_gutter
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Effects: WaterViscosity-0.5026603-520.3135-395.0969, SilenceWater-0.4253283-60-60, WaterDepth-0.07733221-449.9188-486.2032, 
+PlacedObjects: DeadTokenStalk><437.7972><291.6498><-45.53333~-82.13333, LightSource><402.001><588.8403><0.6133376~EffectColor1~27.74689~-208.7729~-280.1167~-165.2537~0~0~None~0~0, CustomDecal><-203.4131><-52.70736><-4.980208~774.9365~1370.427~764.9761~1366.87~0~179.999~295.2552~0~1~1~dirtywaterline~0.5~1~0.5~1~0.5~1~0.5~1, DayNightSettings><226.9942><268.8537><5~8.660254~552~552, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><402.9325><488.0326><0.5><0.6102451><796.1346><135.0856><-183.3387><67.09467><0><1, SPOT><AM_WIN-StrongWnd2.ogg><572.7873><402.4743><0.3685349><0.7633617><385.4394><719.7212><24.40717><-94.40643><0><0.3706639, 
+WetTerrain: OFF

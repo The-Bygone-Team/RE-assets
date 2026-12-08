@@ -1,0 +1,11 @@
+Template: NONE
+RainIntensity: 0
+RumbleIntensity: 0
+Grime: 0.3066688
+Palette: 11
+EffectColorA: 11
+EffectColorB: 10
+Effects: VoidMelt-0.3093297-20-20, SilenceWater-0.4330614-30-30, FireFlies-0.5954596-40-40, 
+PlacedObjects: LightSource><1041.749><409.3188><0.3117437~EffectColor2~34.15002~151.2251~-363.3573~-43.59436~0~1~None~0~0, LightSource><1014.493><402.9704><1~EffectColor2~-313.0417~271.4614~-259.4843~-161.6964~0~0~None~0~0, NoSpearStickZone><564.6642><255.473><96.04675~158.3396, ExitSymbolShelter><739.6989><105.5578><, WaterGateData><470.0381><553.9962><-396.5979~-254.5042~True~True~Hiddn~Brokn, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><816.4454><519.524><0.5077335><1, OMNI><AM_SUB-MysticCave1.ogg><737.787><237.1141><0.3066685><1, OMNI><AM_ENV-SubTerr.ogg><720.9548><448.1907><0.3066691><1, OMNI><AM_SUB-CaveTone.ogg><685.2756><98.90796><0.5><1, OMNI><SO_WAT-LilDrips.ogg><731.2014><520.5492><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><797.3671><586.8685><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><741.871><460.8612><0.5><1, OMNI><Weird Deep Hole.wav><698.9299><323.493><0.1597383><1, 
+FadePalette: 10, 1

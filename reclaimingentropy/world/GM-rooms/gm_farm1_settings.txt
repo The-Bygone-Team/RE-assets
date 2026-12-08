@@ -1,0 +1,18 @@
+DangerType: None
+CeilingDrips: 1
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04641051
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.7970448
+Palette: 543
+EffectColorA: 13
+EffectColorB: 18
+Effects: LightRain-0.1060348-20-20, Fog-0.7370697-25-70, DayNight-1-53.63229-125.7469, 
+PlacedObjects: CustomDecal><1249.615><270.6044><-6~179~165~158~149~-54~-284~10~0~0.05434782~0~scavmark stonehead2~0.2826087~0.6521739~0.2826087~0.6521739~0.2826087~0.6521739~0.2826087~0.6521739, CustomDecal><615><254><-6~179~150~205~149~-54~-284~10~0~0.05434782~0~scavmark stonehead~0.2826087~0.6521739~0.2826087~0.6521739~0.2826087~0.6521739~0.2826087~0.6521739, CustomDecal><2540><273><-6~179~204~204~142~-104~-284~10~0~0.6304348~0~scavmark stonehead~0.2826087~0.6521739~0.2826087~0.6521739~0.2826087~0.6521739~0.2826087~0.6521739, CustomDecal><2271><275><-31~203~234~172~142~-104~-284~10~0.1630435~0.4021739~0~scavmark stonehead3~0.2065217~0.7717391~0.2065217~0.7717391~0.2065217~0.7717391~0.2065217~0.7717391, CustomDecal><2457><386><-26~199~180~199~149~-54~-284~10~0~1~0~scavmark stonehead~0.4456522~1~0.4456522~1~0.4456522~1~0.4456522~1, SeedCob><2357.313><224.2079><0~0~7~10, SeedCob><2656.206><211.7936><0~0~7~10, SeedCob><2568.162><169.818><0~0~7~10, SeedCob><1965.461><360.743><0~0~7~10, SeedCob><1464.809><341.1232><0~0~7~10, SeedCob><1576.714><405.735><0~0~7~10, SeedCob><1214.732><338.1161><0~0~7~10, SeedCob><406.0258><519.5653><0~0~7~10, SeedCob><507.6197><466.4168><0~0~7~10, SeedCob><363.1154><496.6618><0~0~7~10, SeedCob><789.8827><428.0864><0~0~7~10, SeedCob><831.6765><413.946><0~0~7~10, DeadSeedCob><285.1987><503.4253><, DeadSeedCob><570.5839><444.5961><, DeadSeedCob><426.2564><470.1603><, DeadSeedCob><771.8322><475.8588><, DeadSeedCob><894.7117><414.6843><, DeadSeedCob><1106.61><436.8583><, DeadSeedCob><1195.71><364.4263><, DeadSeedCob><1435.972><392.9353><, DeadSeedCob><1529.458><334.8138><, DeadSeedCob><1656.923><394.2034><, DeadSeedCob><1919.644><339.399><, DeadSeedCob><1912.99><403.2672><, DeadSeedCob><2117.869><330.5948><, DeadSeedCob><2280.214><293.0803><, DeadSeedCob><2306.759><205.0226><, DeadSeedCob><2881.798><302.9358><, DeadSeedCob><2970.68><279.2012><, DeadSeedCob><2639.613><233.1276><, DeadSeedCob><2449.194><274.0718><, LanternOnStick><2059.531><337.931><9.960419~-119.8406, LanternOnStick><2157.383><379.3111><-31.30418~-173.9115, LanternOnStick><2831.315><319.1794><9.960449~-174.6229, LanternOnStick><908.3424><487.6258><-22.76666~-154.7021, LanternOnStick><360.3178><504.6133><11.3833~-128.3781, OEsphere><576.2745><677.2653><-32.72705~-127.6667~-297.9032~-109.7599~26~1, OEsphere><836.0945><610.3259><-10.67188~-59.3667~-324.9385~-106.9141~23~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_19 - stone heads<eA>vol<eB>0.4086961<eA>prio<eB>0.8586956<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>365.2174<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>685.1876<tB>392.0694<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>2495.187<tB>272.8505<tA>handlePos<tB>-280.3553<tB>-94.35535, 
+FadePalette: 576, 0, 0.07462659, 0.1029439
+MorePalette0: 47, 0.2861753, 0.2629753, 0.2707082

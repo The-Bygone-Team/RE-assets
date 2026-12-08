@@ -1,0 +1,16 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.3066691
+Palette: 35
+Effects: DayNight-1-20-20, 
+PlacedObjects: BrokenShelterWaterLevel><473.7945><377.195><, DayNightSettings><-201.9179><-49.45786><5~8.660254~10~33, 
+AmbientSounds: OMNI><AM_WIN-SubWnd.ogg><651.1884><647.5673><0.2052758><1, OMNI><AM_IND-Fabrik01.ogg><829.2043><627.9895><0.1597376><1, OMNI><AM_IND-Fabrik02.ogg><716.7064><546.2035><0.1597376><1, 
+WetTerrain: OFF

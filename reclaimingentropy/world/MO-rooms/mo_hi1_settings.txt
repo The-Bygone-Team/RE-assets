@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.3066688
+Palette: 574
+EffectColorA: 21
+EffectColorB: 21
+Effects: DayNight-1-29.24893-112.4896, 
+PlacedObjects: LanternOnStick><149.6036><1952.133><-0.7114258~-28.77393, LanternOnStick><573.2085><1951.53><0~-30.1969, LanternOnStick><686.1738><2031.842><0~-30.90833, LanternOnStick><360.4529><1670.937><0.7114258~-27.35101, LanternOnStick><549.1846><1313.171><0~-35.17709, LanternOnStick><366.7029><1210.875><0.7114258~-28.06253, LanternOnStick><521.6262><949.4514><0~-27.35105, LanternOnStick><165.6547><752.7866><0.7114868~-28.0625, LanternOnStick><322.8567><671.2378><0~-28.77396, LanternOnStick><720.1804><671.9373><-0.7114868~-30.19684, LanternOnStick><279.4137><392.1702><0~-29.48541, LanternOnStick><212.4032><312.3026><-0.7114868~-34.46561, LanternOnStick><767.0418><390.0292><1.422852~-28.77396, DataPearl><780.0668><1928.92><74~88~0~0~Misc~0, DataPearl><406.0632><525.8214><0~0~0~0~Misc~0, DataPearl><169.3338><283.4317><0~0~0~0~Misc~0, DayNightSettings><-200.3394><137.3693><5~8.660254~10~33, 
+AmbientSounds: OMNI><AM_ENV-Forest.ogg><758.7311><574.2744><0.3530678><1, OMNI><AM_WIN-SubWnd.ogg><756.7756><489.7728><0.5077335><1, OMNI><AM_IND-Fabrik01.ogg><742.3837><386.2084><0.1520047><1, OMNI><AM_IND-Fabrik02.ogg><745.8914><297.2041><0.1520034><1, 
+FadePalette: 542, 0.5026607, 0.4098615, 0.3015966
+WetTerrain: OFF

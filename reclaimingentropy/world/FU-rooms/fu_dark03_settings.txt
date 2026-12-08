@@ -1,0 +1,8 @@
+Template: fu_settingstemplate_dark
+Palette: 11
+EffectColorA: 11
+EffectColorB: 13
+Effects: Bloom-0-30-30, VoidMelt-0.100532-20-20, FireFlies-0.6109261-436.2823-552.25, 
+PlacedObjects: LightSource><489.0706><134.8356><0.8066692~EffectColor1~-128.7739~250.1177~50~86.60254~0~0~None~0~0, LightSource><769.5119><392.845><0.682937~EffectColor1~-159.3666~192.4896~50~86.60254~0~0~None~0~0, LightSource><515.7305><-49.84775><0.07201087~EffectColor2~-76.83746~478.4958~316.0854~141.3848~0~1~None~0~0, LightSource><520.1588><-55.84545><0.381339~EffectColor2~-54.0708~378.1802~50~86.60254~0~0~None~0~0, InsectGroup><536.7548><7.703426><-103.8729~355.4136~0~0~FireFly~0.5, 
+AmbientSounds: SPOT><SO_SFX-Pulse.ogg><704.6688><205.1612><0.3144014><0.2622478><506.6491><-51.73883><0.9290161><200.1374><0><0.2576082, OMNI><Weird Deep Hole.wav><831.0684><277.0921><0.1520041><1, OMNI><SO_WAT-Splashes.ogg><720.4903><416.4074><0.4226678><0.7633628, OMNI><SO_WAT-RunningWater.ogg><716.4007><433.5662><0.2370698><0.6798416, 
+FadePalette: 10, 0.7065217

@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.3001812
+Grime: 0.3066688
+Palette: 543
+EffectColorA: 21
+EffectColorB: 21
+Effects: Darkness-0.3015966-20-20, DayNight-1-28-72, 
+PlacedObjects: TradeOutpost><744.5414><333.8044><331~4, LanternOnStick><155.1022><429.6604><0~-28.0625, LanternOnStick><469.6162><429.4801><0~-24.50519, LanternOnStick><1214.615><451.1879><-0.7114258~-28.0625, LanternOnStick><1444.949><428.7735><0~-30.1969, LanternOnStick><1650.29><408.9413><0~-29.48541, LanternOnStick><2240.014><428.0223><0~-23.79376, LanternOnStick><3045.026><428.4517><-0.7115479~-28.77399, LanternOnStick><3325.845><428.5638><0~-29.48541, DayNightSettings><-199.4421><-54.80589><5~8.660254~10~33, 
+AmbientSounds: OMNI><AM_ENV-CityTone.ogg><855.8068><656.0518><0.2065217><0.8826087, OMNI><AM_WIN-SubWnd.ogg><682.6971><654.5339><0.2826087><1, 
+FadePalette: 574, 0.4565217, 0.4565217, 0.4565217, 0.4565217
+WetTerrain: OFF

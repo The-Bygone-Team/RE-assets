@@ -1,0 +1,9 @@
+SpawnOnDifficulty
+priming : true
+size : 1
+minkarma : -1
+minkarmacap : 1
+radius : 3
+echosong : UW
+room : MO_AI
+defaultflip : -1

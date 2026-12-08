@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.9202556
+Grime: 0.04373866
+BkgDroneVolume: 0
+Palette: 577
+EffectColorA: 18
+PlacedObjects: CustomDecal><-200.5632><149.348><0~565.0563~3405.91~572.1709~3406.621~-9.248947~0~0~0~1~0~rustb3~0.5~1~0.5~1~0.5~1~0.5~1, LanternOnStick><2594.932><522.2922><28.45831~-107.7458, CustomDecal><214.6716><466.0032><0~40~40~40~40~0~258.2591~-221.975~0.2087979~1~0~scavmark arrow~0.291202~0~0.291202~0~0.291202~0~0.291202~0, DayNightSettings><226.9942><268.8537><5~8.660254~8~10, 
+AmbientSounds: OMNI><MSC-ShadowAlley.ogg><740.4152><262.2704><0.3221356><1, OMNI><SO_WAT-MoreDrips.ogg><740.1901><501.5346><0.5><1, OMNI><MSC-StructureStrain.ogg><705.0147><235.2319><0.09013831><0.3457665, 
+FadePalette: 8, 0.7061366, 0.6573256, 0.6031929

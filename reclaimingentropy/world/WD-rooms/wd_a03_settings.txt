@@ -1,0 +1,7 @@
+Template: WD_SettingsTemplate_inside
+BkgDroneVolume: 0.1530685
+EffectColorB: 12
+Effects: SkyDandelions-0-355.1365-32.13438, RockFlea-0.5413269-32.84583-108.9719, Flies-0.3247961-984.7771-302.4885, TinyDragonFly-0-30-30, Beetle-0-20-20, Moth-0-40-40, 
+PlacedObjects: PuffBall><490.8345><216.7653><0~0~2~3, DangleFruit><534.2177><456.3694><0~0~2~3, DangleFruit><609.3297><428.7635><0~0~2~3, DangleFruit><578.7267><396.2723><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-Woods.ogg><838.1141><252.1457><0.2525363><1, OMNI><AM_ENV-Forest.ogg><721.8026><535.9028><0.2680027><1, OMNI><AM_ENV-LushNight.ogg><705.9144><565.78><0.2216027><1, OMNI><AM_ENV-LightWind.ogg><637.2266><404.821><0.2834685><1, OMNI><SO_WAT-LilDrips.ogg><730.3686><523.6098><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><723.0881><508.4873><0.5><1, SPOT><AM_IND-Utility02.ogg><603.8494><208.1291><0.3066691><0.7216029><474.8411><591.5416><-121.4418><-166.9752><0><0.4943954, 
+FadePalette: 553, 0.7037252

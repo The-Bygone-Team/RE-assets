@@ -1,0 +1,3 @@
+Template: fd_settingstemplate_vents
+Effects: ZeroG-0-30-30, BrokenZeroG-0.804257-357.3104-157.3333, 
+PlacedObjects: ZapCoil><425.1944><681.9421><302~55, ZapCoil><854.4388><686.5596><290~37, LightFixture><991.1411><709.8918><ZapCoilLight~17.32051~-10~12, LightFixture><582.2561><704.05><ZapCoilLight~17.32051~-10~18, BubbleGrass><1294.943><605.9521><0~0~1~1, 

@@ -1,0 +1,5 @@
+Template: PY_SettingsTemplate_canal
+BkgDroneVolume: 0
+Palette: 34
+PlacedObjects: WaterNut><494.0136><633.4038><0~0~2~3, WaterNut><589.5038><632.1813><0~0~2~3, WaterNut><823.3209><629.8342><0~0~2~3, 
+FadePalette: 8, 0.5026607, 0.5026608

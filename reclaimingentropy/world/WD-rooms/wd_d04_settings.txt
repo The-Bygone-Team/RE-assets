@@ -1,0 +1,6 @@
+Grime: 0.2525359
+BkgDroneVolume: 0
+Palette: 553
+EffectColorB: 13
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 3, 0.2010641, 0.2551971, 0.2087976, 0.2551973

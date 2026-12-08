@@ -1,0 +1,6 @@
+[MERGE]
+Template: NONE
+WaveSpeed: 0.4991706
+WaveLength: 0.9995853
+WaveAmplitude: 3.846435E-17
+[ENDMERGE]

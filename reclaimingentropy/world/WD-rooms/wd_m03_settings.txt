@@ -1,0 +1,6 @@
+Template: WD_SettingsTemplate_inside
+BkgDroneVolume: 0.1530689
+Effects: WaterDepth-0.03866643-775.7271-383.7136, 
+PlacedObjects: PuffBall><300.9114><606.9992><0~0~2~3, PuffBall><702.7305><597.5811><0~0~2~3, PuffBall><651.3677><597.9088><0~0~2~3, PuffBall><410.9512><596.3254><0~0~2~3, PuffBall><359.2521><591.1483><0~0~2~3, BubbleGrass><760.2424><598.6108><0~0~4~9, GooieDuck><374.5577><637.9467><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><SO_WAT-Splashes.ogg><708.174><415.2986><0.5><1><199.9583><638.6329><218.6353><-185.473><0><0.4557296, 
+FadePalette: 553, 0.7037252

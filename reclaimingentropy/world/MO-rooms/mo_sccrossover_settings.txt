@@ -1,0 +1,20 @@
+Template: NONE
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.07608695
+Grime: 0
+BkgDroneVolume: 0
+Palette: 35
+EffectColorA: 6
+EffectColorB: 21
+Effects: VoidSpawn-0.03136328-20-20, Darkness-0.5026608-42.80627-75.53333, DayNight-1-284-28, 
+PlacedObjects: LanternOnStick><2653.994><313.2047><0.7114258~-25.21667, LanternOnStick><2401.194><52.82828><0~-33.04271, LanternOnStick><1617.408><432.27><0.7114258~-30.90833, LanternOnStick><1760.232><293.0066><0~-30.90836, LanternOnStick><1269.958><172.2681><0~-28.0625, LanternOnStick><636.8549><152.7334><0.7114258~-28.77397, LanternOnStick><157.3055><469.6417><-0.7114258~-33.04276, DayNightSettings><-207.9133><-48.04528><5~8.660254~10~33, 
+AmbientSounds: OMNI><AM_WIN-SubWnd.ogg><661.1198><538.8538><0.3066698><1, OMNI><AM_ENV-LushNight.ogg><661.2531><445.8975><0.3066685><1, OMNI><AM_IND-Fabrik01.ogg><663.0256><364.3764><0.05920476><1, OMNI><AM_IND-Fabrik02.ogg><666.2721><284.6219><0.05920543><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>NA_08 - Dark Sus<eA>vol<eB>0.45<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>3<eA>rest<eB>5<eA>fadeIn<eB>163.0435<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>724.8212<tB>217.0896<tA>fireChance<tB>1<tA>entrance<tB>1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>685.8212<tB>323.9467<tA>handlePos<tB>-186.3553<tB>-244.3553, 
+WetTerrain: OFF

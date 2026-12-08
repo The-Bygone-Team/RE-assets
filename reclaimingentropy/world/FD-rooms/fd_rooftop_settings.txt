@@ -1,0 +1,7 @@
+Template: fd_settingstemplate_aerie
+WaveSpeed: 0.4974179
+WaveLength: 0.9987089
+WaveAmplitude: 0.0001078396
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+PlacedObjects: SnowSource><1178.708><371.2658><Radial~-375.65~341.0667~50~86.60254~0.7061369~0, SnowSource><1761.46><415.0236><Radial~-420.4719~282.0444~50~86.60254~0.7061363~0, SnowSource><425.8267><365.8925><Radial~-369.2469~346.7556~50~86.60254~0.7061369~0, 

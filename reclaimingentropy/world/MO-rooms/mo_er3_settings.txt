@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: None
+Clouds: 0
+Grime: 0.3043478
+Palette: 43
+EffectColorA: 4
+EffectColorB: 6
+Effects: LightBurn-0.25-20-20, DayNight-1-59.88126-87.62813, Darkness-0.5026605-313.8719-32.84583, 
+PlacedObjects: LightSource><295.5649><917.8259><0.2533515~Environment~47~135~50~86.60254~1~1~None~0~0, CustomDecal><489.9236><583.3494><9~477~455~494~374~-21~-396~-142~0.2173913~1~0~mossb3~0.8913044~1~0.8913044~1~0.8913044~1~0.8913044~1, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><755.7051><500.4292><0.5><1, OMNI><AM_WIN-SubWnd.ogg><739.8897><402.2251><0.3066685><1, 
+FadePalette: 15, 0.5

@@ -1,0 +1,21 @@
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.115999
+Grime: 0.06693832
+BkgDroneVolume: 0.1530682
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 535
+EffectColorA: 13
+EffectColorB: 15
+Effects: SkyAndLightBloom-0-50-50, Desaturation-0.3093297-284.8209-72.8, DayNight-1-20-20, HeatWave-0.05413271-30-30, Flies-0.09279881-40-40, Ant-0.2010642-155.2958-117.5555, 
+AmbientSounds: OMNI><AM_ENV-Outside.ogg><715.1918><469.3964><0.502661><1, OMNI><AM_ENV-CityTone.ogg><757.5093><265.8563><0.3608014><1.208799, OMNI><AM_ENV-WindGrass.ogg><747.9177><413.2098><0><1, OMNI><AM_ENV-Pasture.ogg><418.8475><342.6324><0><1, 

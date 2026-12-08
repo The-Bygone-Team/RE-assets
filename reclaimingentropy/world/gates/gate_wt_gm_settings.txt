@@ -1,0 +1,19 @@
+Template: NONE
+CeilingDrips: 0.502661
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 4.710128E-06
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.6650586
+BkgDroneVolume: 0
+Palette: 543
+EffectColorA: 4
+EffectColorB: 18
+Effects: DayNight-1-20-20, Fog-1-387.8635-64.15, TinyDragonFly-0.2242641-232.8052-103.3198, RedSwarmer-0.2010644-87.70731-128.2604, 
+PlacedObjects: ExitSymbolHidden><237.9114><111.6396><, ExitSymbolShelter><905.4871><224.7451><, CustomDecal><419.3213><18.41344><-0.7114258~579.2855~674.6208~286.1646~462.6063~-99.60418~-249.0104~55.49377~0.317063~0.4586732~0~zgwmarks - b07~0.7242637~0.06186577~0.5~0.06186577~0.5~0.06186577~0.6005322~0.06186577, NoSpearStickZone><476.8821><247.3704><230.5125~75.099, LanternOnStick><162.2884><245.0876><8.537506~-100.6313, LanternOnStick><727.0539><257.7744><-29.88129~-137.6271, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, WaterGateData><468.6114><550.7113><-114.8604~-206.125~True~True~Brokn~Brokn, ClimbablePoleV><227.6459><158.2988><0^10, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><711.6768><507.0789><0.5><1, 
+FadePalette: 5, 0.2087976
+WetTerrain: OFF

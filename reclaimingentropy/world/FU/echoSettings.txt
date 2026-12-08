@@ -1,0 +1,8 @@
+priming : true
+size : 1
+minkarma : -1
+minkarmacap : 1
+radius : 2
+echosong : NA_06 - Past Echoes
+room : FU_C02
+defaultflip : 1

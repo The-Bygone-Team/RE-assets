@@ -1,0 +1,11 @@
+Template: AQ_SettingsTemplate_underwater
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+Palette: 21
+EffectColorA: 13
+EffectColorB: 13
+Effects: VoidMelt-0.1082653-20-20, WaterDepth-0.02319933-759.9563-481.7761, 
+PlacedObjects: BubbleGrass><590.9669><549.2963><0~0~4~9, BubbleGrass><613.7886><531.367><0~0~4~9, GlowWeed><834.5397><221.9214><0~0~2~3, 
+AmbientSounds: OMNI><SO_SFX-Drowning.ogg><464.4186><211.1153><0><1, OMNI><SO_SFX-LakeBottom.ogg><490.1605><136.1935><0.1442705><1, OMNI><waterGurgleLOOP1.wav><489.8129><316.192><0><1, 
+FadePalette: 33, 0.5026607

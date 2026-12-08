@@ -1,0 +1,20 @@
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 1
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.5877268
+Grime: 0.3144024
+Palette: 5
+EffectColorA: 9
+EffectColorB: 5
+Effects: FairyParticles-0-648.4156-434.9781, SkyBloom-0-995.4489-466.124, HeatWave-0-28.6167-119.6833, TinyDragonFly-0.2551971-531.6573-72.76668, Dustpuffs-0-107.5094-0, LightRain-0.03334444-676.676-558.574, Fog-0.2783966-579.9177-516.598, RedSwarmer-0.1005322-286.125-32.13438, 
+PlacedObjects: LanternOnStick><150.1036><322.8318><-17.07501~-100.6312, LanternOnStick><72.44214><391.0439><17.78644~-107.0344, FirecrackerPlant><758.948><316.6042><47.66772~-239.05~2~3, FirecrackerPlant><868.344><366.5621><0~0~2~3, FirecrackerPlant><109.2302><234.3729><0~0~2~3, FirecrackerPlant><719.3096><279.3249><-123.7938~-228.3781~2~3, LanternOnStick><853.9166><463.8405><24.901~-105.6115, CustomDecal><123.0344><224.705><-25.6125~194.3864~498.1792~215.7303~480.3927~-3.557297~485.2146~-110.276~0.641859~0.7216027~1~bluebrownbutblackwhite~0.2598141~0.7114576~0.5~0.7114576~0.4922664~0.7114576~0.4072013~0.7114576, CustomDecal><425.2645><274.1146><25.61249~188.6948~321.7375~152.4104~198.6552~-78.26044~-387.7448~-77.54904~0~0.1029438~1~unq - baldfelix~0.2680027~0.07733221~0.7319973~0.07733221~0~0.07733221~0.1906705~0.07733221, CustomDecal><687.7131><398.5022><-6.403137~52.09482~50.67188~69.16983~60.63232~-2.134369~-540.7083~-255.4136~0~1~0~scavmark arrow~0.7938631~0.1933309~0.5927987~0.1933309~0.5541329~0.1933309~0.7938631~0.1933309, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><547.7089><391.8104><0.2912027><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_50 - mist engine<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>8<eA>rest<eB>5<eA>fadeIn<eB>157.7583<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>106.3618<tB>403.3294<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>573.0817<tB>338.6814<tA>handlePos<tB>-258.7532<tB>92.70715, 
+FadePalette: 15, 0
+WetTerrain: OFF

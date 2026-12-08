@@ -1,0 +1,13 @@
+Template: AQ_SettingsTemplate_underwater
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+Palette: 21
+EffectColorA: 13
+EffectColorB: 13
+Effects: VoidSpawn-0.5026607-30-30, VoidMelt-0.5026608-40-40, WaterDepth-0.03093222-688.7708-431.9344, 
+PlacedObjects: BubbleGrass><835.4368><420.6536><0~0~4~9, BubbleGrass><1104.133><419.7481><0~0~4~9, BubbleGrass><1134.238><420.8481><0~0~4~9, GlowWeed><143.8831><289.0276><0~0~2~3, 
+AmbientSounds: SPOT><SO_WAT-Splashes.ogg><717.1685><416.1924><0.5><1><1077.618><411.3424><-73.06263><-157.0147><0><0.4170638, SPOT><SO_WAT-Splashes.ogg><865.4495><531.731><0.5><1><1734.592><376.0519><-98.67517><-115.0387><0><0.3861303, OMNI><waterGurgleLOOP1.wav><489.8129><316.192><0><1, OMNI><SO_SFX-Drowning.ogg><464.4186><211.1153><0><1, 
+Triggers: Spot<tA>event<tB>StopMusicEvent<eA>songName<eB>na_37 - else6<eA>prio<eB>1<eA>type<eB>SpecificSong<eA>fadeOut<eB>200<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>684.2144<tB>218.1433<tA>fireChance<tB>1<tA>entrance<tB>1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>1956.042<tB>316.4547<tA>handlePos<tB>-97.96368<tB>-112.1929, 
+FadePalette: 10, 0.2087976, 0.665059
+MorePalette0: 33, 0.3557288, 0.2087979

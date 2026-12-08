@@ -1,0 +1,19 @@
+Template: RB_SettingsTemplate_lunatop
+DangerType: Blizzard
+RainIntensity: 0.3000571
+RumbleIntensity: 0
+WaveSpeed: 0.4984703
+WaveLength: 0.9992352
+WaveAmplitude: 1.122642E-07
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Grime: 0.2757363
+BkgDroneVolume: 0.1298689
+Palette: 5
+EffectColorA: 18
+EffectColorB: 6
+Effects: Dustpuffs-0.1956522-40-40, 
+PlacedObjects: SnowSource><3828.141><155.8577><Radial~-594.7792~361.1052~50~86.60254~1~0, SnowSource><2742.704><351.3108><Radial~-303.0813~88.61667~50~86.60254~0.6210712~1, LanternOnStick><3649.729><494.6762><-56.2052~-131.2239, DayNightSettings><226.9942><268.8537><5~8.660254~33~544, 
+FadePalette: 40, 0.1082654, 0.1855976, 0.3093297, 0.5026607
+BackgroundOffset: 0,-180
+BackgroundType: AtC_SI_Saint

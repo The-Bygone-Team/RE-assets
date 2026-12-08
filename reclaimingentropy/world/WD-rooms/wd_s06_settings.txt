@@ -1,0 +1,3 @@
+Template: WD_SettingsTemplate_inside
+BkgDroneVolume: 0
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 

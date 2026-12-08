@@ -1,0 +1,10 @@
+Template: PY_SettingsTemplate_canal
+Clouds: 0.796524
+BkgDroneVolume: 0
+Palette: 8
+Effects: HeatWave-0.2087976-50-50, 
+PlacedObjects: Stowaway><2711.187><573.4059><3.557251~-145.4532, Stowaway><1415.482><429.0804><4.268677~-117.7062, CustomDecal><-196.9753><-58.00541><-4.980208~779.9167~4391.991~782.7625~4389.145~12.80625~293.8323~322.2906~0~1~0~rustb3~0.5~1~0.5~1~0.5~1~0.5~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><SO_WAT-TubWater.ogg><708.6985><292.566><0.5><0.7076824><636.6069><135.9817><1.640503><193.7343><0><0.478929, SPOT><SO_WAT-TubWater.ogg><307.3615><358.9212><0.5><0.9025608><3368.296><86.98584><44.328><188.7541><0><0.6026611, 
+Triggers: RegionBump<tA>event<tB>MusicEvent<eA>songName<eB>subsubsub<eA>vol<eB>0.3<eA>prio<eB>0.809329<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>15<eA>rest<eB>5<eA>fadeIn<eB>18.55932<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>547.114<tB>403.5391<tA>fireChance<tB>1<tA>entrance<tB>3<tA>karma<tB>0<tA>slugcats<tB>, 
+FadePalette: 34, 0.4098619, 0.3866619, 0.3402629, 0.3093297
+MorePalette0: 576, 0.1082651, 0.1159986, 0.1237315, 0.1314657

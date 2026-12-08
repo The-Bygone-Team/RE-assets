@@ -1,0 +1,17 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.5103939
+BkgDroneVolume: 0
+Palette: 542
+Effects: DayNight-1-20-20, Fog-0.5877266-30-30, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_IND-Factory03.ogg><733.4802><184.4735><0.3221356><1, OMNI><AM_ENV-LushNight.ogg><727.1114><504.6961><0.5><1, OMNI><AM_ENV-Woods.ogg><720.8181><366.5661><0.5><0.6380829, OMNI><AM_ENV-Forest.ogg><711.8518><533.5784><0.5><0.5684857, OMNI><AM_NAT-ForestRain.ogg><387.017><274.2159><0.5><0.9582388, 
+FadePalette: 543, 0.5258603
+WetTerrain: OFF

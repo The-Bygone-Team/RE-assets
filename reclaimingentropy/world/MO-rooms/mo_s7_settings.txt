@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3066688
+Palette: 5
+EffectColorA: 21
+EffectColorB: 6
+Effects: Darkness-0.3015964-20-20, DayNight-1-27.86563-62.71111, 
+PlacedObjects: DayNightSettings><-205.7528><-50.93668><5~8.660254~10~33, 
+AmbientSounds: SPOT><AM_WIN-StrongWnd2.ogg><610.6532><639.325><0.3016417><1><739.6532><722.325><-86.35535><-169.3553><0><0.1760871, OMNI><AM_WIN-SubWnd.ogg><661.0833><524.1589><0.3066691><1, OMNI><RWTW_AmbEmpty.ogg><663.2762><440.5231><0.3066691><1, 
+WetTerrain: OFF

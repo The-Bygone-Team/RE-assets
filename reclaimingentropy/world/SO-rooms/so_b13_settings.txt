@@ -1,0 +1,13 @@
+Template: SO_SettingsTemplate_inside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0
+PlacedObjects: LightSource><287.271><1131.697><0.1338766~Environment~312.3302~386.0063~50~86.60254~1~1~None~0~0, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><AM_IND-50hz.ogg><811.0585><142.7447><0.2525363><1><390.3522><1153.51><-35.35534><-35.35534><0><0.1, SPOT><AM_IND-50hz.ogg><509.4094><75.33618><0.2138698><1><226.0146><1156.536><-35.35534><-35.35534><0><0.1, SPOT><AM_IND-50hz.ogg><679.6201><108.9669><0.2216034><1><306.5815><1160.997><-35.35534><-35.35534><0><0.1, 
+FadePalette: 3, 0.4021286, 0.4098619, 0.4098619
+WetTerrain: OFF
+MorePalette0: 5, 0.2087979, 0.1005322, 0

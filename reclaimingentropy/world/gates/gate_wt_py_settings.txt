@@ -1,0 +1,15 @@
+Template: WT_SettingsTemplate_underground
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.8351902
+BkgDroneVolume: 0
+Palette: 582
+Effects: SilenceWater-1-50-50, HeatWave-0-60-60, Fog-0.5258603-70-70, TinyDragonFly-0-80-80, RockFlea-0.4175951-40-40, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, CustomDecal><-199.3274><-47.72647><0~757.8615~1366.158~762.8417~1359.755~-0.7114583~126.6396~170.75~0~1~0~blackrust1~0.1106766~1~0.5050712~1~0.381341~1~0.07733287~1, NoSpearStickZone><476.54><251.4326><160.7896~136.9958, WaterGateData><478.1993><552.1947><221.6595~-125.7302~False~False~Brokn~Brokn, 
+AmbientSounds: OMNI><AM_ENV-Outside.ogg><727.6979><470.5932><0><1, OMNI><AM_ENV-Pasture.ogg><418.8341><323.7275><0><1, OMNI><AM_ENV-Forest.ogg><321.4464><409.4037><0><1, OMNI><AM_ENV-CricketsWnd.ogg><728.345><549.7283><0><1, OMNI><AM_ENV-Woods.ogg><848.5621><338.2013><0><1, OMNI><AM_IND-Warehouse01.ogg><732.9485><412.8577><0><1, OMNI><AM_IND-Warehouse02.ogg><636.7405><322.8763><0><1, OMNI><AM_ENV-SubTerr.ogg><728.1366><446.4263><0.3530678><1, SPOT><AM_WIN-HowlingWnd.ogg><519.8947><302.0339><0.2757356><0.276167><478.3957><-59.45038><-23.26056><163.853><0><0.7341262, 
+FadePalette: 542, 0.2010642
+WetTerrain: OFF

@@ -1,0 +1,15 @@
+Template: gm_settingstemplate_underground
+DangerType: Rain
+CeilingDrips: 0.7934783
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.7065217
+Grime: 0.5434783
+BkgDroneVolume: 0.2072014
+Palette: 543
+EffectColorA: 13
+EffectColorB: 18
+Effects: DirtyWater-1-761.3792-328.8125, SilenceWater-0.6304348-585.6885-528.7719, HeatWave-0.1956522-769.9958-404.3063, DayNight-1-82.76666-143.9521, 
+PlacedObjects: Hazer><223.2576><121.0501><0~0~2~10, Hazer><314><111><133~59~3~10, Hazer><436><76><-27~-54~3~8, LanternOnStick><508.0222><564.3013><-73~-72, CustomDecal><285.8813><448.4109><-3~309~572~306~606~-214~-367.8969~-549.1563~0~0.0326087~0~lc_scavmarks6~0.4130435~0.7173913~0.4130435~0.7173913~0.4130435~0.7173913~0.4130435~0.7173913, CustomDecal><39.21748><387.5325><-15.65208~271.2239~934.3031~284.0303~925.054~-10.67191~241.1844~-241.8959~0~1~0~zgwmarks - a04~0.314402~0.2242644~0.5~0.2242644~0.2448027~0.2242644~0.4922664~0.2242644, GlowWeed><553.5099><139.5731><0~0~2~3, GlowWeed><222.7547><92.96498><0~0~2~3, LillyPuck><757.8211><509.4155><0~0~2~3, LillyPuck><693.4346><507.8224><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><SO_WAT-MoreDrips.ogg><715.0562><418.7007><0.5><1, OMNI><MSC-ShadowGully.ogg><715.0709><233.4109><0.3043478><1, OMNI><AM_RAIN-QuietThunder.ogg><453.0646><466.5751><0.5><1, OMNI><waterGurgleLOOP3.wav><368.4457><263.9589><0.3043478><0.6282609, 
+FadePalette: 46, 0.3152174

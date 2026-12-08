@@ -1,0 +1,16 @@
+Template: AQ_SettingsTemplate_underwater
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0.002409381
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Palette: 21
+EffectColorA: 13
+EffectColorB: 13
+Effects: VoidMelt-0.100532-20-20, WaterDepth-0.03093222-753.5531-478.2188, 
+PlacedObjects: LightSource><823.594><707.0839><0.2034753~Environment~-197.0738~-338.2584~-533.3959~-281.9328~1~1~None~0~0, LightBeam><466.9702><321.356><163.6354~401.4209~568.6135~397.8636~659.6802~-68.29999~157.2322~130.1969~0.4~0~0~1~None~0~0, GooieDuck><1385.325><440.8114><0~0~2~3, GooieDuck><1288.934><491.672><0~0~2~3, GooieDuck><1420.278><428.177><0~0~2~3, GooieDuck><1124.141><534.3455><0~0~2~3, GooieDuck><1514.497><408.9643><0~0~2~3, GlowWeed><1368.147><233.2793><0~0~2~3, GlowWeed><1639.143><197.5249><0~0~2~3, InsectGroup><465.155><390.1638><-112.4105~151.225~0~0~Beetle~0.5, BubbleGrass><891.6036><459.0443><0~0~4~9, BubbleGrass><862.2155><444.3593><0~0~4~9, 
+AmbientSounds: OMNI><SO_SFX-Drowning.ogg><464.4186><211.1153><0><1, OMNI><waterGurgleLOOP1.wav><489.8129><316.192><0><1, SPOT><AM_ENV-LightWind.ogg><579.5003><275.0916><0.5><0.7216029><844.6399><713.9979><-143.4969><-241.6783><0><0.3397303, OMNI><SO_SFX-LakeBottom.ogg><490.1605><136.1935><0><1, 
+FadePalette: 33, 0.5026608, 0.5026607

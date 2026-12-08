@@ -1,0 +1,2 @@
+Template: FD_SettingsTemplate_vents
+PlacedObjects: LightFixture><485.8491><111.8414><RedLight~17.32051~-10~0, LightFixture><437.4206><624.4935><RedLight~17.32051~-10~70, LightFixture><933.8179><296.957><RedLight~17.32051~-10~73, WallMycelia><113.6636><456.3405><13.5177~107.1146, WallMycelia><115.5309><225.9577><0~100, WallMycelia><106.6161><629.3273><0~100, WallMycelia><328.4183><381.9622><22.76666~207.4302, WallMycelia><779.5023><78.70834><-296.6781~459.2865, 

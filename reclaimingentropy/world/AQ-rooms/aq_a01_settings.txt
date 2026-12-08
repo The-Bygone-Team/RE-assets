@@ -1,0 +1,8 @@
+Template: AQ_SettingsTemplate_underwater
+RainIntensity: 0
+RumbleIntensity: 0
+Palette: 33
+EffectColorA: 13
+EffectColorB: 13
+Effects: VoidMelt-0.2087973-20-20, 
+PlacedObjects: GlowWeed><241.3876><236.5053><0~0~2~3, GlowWeed><517.113><338.9213><-320.8677~-10.67184~2~3, GlowWeed><549.5978><292.336><-258.2594~-159.3667~2~3, GlowWeed><752.9346><465.7703><0~0~2~3, GlowWeed><130.3321><415.0778><0~0~2~3, SteamPipe><290.1609><74.23602><0~100, SteamPipe><319.0022><62.07359><0~100, SteamPipe><111.4885><108.0826><0~100, SteamPipe><668.3314><250.2041><-7.114624~102.1343, 

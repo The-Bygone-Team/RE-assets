@@ -1,0 +1,18 @@
+so_landscape - 6 : 15
+so_landscape - 5.1 : 13 
+so_landscape - 5.2 : 12 
+so_landscape - 5.3 : 12
+so_landscape - 4 : 11 : LightEdges
+so_landscape - 3 : 10
+so_landscape - 2 : 9 : Normal
+so_landscape - 1 : 8
+so_landscape - 1.2 : 7
+
+blurMin : -0.1
+blurMax : 0.4
+idleDepths : 9
+idleDepths : 10
+idleDepths : 11
+idleDepths : 12
+idleDepths : 13
+idleDepths : 15

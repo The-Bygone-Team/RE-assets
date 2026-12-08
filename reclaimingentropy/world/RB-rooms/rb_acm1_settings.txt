@@ -1,0 +1,9 @@
+Template: RB_SettingsTemplate_lunadeep
+DangerType: Thunder
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5320089
+Grime: 0.2065217
+Effects: HeatWave-0.3093297-20-20, ElectricDeath-0-589.2458-449.0886, WaterDepth-0.0386661-30-30, BrokenZeroG-0-40-40, 
+PlacedObjects: GlowWeed><2682.619><220.1325><0~0~2~3, LightFixture><2113.543><10.7547><RedSubmersible~17.32051~-10~67, LightFixture><2933.93><714.0927><RedLight~17.32051~-10~0, SteamPipe><1979.106><579.3961><57~175, WallSteamer><2133.198><542.5568><0~100, LightFixture><949.8303><79.48404><RedSubmersible~17.32051~-10~0, LightFixture><1566.449><568.02><RedLight~17.32051~-10~75, LightFixture><2512.15><1359.865><RedLight~17.32051~-10~0, LightFixture><1897.95><1325.994><RedLight~-296.6794~-165~44, LightFixture><1412.444><1453.3><RedLight~17.32051~-10~0, LightFixture><593.9521><1373.986><RedLight~17.32051~-10~4, LightFixture><56.62061><380.4796><RedLight~17.32051~-10~0, GlowWeed><339.416><241.5685><0~0~2~3, 
+FadePalette: 5, 0.2065217, 0.2065217, 0.2065217, 0.2065217, 0.2065217, 0.2065217

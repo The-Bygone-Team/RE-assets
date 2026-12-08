@@ -1,0 +1,22 @@
+DangerType: None
+CeilingDrips: 0.5
+RainIntensity: 1
+RumbleIntensity: 0.1053444
+WaveSpeed: 0.5320089
+WaveLength: 0
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 1
+Grime: 0.2065217
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 45
+EffectColorA: 18
+EffectColorB: 6
+Effects: BrokenZeroG-0.01086957-30-30, DarkenLights-0-505-509, WaterLights-1-876-527, HeatWave-0.2397307-540-260, RockFlea-0.2397305-230.6708-111.1458, ElectricDeath-0.1314644-372.251-31.46251, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><562.5372><566.6965><0.2173913><0.6869565, OMNI><SO_SFX-Drowning.ogg><457.6843><358.9224><0.2608696><1, OMNI><MSC-StructureStrain.ogg><721.9362><237.9758><0.4072013><0.1, OMNI><MSC-UnrelentingBreakage.ogg><736.6447><378.8068><0.1984041><0.3875265, OMNI><MSC-HeavyCreaking.ogg><730.9167><325.6388><0.09787253><0.4988849, OMNI><AM_WIN-SubWnd.ogg><729.5966><493.3163><0.1520041><1, OMNI><AM_ENV-SubTerr.ogg><722.2852><449.6971><0.2525363><1, OMNI><SO_WAT-ProperDrips.ogg><478.9791><438.4776><0.4072007><1, OMNI><SO_WAT-MoreDrips.ogg><455.6913><254.8396><0.4226678><1, 
+FadePalette: 5, 0.2065217

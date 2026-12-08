@@ -1,0 +1,5 @@
+Template: PY_SettingsTemplate_deepunderground
+BkgDroneVolume: 0
+Effects: Darkness-0.5026607-277.6666-124.7031, 
+PlacedObjects: CustomDecal><216.7345><78.16678><-167.1927~641.8938~799.8375~634.0677~528.0604~-124.5052~0~0~0~1~0~blackrust1~0.6701315~1~0.6701315~1~0.6701315~1~0.6701315~1, 
+AmbientSounds: OMNI><AM_SUB-BlankState.ogg><496.4069><272.0035><0.5><0.5267245, 

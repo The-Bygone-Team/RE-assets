@@ -1,0 +1,4 @@
+base : gloomy marshland
+gloomy marshland : 1 : photosynthesizer paradox
+
+

@@ -1,0 +1,14 @@
+Template: rb_settingstemplate_lunadeep
+DangerType: Thunder
+CeilingDrips: 0.5
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5102698
+WaveLength: 0
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Effects: DarkenLights-0-40-40, WaterLights-1-701-429, ElectricDeath-0-361.5-38.49791, BrokenZeroG-0-20-20, WaterDepth-0.03093288-30-30, 
+PlacedObjects: DeadTokenStalk><358.6711><393.326><-51~-93, DeadTokenStalk><292.7122><403.4478><-15~-60, DeadTokenStalk><308.7065><369.6155><-19~-54, DeadTokenStalk><289.6896><465.8093><-45~-24, LightFixture><839.9314><435.5766><RedLight~17.32051~-10~0, LightFixture><1365.669><73.648><RedSubmersible~17.32051~-10~36, LightFixture><1854.239><223.4749><RedSubmersible~17.32051~-10~0, 
+AmbientSounds: SPOT><SO_WAT-Splashes.ogg><700.2246><414.8016><0.5><1><1439.226><338.7986><-106.3553><-75.35535><0><0.4369566, SPOT><SO_WAT-Splashes.ogg><737.6741><413.315><0.5><1><1715.779><326.2846><-67.35535><-50.35535><0><0.2413045, SPOT><SO_WAT-OpenFlow.ogg><364.1998><517.2596><0.5><1><1602.2><572.2596><-35.35534><-35.35534><0><0.3173914, SPOT><SO_WAT-Splashes.ogg><615.1998><112.0078><0.5><1><1032.2><359.0078><-35.35534><-35.35534><0><0.2304349, SPOT><SO_WAT-OpenFlow.ogg><783.1154><566.5867><0.5><1><457.2474><475.6426><-35.35534><-35.35534><0><0.3717393, 
+FadePalette: 5, 0.2065217, 0.1523892

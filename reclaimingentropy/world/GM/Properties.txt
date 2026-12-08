@@ -1,0 +1,56 @@
+
+overseersSpawnChance: 0
+overseersMin: 0
+overseersMax: 0
+earlyCycleChance: 0.0
+earlyCycleFloodChance: 0.0
+playerGuideOverseerSpawnChance: 0.0
+pupSpawnChance: 0.4
+Room Setting Templates: surface, underground, inv
+Subregion: Gloomy Marshland
+Room_Attr: GM_MARSH04: CyanLizard-Forbidden,Vulture-Avoid,KingVulture-Forbidden,
+Room_Attr: GM_HIGHCAVE: CyanLizard-Avoid,Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: GM_MARSH02: KingVulture-Forbidden,BigSpider-Forbidden,
+Room_Attr: GM_MUCK08: CyanLizard-Like,Vulture-Forbidden,BigSpider-Avoid,MirosVulture-Forbidden,ScavengerElite-Forbidden,
+Room_Attr: GM_MARSH05: CyanLizard-Like,CicadaA-Avoid,CicadaB-Avoid,Vulture-Like,BigSpider-Forbidden,
+Room_Attr: GM_POND: CyanLizard-Avoid,CicadaA-Like,CicadaB-Like,Snail-Stay,Vulture-Avoid,KingVulture-Forbidden,
+Room_Attr: GM_SECRET: Scavenger-Forbidden,BigSpider-Forbidden,ScavengerElite-Forbidden,
+Room_Attr: GM_MARSH01: CicadaA-Like,CicadaB-Like,Vulture-Like,
+Room_Attr: GM_ROOTS5: CicadaA-Forbidden,CicadaB-Forbidden,Centipede-Avoid,
+Room_Attr: GM_UNDERMUSH: CicadaA-Stay,CicadaB-Stay,Vulture-Like,KingVulture-Forbidden,Centipede-Forbidden,BigSpider-Forbidden,
+Room_Attr: GM_ACTUBES: YellowLizard-Stay,
+Room_Attr: GM_MUCK02: Scavenger-Avoid,Centipede-Forbidden,ScavengerElite-Forbidden,
+Room_Attr: GM_MUCK06: CyanLizard-Forbidden,Scavenger-Forbidden,ScavengerElite-Forbidden,
+Room_Attr: GM_MUCK07: CyanLizard-Forbidden,Scavenger-Forbidden,ScavengerElite-Forbidden,
+Room_Attr: GM_MUCK05: CyanLizard-Like,Scavenger-Forbidden,
+Room_Attr: GM_MUCK04: CyanLizard-Like,Scavenger-Forbidden,
+Room_Attr: GM_Hill: CyanLizard-Forbidden,Scavenger-Like,Vulture-Avoid,KingVulture-Forbidden,Centipede-Avoid,MirosVulture-Forbidden,
+Room_Attr: GM_TREE: Centipede-Like,
+Room_Attr: GM_ROOTS1: Centipede-Avoid,
+Room_Attr: GM_ROOTS4: Centipede-Like,
+Room_Attr: GM_RB1: CicadaA-Stay,CicadaB-Stay,Scavenger-Forbidden,
+Room_Attr: GM_RB3: Scavenger-Forbidden,Centipede-Forbidden,
+Room_Attr: GM_RB4: Scavenger-Forbidden,
+Room_Attr: GM_STASH: CyanLizard-Forbidden,Scavenger-Stay,Centipede-Forbidden,
+Room_Attr: GM_FARM1: Scavenger-Like,Vulture-Like,Centipede-Avoid,
+Room_Attr: GM_RB5: Scavenger-Avoid,Centipede-Like,
+Room_Attr: GM_TRADER: CyanLizard-Forbidden,Scavenger-Stay,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: GM_UG01: BigSpider-Like,
+Room_Attr: GM_STOREROOM: CyanLizard-Avoid,Scavenger-Like,
+Room_Attr: GM_FARM2: Scavenger-Like,Vulture-Like,KingVulture-Avoid,
+Room_Attr: GM_MO7: Scavenger-Like,Vulture-Avoid,
+Room_Attr: GM_M06: Scavenger-Like,Vulture-Forbidden,DropBug-Forbidden,
+Room_Attr: GM_S3: CyanLizard-Forbidden,Scavenger-Forbidden,
+Room_Attr: GM_M05: Scavenger-Like,Vulture-Forbidden,DropBug-Like,
+Room_Attr: GM_M03: Scavenger-Forbidden,BigSpider-Forbidden,DropBug-Forbidden,ScavengerElite-Forbidden,
+Room_Attr: GM_M04: CicadaA-Avoid,CicadaB-Avoid,Scavenger-Like,DropBug-Like,
+Room_Attr: GM_M08: Vulture-Avoid,
+Room_Attr: GM_RB09: Scavenger-Like,
+Room_Attr: GM_S4: CyanLizard-Forbidden,Scavenger-Forbidden,
+Room_Attr: GM_RB2: Vulture-Forbidden,
+Room_Attr: GM_STASH02: CyanLizard-Forbidden,Scavenger-Stay,
+Room_Attr: GM_MO1: CicadaA-Forbidden,CicadaB-Forbidden,Scavenger-Like,
+Room_Attr: GM_S07: CyanLizard-Forbidden,
+Room_Attr: GM_MUCK03: Scavenger-Forbidden,ScavengerElite-Forbidden,
+Room_Attr: GM_M09: Scavenger-Stay,
+Room_Attr: GM_RB06: Scavenger-Stay,

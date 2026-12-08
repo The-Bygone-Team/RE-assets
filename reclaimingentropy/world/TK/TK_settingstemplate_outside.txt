@@ -1,0 +1,22 @@
+DangerType: None
+CeilingDrips: 0.5
+RainIntensity: 1
+RumbleIntensity: 1
+WaveSpeed: 0.5003588
+WaveLength: 0.9998206
+WaveAmplitude: 0.04405176
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.5026607
+Grime: 0.1056048
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 554
+EffectColorA: 17
+EffectColorB: 13
+Effects: DayNight-1-20-20, Bloom-0.6056044-219.2479-101.1458, FairyParticles-1-447.626-39.96042, Wasp-0.1159986-146.6792-44.22916, Beetle-0.2319973-136.7583-96.91667, Ant-0.5567934-18.69583-106.9167, RockFlea-0.1778647-352.4094-133.9917, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><752.2786><489.978><0.3530678><1, OMNI><AM_ENV-WindGrass.ogg><695.8026><413.5275><0.7551973><1, OMNI><AM_ENV-Forest.ogg><702.6267><536.4132><0.5><1, OMNI><AM_ENV-Woods.ogg><725.3326><367.412><0.5><1, OMNI><AM_ENV-Outside.ogg><728.4473><477.5256><0.5><1, OMNI><AM_ENV-WinterTrees.ogg><746.5183><260.8801><0.5><1, 
+FadePalette: 42, -1

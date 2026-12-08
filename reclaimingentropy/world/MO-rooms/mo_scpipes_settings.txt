@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.3066691
+BkgDroneVolume: 0.3077336
+Palette: 43
+EffectColorA: 21
+EffectColorB: 6
+Effects: Darkness-0.5026607-20-20, DayNight-1-26-76, 
+PlacedObjects: LanternOnStick><688.7535><1191.265><-1.422913~-31.61981, LanternOnStick><186.0797><1191.184><0~-26.63959, LanternOnStick><203.2404><787.7533><0~-27.35105, LanternOnStick><451.0115><749.3551><0~-34.46562, LanternOnStick><471.2126><1012.33><0~-26.63959, LanternOnStick><728.5632><391.7495><0.7114258~-30.19687, DayNightSettings><-203.6894><-39.69061><5~8.660254~10~33, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><766.8428><505.2858><0.3530672><1, OMNI><AM_IND-Fabrik01.ogg><675.5234><579.162><0.1056048><1, OMNI><AM_IND-Fabrik02.ogg><859.1487><584.2581><0.1056048><1, 
+WetTerrain: OFF

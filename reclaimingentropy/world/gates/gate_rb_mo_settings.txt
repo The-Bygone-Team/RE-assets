@@ -1,0 +1,21 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.9125227
+Grime: 0.2216037
+BkgDroneVolume: 0
+Palette: 577
+EffectColorA: 18
+EffectColorB: 6
+Effects: SilenceWater-0.6418593-20-20, 
+PlacedObjects: ClimbablePole><724.906><162.5377><9.249023~74.38751~17.32051~-10~Black, NoSpearStickZone><477.9934><252.2715><196.3625~136.9958, ElectricGateData><470.3878><-63.13133><-499.0479~-42.48955~False~True~True~False~True~True~False~False~0~1~False~0~1~0.5, 
+AmbientSounds: OMNI><MSC-HeavyCreaking.ogg><742.9307><320.0179><0.1056041><0.4432081, OMNI><SO_WAT-MoreDrips.ogg><745.9092><505.443><0.5><1, OMNI><MSC-ShadowAlley.ogg><727.8659><265.7123><0.3530678><1, OMNI><MSC-StructureStrain.ogg><748.3597><125.3578><0.1597376><0.3318485, 
+FadePalette: 8, 0.4021285
+WetTerrain: OFF

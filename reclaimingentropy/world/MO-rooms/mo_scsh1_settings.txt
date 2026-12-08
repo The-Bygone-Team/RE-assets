@@ -1,0 +1,20 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3093298
+BkgDroneVolume: 0.3015966
+Palette: 15
+EffectColorA: 21
+EffectColorB: 6
+Effects: Darkness-0.1546647-20-20, DayNight-1-21-72, 
+PlacedObjects: CustomDecal><-13.98175><60.19917><2~499~1053~631~1119~-58~505~-164~0~1~0~blackrust1~1~1~0.6521739~1~1~1~0~1, CustomDecal><140.3838><188.1486><-29~326~699~409~694~-38~86~-294~0.5760869~0.6739131~0~badskin~0.1086956~0.3695652~0.7391304~0.9782609~0~0.3695652~0~0.3695652, LightSource><86.69113><593.5804><0.6956522~Environment~302~-327~-36.08231~-194.4528~1~0~None~0~0, CustomDecal><944.5588><316.8089><20~110~-200~59~-176~-79~-188~-370~0.3152174~0.4021739~0~whitejunkarrows~0.5~0~0~0~0.7065217~0.3478261~0~0.6195652, InsectGroup><116.8763><183.4051><76~117~-165~-230~RockFlea~0.9021739, InsectGroup><514.7925><268.3046><-64~265~-51.93646~251.1448~RockFlea~0.105559, LanternOnStick><143.4607><291.2479><0.7114563~-31.61981, LanternOnStick><490.6514><391.1055><0.7114258~-28.06247, LanternOnStick><822.9305><295.5157><0~-34.46567, DayNightSettings><-207.6534><-51.9343><5~8.660254~10~33, 
+AmbientSounds: OMNI><AM_WIN-SubWnd.ogg><720.1348><486.931><0.3762671><1, OMNI><AM_IND-Fabrik01.ogg><725.1392><405.5241><0.1597383><1, OMNI><AM_IND-Fabrik02.ogg><727.5967><328.3546><0.1520034><1, OMNI><AM_ENV-LushNight.ogg><721.9121><564.8927><0.3530691><1, 
+WetTerrain: OFF

@@ -1,0 +1,18 @@
+Template: gm_settingstemplate_underground
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.500045
+WaveLength: 0.9999775
+WaveAmplitude: 2.673282E-10
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.8219203
+BkgDroneVolume: 0
+Palette: 543
+EffectColorB: 18
+Effects: DayNight-1-20-20, Fog-0.7293369-929.2833-473.2386, Contrast-0.01546644-30-30, 
+PlacedObjects: DangleFruit><824.8054><271.7964><0~0~2~3, DangleFruit><864><251><0~0~2~3, DangleFruit><868><233><0~0~2~3, LanternOnStick><156.3124><310.69><-41~-121, LanternOnStick><187.4224><370.8986><42~-154, CustomDecal><256.9725><-49.64344><-4.980194~767.8219~547.2698~764.2646~542.2896~-3.557292~0~0~0~1~0~rust2~0.5~1~0.5~1~0.5~1~0.5~1, CustomDecal><-1.577148><-48.36248><-4.980194~767.8219~1087.267~764.2646~1050.271~-3.557292~42.6875~188.5364~0.2087973~1~0~rustb2~0.7242637~1~0.7242637~1~0.7242637~1~0.7242637~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><715.1642><520.1807><0.5><0.492852, OMNI><SO_WAT-RainishDrips.ogg><745.4395><349.8139><0.5><1, OMNI><AM_IND-Warehouse01.ogg><792.2907><416.1809><0.291202><0.8051228, OMNI><SO_WAT-OpenFlow.ogg><502.9716><338.5557><0.4149342><0.6798453, 
+FadePalette: 574, 0.3041327
+MorePalette0: 46, 0.4506345

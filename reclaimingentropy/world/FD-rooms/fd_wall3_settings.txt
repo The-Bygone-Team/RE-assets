@@ -1,0 +1,21 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 6.720066E-08
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.5652174
+Grime: 0.2065217
+Palette: 37
+EffectColorA: 21
+EffectColorB: 12
+Effects: DayNight-1-20-20, Fog-1-30-30, AboveCloudsView-1-40-40, 
+PlacedObjects: DeadTokenStalk><2587.696><943.4641><-45~-79, DeadTokenStalk><2562.084><904.388><4~-61, DeadTokenStalk><2634.852><881.3651><-50~-36, DeadTokenStalk><2670.554><892.5417><28~-68, DeadTokenStalk><2357.317><930.6882><36~-65, BigJellyFish><3961.646><742.6552><-22~172, JellyFish><3639.582><758.1088><0~0~2~3, JellyFish><3702.684><754.9213><0~0~2~3, JellyFish><1613.562><762.0665><0~0~2~3, GlowWeed><1543.061><635.5646><0~0~2~3, GlowWeed><967.499><696.45><0~0~2~3, GlowWeed><4220.145><472.3883><0~0~2~3, GlowWeed><4285.198><629.2764><0~0~2~3, WallSteamer><340.4328><797.919><142~193, SteamPipe><421.6403><1071.608><86~23, SteamPipe><414.7141><1026.803><43~17, SteamPipe><552.1661><1526.862><0~100, WallSteamer><968.4177><1485.859><137~46, SteamPipe><265.0848><1527.569><0~100, SteamPipe><712.5679><2747.917><22~-64, WallSteamer><533.1273><2799.846><138~-216, SteamPipe><571.6876><1519.82><21~72, SteamPipe><967.1986><1396.976><63~-83, SteamPipe><869.4742><870.8016><-19~105, SteamPipe><1000.331><638.3928><0~100, SteamPipe><1015.927><642.1574><0~100, SteamPipe><810.5756><646.4026><0~100, LightFixture><264.19><1501.563><RedLight~17.32051~-10~89, LightFixture><248.4197><2817.606><RedLight~17.32051~-10~98, CustomDecal><425.905><2576.426><-5~111~305~123~209~-29~456~-70~0~0.1956522~1~deerman~0.3695652~0.2826087~0.7065217~0.07608695~0.8369565~0.5~0.2065217~0.07608695, CustomDecal><1257.813><568.6802><-647~-24~-1351~414~112~362~420~47~0~1~0~rust1~0.5~1~0.5~1~0.5~1~0.5~1, ReliableSpear><584.8588><964.2222><, ReliableSpear><641.4153><977.0222><, ReliableSpear><521.5735><977.7333><, ReliableSpear><488.0878><1220.222><, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><648.0481><313.8337><0.3043478><1.195652, OMNI><MSC-MetalVariety.ogg><418.3675><313.1619><0.06521708><0.7065213, OMNI><MSC-StructureStrain.ogg><376.0378><236.3826><0.1086956><0.2173913, OMNI><MSC-UnrelentingBreakage.ogg><565.5466><214.584><0.1195652><0.2173913, OMNI><AM_ENV-LightWind.ogg><429.3472><137.3389><0.3066691><1, 
+FadePalette: 43, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5
+WetTerrain: OFF
+BackgroundOffset: 0,326.0869

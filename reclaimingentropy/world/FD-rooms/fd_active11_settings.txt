@@ -1,0 +1,13 @@
+Template: fd_settingstemplate_ms2
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Palette: 35
+Effects: SunBlock-1-492-591, SuperStructureProjector-0.06521739-30-30, ProjectedScanLines-0.0326087-563-447, 
+PlacedObjects: ProjectedStars><532.3989><1050.134><52~142, SuperStructureFuses><2984.716><975.4046><20~245, SuperStructureFuses><2549.313><1357.101><198~74, SuperStructureFuses><33.85516><1137.974><64~143, 
+AmbientSounds: OMNI><SO_WAT-Splashes.ogg><517.5695><318.336><0.3804348><1, 
+FadePalette: 27, 0.5026608, 0.5026608, 0.5026607, 0.5050724, 0.5026608, 0.5026608
+WetTerrain: OFF

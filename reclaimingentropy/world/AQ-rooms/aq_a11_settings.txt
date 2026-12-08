@@ -1,0 +1,7 @@
+Template: AQ_SettingsTemplate_underwater
+RainIntensity: 0
+RumbleIntensity: 0
+Grime: 0.1365373
+Effects: WaterLights-1-40-40, 
+PlacedObjects: GlowWeed><133.0381><222.9465><0~0~2~3, SteamPipe><367.4407><158.7399><0~100, SteamPipe><157.6389><171.7347><0~100, SteamPipe><119.632><173.3232><0~100, SteamPipe><791.1125><194.379><0~100, 
+FadePalette: 0, 0

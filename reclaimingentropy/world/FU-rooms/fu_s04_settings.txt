@@ -1,0 +1,4 @@
+Grime: 0.2448027
+Effects: SkyAndLightBloom-0-30-30, DayNight-1-20-20, 
+PlacedObjects: DayNightSettings><532.185><318.1723><5~8.660254~543~559, 
+FadePalette: 4, 0.3015966

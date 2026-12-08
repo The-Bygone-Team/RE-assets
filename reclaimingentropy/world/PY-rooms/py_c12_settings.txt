@@ -1,0 +1,9 @@
+Template: PY_SettingsTemplate_deepunderground
+BkgDroneVolume: 0
+Palette: 551
+EffectColorA: 15
+EffectColorB: 15
+Effects: VoidMelt-0.05413288-264.7813-105.4146, VoidSpawn-0.0386661-30-30, HeatWave-0.2010637-715.8854-469.0094, WaterLights-1-50-50, 
+PlacedObjects: VoidSpawnEgg><439.2543><493.9803><0~0~2~3~1, VoidSpawnEgg><1070.818><358.3402><0~0~2~3~1, VoidSpawnEgg><2840.397><532.365><0~0~2~3~1, VoidSpawnEgg><2512.106><454.0282><0~0~2~3~1, LillyPuck><2016.86><346.342><0~0~2~3, LillyPuck><1897.304><349.6354><0~0~2~3, LillyPuck><998.591><341.6227><0~0~2~3, LillyPuck><561.572><342.327><0~0~2~3, LillyPuck><500.6812><344.9591><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, BubbleGrass><2591.196><454.6369><0~0~4~9, 
+AmbientSounds: OMNI><AM_SUB-MysticCave2.ogg><429.6151><207.0051><0.1906704><0.7772824, SPOT><SO_WAT-OpenFlow.ogg><542.6632><85.85811><0.5><0.5128053><3073.086><724.4352><-1017.879><-457.9616><0><1, 
+FadePalette: 10, 0.2087976, 0.2087975, 0.2087975

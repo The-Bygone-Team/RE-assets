@@ -1,0 +1,4 @@
+Template: PY_SettingsTemplate_underground
+Effects: WaterLights-1-20-20, WaterDepth-0.03093288-50-50, 
+PlacedObjects: CustomDecal><-202.4979><-50.4285><0~778.4938~1361.178~772.0906~1366.158~-5.691667~-37.70724~303.0813~0~1~0~blackrust1~1~1~1~1~1~1~1~1, LillyPuck><257.2588><335.8927><0~0~2~3, Mushroom><719.499><388.0308><0~0~2~3, Mushroom><673.9103><386.0894><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~549~549, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><719.36><410.3025><0.5><0.735522><-197.9442><713.3202><350.9666><-296.4605><0><1, 

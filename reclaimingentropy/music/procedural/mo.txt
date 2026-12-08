@@ -1,0 +1,27 @@
+TH_MO - ARPSCAVE : NEUTRAL
+TH_MO - ARPSFORT : NEUTRAL
+TH_MO - ARPSRANDOM : NEUTRAL
+TH_MO - BASSCAVE : NEUTRAL
+TH_MO - BASSFORT : NEUTRAL
+TH_MO - BASSMOUNTAIN : NEUTRAL
+TH_MO - BREAKS : NEUTRAL
+TH_MO - DAYKICKPERC : NEUTRAL
+TH_MO - FLOW : NEUTRAL
+TH_MO - FLUTECHORD : NEUTRAL
+TH_MO - HATPERC : NEUTRAL
+TH_MO - HORNS : NEUTRAL
+TH_MO - LEADAIR : NEUTRAL
+TH_MO - LEADPAD : NEUTRAL
+TH_MO - NIGHTKICKPERC : NEUTRAL
+TH_MO - NOISE : NEUTRAL
+TH_MO - NOISYPERCS : NEUTRAL
+TH_MO - PADCHORD : NEUTRAL
+TH_MO - TOMPERC : NEUTRAL
+TH_MO - WEIRD : NEUTRAL
+
+
+Layer : {D}TH_MO - DAYKICKPERC, {N}TH_MO - NIGHTKICKPERC
+Layer : {D|Mountains Abound|Bustling Fortress}TH_MO - PADCHORD, {Mountains Abound}TH_MO - FLUTECHORD, {N}TH_MO - FLOW, {The Peak}TH_MO - ARPSRANDOM, {Desolate Caves}TH_MO - LEADPAD
+Layer : {Bustling Fortress}TH_MO - BREAKS, {Bustling Fortress}TH_MO - TOMPERC, {Mountains Abound}TH_MO - NOISYPERCS, {Mountains Abound}TH_MO - WEIRD, {Mountains Abound}TH_MO - FLUTECHORD, {D|Mountains Abound|The Peak}TH_MO - NOISE, {The Peak}TH_MO - ARPSRANDOM, {Desolate Caves}TH_MO - HATPERC, {Desolate Caves}TH_MO - LEADPAD
+Layer : {Bustling Fortress}TH_MO - HORNS, {Bustling Fortress}TH_MO - BASSFORT, {D|Mountains Abound|The Peak}TH_MO - BASSMOUNTAIN, {Mountains Abound}TH_MO - NOISYPERCS, {Mountains Abound}TH_MO - WEIRD, {Desolate Caves}TH_MO - BASSCAVE, {Desolate Caves}TH_MO - HATPERC
+Layer : {D|Bustling Fortress}TH_MO - ARPSFORT, {D|Mountains Abound}TH_MO - LEADAIR, {Desolate Caves}TH_MO - ARPSCAVE

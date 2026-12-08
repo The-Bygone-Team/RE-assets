@@ -1,0 +1,3 @@
+Effects: Darkness-0.502661-325.9271-123.8729, 
+PlacedObjects: ExitSymbolHidden><3959.701><1706.819><, 
+AmbientSounds: OMNI><AM_WIN-SubWnd.ogg><748.0106><488.3768><0.3066685><1, 

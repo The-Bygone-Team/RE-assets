@@ -1,0 +1,59 @@
+kelpColor: 1.0, 0.5, 0.0
+overseersSpawnChance: 0
+overseersMin: 0
+overseersMax: 0
+earlyCycleChance: 0.0
+earlyCycleFloodChance: 0.0
+playerGuideOverseerSpawnChance: 0.0
+pupSpawnChance: 0.3
+Room Setting Templates: outside, inside, gutter, top
+Subregion: Smokestack Treetop
+Subregion: The Stump
+Room_Attr: GATE_FU_TK: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: GATE_PY_TK: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: GATE_TK_WT: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: TK_S1: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: TK_S2: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: TK_S3: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: TK_S4: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: TK_S5: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: TK_GROUND2: Scavenger-Avoid,KingVulture-Avoid,MirosVulture-Forbidden,
+Room_Attr: TK_GROUND4: YellowLizard-Avoid,Scavenger-Avoid,KingVulture-Avoid,Centiwing-Like,MirosVulture-Forbidden,
+Room_Attr: TK_TOP2B: WhiteLizard-Avoid,CyanLizard-Avoid,Scavenger-Forbidden,Vulture-Avoid,KingVulture-Avoid,Centiwing-Avoid,MirosVulture-Avoid,ScavengerElite-Forbidden,
+Room_Attr: TK_TOP3: WhiteLizard-Avoid,CyanLizard-Avoid,Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,Centiwing-Avoid,MirosVulture-Avoid,ScavengerElite-Forbidden,
+Room_Attr: TK_TRUNK2A: WhiteLizard-Like,Scavenger-Avoid,Vulture-Like,Centiwing-Like,
+Room_Attr: TK_TRUNK2B: WhiteLizard-Like,Scavenger-Avoid,Vulture-Like,Centiwing-Like,MirosVulture-Avoid,
+Room_Attr: TK_TRUNK3C: Scavenger-Avoid,KingVulture-Avoid,Centiwing-Like,MirosVulture-Forbidden,
+Room_Attr: TK_TRUNK4B: Centiwing-Like,
+Room_Attr: TK_TRUNK5C: Centiwing-Like,MirosVulture-Avoid,
+Room_Attr: TK_GROUND3: Scavenger-Avoid,KingVulture-Avoid,Centiwing-Like,MirosVulture-Forbidden,
+Room_Attr: TK_GROUND5: YellowLizard-Avoid,Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,Centiwing-Like,MirosVulture-Forbidden,MotherSpider-Avoid,
+Room_Attr: TK_TOP1: WhiteLizard-Avoid,CyanLizard-Avoid,Scavenger-Forbidden,Vulture-Avoid,KingVulture-Avoid,Centiwing-Avoid,MirosVulture-Avoid,ScavengerElite-Forbidden,
+Room_Attr: TK_TOP2A: WhiteLizard-Forbidden,CyanLizard-Forbidden,Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,Centiwing-Avoid,MirosVulture-Forbidden,ScavengerElite-Forbidden,
+Room_Attr: TK_TRUNK2C: WhiteLizard-Like,Scavenger-Avoid,Vulture-Like,Centiwing-Like,MirosVulture-Forbidden,
+Room_Attr: TK_TRUNK3A: Centiwing-Like,
+Room_Attr: TK_TRUNK4A: Centiwing-Like,
+Room_Attr: TK_TRUNK5A: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: TK_TOP2C: WhiteLizard-Like,Scavenger-Forbidden,Vulture-Like,Centiwing-Like,ScavengerElite-Forbidden,
+Room_Attr: TK_TRUNK3B: Vulture-Forbidden,KingVulture-Forbidden,Centiwing-Avoid,MirosVulture-Forbidden,
+Room_Attr: TK_TRUNK5B: MirosVulture-Avoid,
+Room_Attr: TK_TRUNK4C: WhiteLizard-Stay,Centiwing-Like,MirosVulture-Forbidden,
+Room_Attr: TK_BRANCHCROSS2: Vulture-Like,Centiwing-Like,
+Room_Attr: TK_STUMP1A: Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,ScavengerElite-Avoid,
+Room_Attr: TK_STUMP1B: BlackLizard-Forbidden,Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,BigSpider-Like,MirosVulture-Forbidden,ScavengerElite-Avoid,
+Room_Attr: TK_STUMP2C: BlackLizard-Forbidden,Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,ScavengerElite-Forbidden,
+Room_Attr: TK_STUMP1C: BlackLizard-Forbidden,Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,BigSpider-Like,MirosVulture-Forbidden,ScavengerElite-Avoid,
+Room_Attr: TK_STUMP3B: Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,BigSpider-Like,MirosVulture-Forbidden,MotherSpider-Like,ScavengerElite-Avoid,
+Room_Attr: TK_STUMP3A: BlackLizard-Like,Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,BigSpider-Like,MirosVulture-Forbidden,MotherSpider-Like,ScavengerElite-Avoid,
+Room_Attr: TK_STUMP3C: BlackLizard-Like,Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,BigSpider-Like,MirosVulture-Forbidden,
+Room_Attr: TK_STUMP2B: BlackLizard-Like,Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,BigSpider-Like,MirosVulture-Forbidden,ZoopLizard-Avoid,MotherSpider-Like,ScavengerElite-Avoid,
+Room_Attr: TK_STUMP4C: BlackLizard-Like,Scavenger-Like,Vulture-Forbidden,KingVulture-Forbidden,BigSpider-Like,MirosVulture-Forbidden,
+Room_Attr: TK_STUMP4B: CyanLizard-Avoid,Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,BigSpider-Like,MirosVulture-Forbidden,ZoopLizard-Avoid,MotherSpider-Like,ScavengerElite-Avoid,
+Room_Attr: TK_STUMP2A: CyanLizard-Avoid,Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,Centiwing-Avoid,BigSpider-Like,MirosVulture-Forbidden,ZoopLizard-Avoid,ScavengerElite-Avoid,
+Room_Attr: TK_GROUND7: WhiteLizard-Avoid,CyanLizard-Avoid,Scavenger-Like,Vulture-Forbidden,KingVulture-Forbidden,Centiwing-Avoid,BigSpider-Avoid,SpitterSpider-Forbidden,MirosVulture-Forbidden,ZoopLizard-Avoid,MotherSpider-Avoid,ScavengerElite-Like,
+Room_Attr: TK_GROUND6: WhiteLizard-Avoid,YellowLizard-Avoid,CyanLizard-Avoid,RedLizard-Avoid,Vulture-Forbidden,KingVulture-Forbidden,Centiwing-Avoid,SpitterSpider-Forbidden,MirosVulture-Forbidden,ZoopLizard-Avoid,MotherSpider-Avoid,Yeek-Avoid,
+Room_Attr: TK_GROUND8: Scavenger-Stay,Vulture-Forbidden,KingVulture-Forbidden,BigSpider-Avoid,MirosVulture-Forbidden,ScavengerElite-Like,
+Room_Attr: TK_STUMP4A: WhiteLizard-Stay,CyanLizard-Avoid,Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,ZoopLizard-Avoid,
+Room_Attr: TK_GROUND1: Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,Centiwing-Avoid,MirosVulture-Forbidden,
+Room_Attr: TK_WTENTRANCE: Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,Centiwing-Avoid,MirosVulture-Forbidden,
+Room_Attr: TK_S6: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,

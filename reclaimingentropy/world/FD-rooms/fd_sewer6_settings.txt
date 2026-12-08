@@ -1,0 +1,8 @@
+Template: fd_settingstemplate_aerie2
+DangerType: None
+WaveSpeed: 0.5026376
+WaveLength: 0.9986812
+WaveAmplitude: 0.0001663659
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+PlacedObjects: BubbleGrass><460.1823><2230.03><0~0~1~1, BubbleGrass><607.5663><2040.844><0~0~1~1, 

@@ -1,0 +1,2 @@
+Template: fd_settingstemplate_vents
+Effects: WaterDepth-1-36.44272-20.08889, SSSwarmers-0.05413288-671.6958-335.7333, 

@@ -1,0 +1,21 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.4562613
+Grime: 0.159737
+BkgDroneVolume: 0
+Palette: 3
+EffectColorA: 10
+EffectColorB: 13
+Effects: DayNight-1-20-20, SkyAndLightBloom-0.2010644-30-30, HeatWave-0.07733254-40-40, 
+PlacedObjects: LanternOnStick><736.8705><301.3841><20.63232~-167.5083, LanternOnStick><798.6688><275.3498><-17.78644~-123.3979, DeadTokenStalk><304.2944><318.725><-21.34372~67.27295, DeadTokenStalk><710.8792><331.1759><14.22919~58.73541, DeadTokenStalk><764.7655><313.1112><5.691711~69.40729, Mushroom><486.0047><135.0811><0~0~2~3, Mushroom><522.4037><131.1295><0~0~2~3, Mushroom><460.9026><124.52><0~0~2~3, Mushroom><500.7686><135.5354><0~0~2~3, CustomDecal><-8.994019><26.32704><-104.5843~412.8042~925.7656~524.5031~901.576~74.70313~-57.62811~298.8125~0~1~0~lc_scavmarks7~0.5~0.1314651~0.5~0.1314651~0.5~0.1314651~0~0.1314651, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><AM_ENV-LightWind.ogg><730.6619><521.0569><0.5><1><104.9015><206.26><-35.35534><-35.35534><0><0.1927988, SPOT><AM_ENV-LightWind.ogg><821.0677><371.8724><0.5><1><427.9542><57.07556><-35.35534><-35.35534><0><0.2237323, OMNI><AM_ENV-Outside.ogg><636.5881><518.3112><0.5><1, OMNI><AM_ENV-Pasture.ogg><738.3043><458.7891><0.5><1, OMNI><AM_IND-12thFloor.ogg><745.1373><243.8186><0.5><1, 
+FadePalette: 14, 0.1082654
+WetTerrain: OFF

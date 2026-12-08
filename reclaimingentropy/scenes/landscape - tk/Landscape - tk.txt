@@ -1,0 +1,8 @@
+tk_landscape - sky : 15
+tk_landscape - towers : 10
+tk_landscape - smoke : 7
+tk_landscape - midground : 6
+tk_landscape - foreground : 4
+tk_landscape - leaves : 2
+
+

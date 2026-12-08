@@ -1,0 +1,19 @@
+Template: NONE
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.2629302
+BkgDroneVolume: 0
+Palette: 553
+EffectColorA: 7
+EffectColorB: 18
+Effects: DayNight-1-20-20, 
+PlacedObjects: NoSpearStickZone><474.314><246.9719><189.9594~159.0511, ExitSymbolShelter><730.615><110.5465><, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, WaterGateData><478.6584><480.8704><446.4802~-27.66425~True~True~Brokn~Brokn, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><714.3055><519.1036><0.5><1, OMNI><AM_ENV-Outside.ogg><675.6783><476.184><0.5><1, SPOT><AM_IND-Utility02.ogg><630.3062><275.5034><0.3298692><0.6937633><-14.08649><275.4159><-125.7106><-148.4772><0><0.2005317, SPOT><AM_IND-Utility04.ogg><729.213><426.0725><0.3917349><0.3736073><831.1399><80.21628><-66.65942><42.90506><0><0.2082652, 
+FadePalette: 15, 0.3093298
+WetTerrain: OFF

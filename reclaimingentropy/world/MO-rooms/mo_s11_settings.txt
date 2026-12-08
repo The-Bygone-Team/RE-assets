@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 5.605194E-45
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3066688
+Palette: 5
+EffectColorA: 21
+EffectColorB: 6
+Effects: Darkness-0.7037249-20-20, 
+AmbientSounds: OMNI><AM_IND-Fabrik01.ogg><772.1144><599.7095><0.05147254><1, OMNI><AM_IND-Fabrik02.ogg><769.4446><525.5692><0.05147188><1, OMNI><RWTW_AmbEmpty.ogg><769.1656><449.6086><0.3066685><1, 
+WetTerrain: OFF

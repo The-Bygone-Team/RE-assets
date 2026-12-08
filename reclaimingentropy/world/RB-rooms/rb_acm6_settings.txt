@@ -1,0 +1,14 @@
+Template: rb_settingstemplate_lunadeep
+DangerType: Thunder
+CeilingDrips: 0
+RainIntensity: 1
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Effects: ElectricDeath-0.01546677-30-30, BrokenZeroG-0.09279895-285.4531-74.86146, 
+PlacedObjects: LightFixture><449.759><1582.669><DeepProcessing~17.32051~-10~97, ZapCoil><349.4304><1213.464><40~210.75, LightFixture><508.8389><1524.55><RedLight~17.32051~-10~26, LightFixture><366.1273><1319.641><ZapCoilLight~17.32051~-10~35, LightFixture><804.9083><830.8983><RedLight~169.8196~294.6588~13, LightFixture><305.0909><457.6898><RedSubmersible~17.32051~-10~38, LightFixture><857.181><201.7686><RedSubmersible~17.32051~-10~73, LightFixture><1222.004><585.5204><RedSubmersible~17.32051~-10~74, LightFixture><1320.497><244.2694><RedSubmersible~17.32051~-10~36, LightFixture><2032.356><249.8014><RedSubmersible~17.32051~-10~44, LightFixture><1994.446><625.8994><RedSubmersible~17.32051~-10~83, LightFixture><1387.785><839.8892><RedLight~17.32051~-10~80, LightFixture><1294.959><1448.885><RedLight~17.32051~-10~94, LightFixture><1896.669><1521.242><RedLight~17.32051~-10~46, DangleFruit><1192.273><1373.305><0~0~2~3, DangleFruit><1224.172><1338.504><0~0~2~3, DangleFruit><1300.543><1378.763><0~0~2~3, BubbleGrass><1406.092><720.9542><0~0~4~9, BubbleGrass><1376.349><694.4214><0~0~4~9, BubbleGrass><1438.791><712.1727><0~0~4~9, SteamPipe><1508.992><1061.419><-48~99, WallSteamer><1562.188><1072.44><13~82, WallSteamer><1771.683><1070.152><0~100, SteamPipe><1487.43><1041.312><-67~10, GlowWeed><1057.829><615.3019><0~0~0~3, ReliableSpear><393.3989><964.2516><, 
+AmbientSounds: SPOT><Weird Deep Hole.wav><731.3376><325.8118><0.5><1><510.1059><1465.325><-35.35534><-35.35534><0><0.2701316, SPOT><SO_WAT-Splashes.ogg><834.5993><438.4132><0.5><1><483.8644><901.1526><-35.35534><-35.35534><0><0.1, SPOT><SO_WAT-Splashes.ogg><406.7893><475.778><0.5><1><625.1904><845.9824><-35.35534><-35.35534><0><0.1, SPOT><SO_WAT-Splashes.ogg><372.738><127.6942><0.5><1><750.5056><722.363><-35.35534><-35.35534><0><0.1, SPOT><SO_WAT-Splashes.ogg><441.6141><140.3889><0.5><1><964.0195><705.3859><-35.35534><-35.35534><0><0.1, SPOT><SO_WAT-Splashes.ogg><-17.58239><337.2189><0.5><1><1535.443><690.8017><-35.35534><-35.35534><0><0.1, SPOT><SO_WAT-Splashes.ogg><293.2706><428.73><0.5><1><1786.508><685.4561><-35.35534><-35.35534><0><0.1, SPOT><SO_WAT-RunningWater.ogg><380.0202><322.1022><0.5><1><1684.869><1136.879><-151.3231><-70.2168><0><0.1, SPOT><SO_WAT-Splashes.ogg><722.2767><413.9252><0.5><1><1568.798><1102.594><-35.35534><-35.35534><0><0.1154659, SPOT><SO_WAT-OpenFlow.ogg><522.55><267.5726><0.5><1><1835.789><1136.952><-35.35534><-35.35534><0><0.1, SPOT><SO_WAT-OpenFlow.ogg><741.6669><493.0334><0.5><1><508.316><1458.77><-97.25226><-81.6001><0><0.316531, 
+WetTerrain: OFF

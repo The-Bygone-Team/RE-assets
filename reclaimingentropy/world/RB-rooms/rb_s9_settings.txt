@@ -1,0 +1,16 @@
+Template: NONE
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04601168
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.6109264
+Grime: 0.2448031
+BkgDroneVolume: 0.02160313
+Palette: 5
+Effects: DayNight-1-26.44269-91.18542, 
+PlacedObjects: ScavengerTreasury><384.832><389.6867><-152.9635~160.4739, CustomDecal><178.4672><343.4328><101.7385~206.4813~380.077~74.86151~404.2667~-41.97607~-360.0342~-174.3353~0.3070233~1~0~lc_scavmarks4~0.7882519~0.07733237~0.7882519~0.07733237~0.4711889~0.07733237~0.4866472~0.07733237, DayNightSettings><226.9942><268.8537><5~8.660254~33~33, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><741.4854><490.6378><0.1752041><0.9025632, OMNI><AM_SUB-BlankState.ogg><678.6672><269.4528><0.2602692><1, 
+FadePalette: 35, 0.5026608

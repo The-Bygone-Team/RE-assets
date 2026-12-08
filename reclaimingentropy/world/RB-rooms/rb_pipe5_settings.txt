@@ -1,0 +1,5 @@
+Template: RB_SettingsTemplate_underground
+DangerType: Rain
+RainIntensity: 0
+PlacedObjects: LightSource><325.8912><656.3584><0.1956522~White~-237~-165~-106~-194.3975~1~1~None~0~0, CustomDecal><116.108><-48.15306><6.403137~762.1302~460.4719~765.6876~422.7646~0~0~0~0~1~0~rust3~0.5~1~0.5~1~0.5~1~0.5~1, DayNightSettings><226.9942><268.8537><5~8.660254~575~544, 
+AmbientSounds: OMNI><SO_WAT-Splashes.ogg><544.8597><398.6426><0.5><1, SPOT><AM_ENV-LightWind.ogg><517.2554><505.9499><0.5><1><330.2554><644.95><-35.35534><-35.35534><0><0.1, SPOT><AM_ENV-Outside.ogg><532.0681><462.9168><0.5><1><327.0681><642.9023><-35.35534><-35.35534><0><0.1, 

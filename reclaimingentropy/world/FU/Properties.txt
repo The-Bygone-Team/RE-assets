@@ -1,0 +1,58 @@
+overseersSpawnChance: 0
+overseersMin: 0
+overseersMax: 0
+earlyCycleChance: 0.0
+earlyCycleFloodChance: 0.0
+playerGuideOverseerSpawnChance: 0.0
+pupSpawnChance: 0.3
+Room Setting Templates: ug, dark, inv
+Subregion: Deep Roots
+Subregion: Heart of Nature
+Room_Attr: GATE_FU_GM: Scavenger-Forbidden,
+Room_Attr: FU_S02: Scavenger-Forbidden,
+Room_Attr: FU_S03: Scavenger-Forbidden,
+Room_Attr: GATE_AQ_FU: Scavenger-Forbidden,
+Room_Attr: GATE_FU_TK: Scavenger-Forbidden,
+Room_Attr: GATE_SO_FU: Scavenger-Forbidden,
+Room_Attr: FU_S04: Scavenger-Forbidden,
+Room_Attr: FU_RIVisfuckingdeadsosad: Scavenger-Forbidden,SmallCentipede-Avoid,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: FU_S01: Scavenger-Forbidden,
+Room_Attr: FU_A11: Scavenger-Stay,Centipede-Avoid,RedCentipede-Forbidden,
+Room_Attr: FU_GUTTER04a: Scavenger-Forbidden,
+Room_Attr: FU_GUTTER04b: Scavenger-Forbidden,
+Room_Attr: FU_GUTTER05: Scavenger-Forbidden,
+Room_Attr: FU_GUTTER03: Scavenger-Forbidden,
+Room_Attr: FU_GUTTER02: Scavenger-Forbidden,
+Room_Attr: FU_C04: Scavenger-Forbidden,
+Room_Attr: FU_DARK03: Scavenger-Forbidden,
+Room_Attr: FU_A05: Scavenger-Forbidden,
+Room_Attr: FU_DARK02: Scavenger-Forbidden,
+Room_Attr: FU_DARK01: Scavenger-Forbidden,
+Room_Attr: FU_D03: Scavenger-Forbidden,SmallCentipede-Like,
+Room_Attr: FU_C02: Scavenger-Forbidden,
+Room_Attr: FU_A26: Scavenger-Forbidden,
+Room_Attr: FU_B06: Scavenger-Forbidden,
+Room_Attr: FU_D02: Scavenger-Forbidden,SmallCentipede-Like,
+Room_Attr: FU_HEART: Scavenger-Forbidden,
+Room_Attr: FU_B04: Scavenger-Forbidden,SmallCentipede-Like,
+Room_Attr: FU_A19: Scavenger-Forbidden,SmallCentipede-Like,
+Room_Attr: FU_A09: Scavenger-Forbidden,SmallCentipede-Like,
+Room_Attr: FU_A23: Scavenger-Forbidden,SmallCentipede-Like,
+Room_Attr: FU_A22: Scavenger-Forbidden,SmallCentipede-Avoid,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: FU_B02: Scavenger-Forbidden,
+Room_Attr: FU_A02: Scavenger-Forbidden,SmallCentipede-Avoid,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: FU_SHORTCUT: Scavenger-Forbidden,
+Room_Attr: FU_A20: Scavenger-Forbidden,
+Room_Attr: FU_B03: Scavenger-Forbidden,
+Room_Attr: FU_A16: Scavenger-Forbidden,Centipede-Forbidden,
+Room_Attr: FU_A08: Scavenger-Forbidden,SmallCentipede-Like,
+Room_Attr: FU_B07: Scavenger-Forbidden,SmallCentipede-Like,
+Room_Attr: FU_A07: Scavenger-Avoid,Centipede-Avoid,RedCentipede-Forbidden,
+Room_Attr: FU_Filters: Scavenger-Forbidden,
+Room_Attr: FU_TOLL: Scavenger-Forbidden,
+Room_Attr: FU_A25: Scavenger-Forbidden,
+Room_Attr: FU_D01: Scavenger-Forbidden,
+Room_Attr: FU_GUTTERJOINT: Scavenger-Forbidden,
+Room_Attr: FU_B10: Scavenger-Forbidden,
+Room_Attr: FU_C01: Scavenger-Forbidden,
+Room_Attr: FU_A21: Scavenger-Forbidden,

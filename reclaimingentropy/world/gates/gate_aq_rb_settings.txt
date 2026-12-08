@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.9279888
+Grime: 0.5
+Palette: 576
+Effects: DayNight-1-20-20, SilenceWater-0.6495925-30-30, DirtyWater-0.590138-289.0104-134.624, MurkyWater-0.3015963-40-40, 
+AmbientSounds: OMNI><so_wat-lildrips.ogg><729.737><442.6654><0.5><1, 
+FadePalette: 21, 0.5026608

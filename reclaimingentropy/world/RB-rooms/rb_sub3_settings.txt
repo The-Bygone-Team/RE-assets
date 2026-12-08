@@ -1,0 +1,16 @@
+Template: RB_SettingsTemplate_underground
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Grime: 0.5050725
+BkgDroneVolume: 0.1530682
+Palette: 576
+Effects: SilenceWater-0.5490603-20-20, RockFlea-0.386662-229.9198-85.49376, DirtyWater-0.278396-732.9208-361.5396, DayNight-0-611.2615-556.4792, WaterLights-1-32.84583-132.45, HeatWave-0.007732889-669.6407-572.1708, 
+PlacedObjects: GlowWeed><197.2145><330.7209><0~0~2~3, GlowWeed><384.115><462.424><0~0~2~3, GlowWeed><713.0183><410.3883><0~0~2~3, CustomDecal><-143.2426><52.31615><-39.13021~661.1031~1307.819~664.6605~1160.547~59.05105~0~0~0~1~0~rust1~0.5~1~0.5~1~0.5~1~0.5~1, 
+AmbientSounds: OMNI><SO_NAT-LilDrips.ogg><765.3339><248.3603><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><710.8239><502.6134><0.5><1, 
+FadePalette: 45, 0.5026605

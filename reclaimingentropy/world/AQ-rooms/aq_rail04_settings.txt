@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: None
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.0407349
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Palette: 29
+EffectColorB: 6
+PlacedObjects: CustomDecal><246.9676><239.1791><0.5332642~50.13333~62.93341~53.33334~59.19995~-8~-370.6667~-227.2~0~1~1~real_fish~0.4898549~0.3536231~0.4898549~0.3536231~0.4898549~0.3536231~0.4898549~0.3536231, Geyser><289.1976><254.4384><43.7334~-11.99994~0.5, 
+FadePalette: 45, 0.7507246

@@ -1,0 +1,12 @@
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Palette: 536
+Effects: SkyAndLightBloom-1-30-30, SkyBloom-0-40-40, 
+PlacedObjects: Rainbow><525.3764><392.2986><-47.66766~230.1969~87.50946~68.30005~0,0,0.4818729,1,0.8170611,0.15, DeadTokenStalk><773.1225><447.0936><29.16978~-74.3073, CustomDecal><174.3206><288.6911><642.4469~113.9917~665.3718~-295.0969~-113.675~-298.101~0~0~0.3015966~1~0~vertical pink~0~0.3015966~0.6391987~0.5567939~0.2061363~0.8738562~0.5~0.6031925, CustomDecal><208.5265><-1.681035><12.09482~306.7969~580.7084~343.7927~568.6135~-8.5375~687.9802~330.8281~0.6495919~0.7138699~0~fat tag~0.136537~0.6031932~0.0978712~0.278396~0.3994313~0.6031932~0.8093289~0.1855973, CustomDecal><210.1348><361.5664><-11.3833~79.84167~52.80627~87.66769~52.09479~9.960388~238.3385~-74.70319~0.1933309~1~0~ghostling1~0.9330617~0.5799932~0.9098617~0.5799932~0.3144027~0.5799932~0.9098617~0.5799932, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>na_40 - unseen lands<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>700.2007<tB>215.761<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>515.0664<tB>404.4319<tA>handlePos<tB>-494.9575<tB>-231.7178, 
+FadePalette: 535, 0
+WetTerrain: OFF

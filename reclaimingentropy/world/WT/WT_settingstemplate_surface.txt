@@ -1,0 +1,22 @@
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.2474637
+Grime: 0.3298685
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 5
+EffectColorA: 7
+EffectColorB: 5
+Effects: SkyBloom-1-40-40, TinyDragonFly-0.2010646-30-30, HeatWave-0.03093288-50-50, FairyParticles-1-60-60, DayNight-1-20-20, Flies-0.3247963-242.0146-100.4344, 
+AmbientSounds: OMNI><AM_ENV-Forest.ogg><344.3083><333.3468><0.5><1, OMNI><AM_ENV-Woods.ogg><740.7248><368.6691><0.5><1, OMNI><AM_IND-12thFloor.ogg><395.1609><137.3205><0.337602><1, OMNI><AM_ENV-NatWind.ogg><454.2982><500.6442><0.2216027><1, OMNI><AM_ENV-LightWind.ogg><725.6716><520.9141><0.5><1, OMNI><AM_ENV-Outside.ogg><727.6979><470.5932><0.5><1, OMNI><AM_IND-Factory01.ogg><740.2725><215.3333><0.3066685><0.6659225, 
+FadePalette: 15, 0

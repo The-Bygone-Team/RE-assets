@@ -1,0 +1,10 @@
+Template: GM_SettingsTemplate_underground
+DangerType: None
+Clouds: 0.7934783
+BkgDroneVolume: 0
+Palette: 543
+EffectColorB: 6
+Effects: Contrast-0.007733221-20-20, 
+PlacedObjects: InsectGroup><627.4294><393.6617><-110~106~0~0~RedSwarmer~0.1847826, LanternOnStick><627.6917><439.193><75~-148, CustomDecal><494.9493><279.0168><-3~250~280~249~288~0~-328~-59~0.2934783~1~0~lc_entrymarksb~1~0.4247277~1~0.4247277~1~0.4247277~0.2730746~0.4247277, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><702.3313><446.3925><0.166825><1.117391, 
+FadePalette: 45, 0.3325293

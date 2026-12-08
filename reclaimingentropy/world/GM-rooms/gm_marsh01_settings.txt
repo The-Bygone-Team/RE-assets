@@ -1,0 +1,13 @@
+DangerType: None
+CeilingDrips: 1
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 1
+Grime: 0.3586957
+Palette: 543
+EffectColorA: 19
+EffectColorB: 18
+Effects: Fog-0.703725-20-20, LightRain-0.1082654-30-30, 
+PlacedObjects: CustomDecal><204.97><554.5081><-5~113~941.7385~106.1542~842.249~-108.9125~-383~-289~0~0.5824049~0~lc_scavmarks4~0.7216034~0~0.7216034~0~0.7216034~0~0.7216034~0, LanternOnStick><2177.655><443.126><52~-114, LanternOnStick><2582><430><-56~-109, LanternOnStick><2982><681><48~-144, LanternOnStick><1150><385><48~-144, LanternOnStick><1633><385><-61~-142, LanternOnStick><1720><340><-22~-127, WaterNut><2894.252><271.8347><0~0~2~3, WaterNut><2869.743><264.3318><0~0~2~3, WaterNut><2350.352><437.5188><0~0~2~3, WaterNut><2383.049><422.1628><0~0~2~3, WaterNut><2227.428><398.5537><0~0~2~3, WaterNut><2178.722><399.7004><0~0~2~3, WaterNut><2104.046><382.7659><0~0~2~3, WaterNut><2481.954><407.8085><0~0~2~3, WaterNut><2450.648><426.6579><0~0~2~3, ScavengerOutpost><1349.231><321.8886><59.76245~289.2479~0~0~0.5677692~99~28, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><SO_WAT-RainishDrips.ogg><638.7663><340.1834><0.4891304><1, OMNI><SO_WAT-ProperDrips.ogg><714.8956><411.1467><0.2934783><1, OMNI><AM_ENV-CricketsWnd.ogg><708.3013><548.5226><0.5543478><0.9413043, OMNI><AM_ENV-LightWind.ogg><737.8149><517.2233><0.5077329><0.6380841, 
+FadePalette: 46, 0.2783964, 0.2629303, 0.2706634

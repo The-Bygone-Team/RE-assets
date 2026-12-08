@@ -1,0 +1,2 @@
+Template: fd_settingstemplate_ms2
+FadePalette: 27, 0.5026608

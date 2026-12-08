@@ -1,0 +1,15 @@
+Template: so_settingstemplate_inside
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.115999
+Grime: 0.06693832
+BkgDroneVolume: 0.1530679
+Effects: SkyAndLightBloom-1-60-60, 
+PlacedObjects: DayNightSettings><242.6463><395.4315><5~8.660248~548~544, ReliableSpear><554.9811><539.1176><, ReliableSpear><206.2611><532.5555><, ReliableSpear><374.4945><533.2857><, 
+FadePalette: 3, 0.3093298
+WetTerrain: OFF

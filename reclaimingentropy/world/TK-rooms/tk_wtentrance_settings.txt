@@ -1,0 +1,14 @@
+Template: TK_SettingsTemplate_inside
+DangerType: None
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.1210712
+BkgDroneVolume: 0
+Palette: 3
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+FadePalette: 10, 0
+WetTerrain: OFF

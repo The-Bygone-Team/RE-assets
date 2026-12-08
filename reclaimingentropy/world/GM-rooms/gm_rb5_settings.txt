@@ -1,0 +1,19 @@
+Template: gm_settingstemplate_underground
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5000176
+WaveLength: 0.9999912
+WaveAmplitude: 4.276477E-12
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.9347826
+BkgDroneVolume: 0.1530682
+Palette: 543
+EffectColorA: 13
+EffectColorB: 6
+Effects: Fog-0.3695652-20-20, SilenceWater-0.9130435-151.6989-104.7427, DayNight-1-366.6385-127.5885, Contrast-0.01546644-613.3958-360.8281, WaterDepth-0.03866627-30-30, DirtyWater-1-47.11459-64.17777, 
+PlacedObjects: DataPearl><770.9373><369.3202><0~0~0~0~Misc~0, InsectGroup><388.3899><523.9169><-377~95~0~0~RedSwarmer~0.2608696, Stowaway><669.2358><552.8005><7~-168, LillyPuck><275.6918><302.9245><0~0~2~3, LillyPuck><225.9509><302.1318><0~0~2~3, LillyPuck><529.9388><309.9397><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><waterGurgleLOOP2.wav><728.6211><270.0971><0.2934783><1, OMNI><SO_WAT-Splashes.ogg><667.8195><385.4308><0.2282609><1, 
+FadePalette: 45, 0
+BackgroundOffset: -1413.043,-326.0869

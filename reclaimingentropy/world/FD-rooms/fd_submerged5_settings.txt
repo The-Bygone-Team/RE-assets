@@ -1,0 +1,2 @@
+Template: fd_settingstemplate_vents
+PlacedObjects: BubbleGrass><957.6989><1669.822><0~0~1~1, 

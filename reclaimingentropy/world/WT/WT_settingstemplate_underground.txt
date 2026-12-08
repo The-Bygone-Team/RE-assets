@@ -1,0 +1,22 @@
+DangerType: None
+CeilingDrips: 0.1082651
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.3789288
+Grime: 0.314402
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 542
+EffectColorA: 2
+EffectColorB: 3
+Effects: DayNight-1-20-20, Flies-0.1314651-30-30, TinyDragonFly-0.1778646-40-40, Beetle-0.07733237-50-50, HeatWave-0.0154671-237.1531-99.84166, 
+AmbientSounds: OMNI><AM_IND-Factory01.ogg><473.4757><147.0333><0><1, OMNI><AM_IND-Warehouse01.ogg><732.9485><412.8577><0.3917356><1, OMNI><AM_IND-Utility02.ogg><729.4026><255.8958><0.3917349><1, OMNI><AM_ENV-Pasture.ogg><418.8341><323.7275><0.5><1, OMNI><AM_ENV-CricketsWnd.ogg><728.345><549.7283><0.6674699><0.9116926, OMNI><AM_ENV-Woods.ogg><848.5621><338.2013><0.5><1, OMNI><AM_IND-Warehouse02.ogg><730.653><401.1367><0.5><1, OMNI><AM_ENV-Forest.ogg><321.4464><409.4037><0.5><1, OMNI><AM_ENV-LightWind.ogg><725.6716><520.9141><0><1, OMNI><AM_ENV-Outside.ogg><727.6979><470.5932><0.5><1, 
+FadePalette: 15, 0

@@ -1,0 +1,11 @@
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.8699898
+Grime: 0.2158037
+Palette: 11
+EffectColorB: 18
+Effects: Fog-0.1971978-20-20, HeatWave-0.3595957-22.52969-76.95625, Flies-0.1855978-23.06326-131.3828, SkyAndLightBloom-0-30-30, DayNight-1-619.8781-609.9177, 
+PlacedObjects: BlinkingFlower><405.9443><414.2727><, BlinkingFlower><456.7371><428.5067><, BlinkingFlower><482.3036><423.5747><, DayNightSettings><532.185><318.1723><5~8.660254~543~559, LightSource><456.1866><349.2785><0.1106773~EffectColor2~-385.6104~159.7625~50~86.60254~0~0~None~0~1, 
+FadePalette: 10, 0.2029976

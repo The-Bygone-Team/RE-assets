@@ -1,0 +1,22 @@
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.4330617
+Grime: 0.2602698
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 536
+EffectColorA: 2
+EffectColorB: 15
+Effects: LightBurn-0-402.8041-288.1334, SkyAndLightBloom-0-415.5708-227.6444, DayNight-1-1023.947-382.2115, WaterDepth-0.1082644-641.8937-484.6615, HeatWave-0.2087976-40-40, SilenceWater-0.5026608-299.0104-26.52187, Desaturation-0.3015962-328.0615-159.3778, DirtyWater-1-156.0073-119.0115, Flies-0.2087975-16.60104-92.72708, RedSwarmer-0.1082654-317.5875-76.40312, Ant-0.5026603-258.576-105.6125, FireFlies-0.1082653-683.9885-375.2156, 
+AmbientSounds: OMNI><SO_WAT-MoreDrips.ogg><723.8672><415.4698><0.5><1, OMNI><SO_WAT-LilDrips.ogg><717.7214><431.6619><0.5><1, OMNI><AM_ENV-CityTone.ogg><680.2957><559.7321><0.206137><1.236637, OMNI><AM_ENV-LushNight.ogg><699.5984><504.3879><0.3066691><1.208797, OMNI><AM_ENV-Outside.ogg><426.5635><493.7112><0.5><1, OMNI><AM_ENV-WindGrass.ogg><726.1425><417.4058><0.5><1.250556, 
+FadePalette: 11, 0.5026607

@@ -1,0 +1,21 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3066688
+Palette: 43
+EffectColorA: 6
+EffectColorB: 6
+Effects: DayNight-1-20-20, Darkness-0.3015964-27.15417-88.33958, SilenceWater-0.3093298-302.4885-51.34375, Moth-0.5026607-292.5281-81.225, Beetle-0.5026607-294.702-163.7938, FireFlies-0.5026607-294.0302-117.5885, 
+PlacedObjects: DayNightSettings><-62.18515><-12.42437><5~8.660254~10~33, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><544.038><579.1409><0.7010644><1, OMNI><AM_WIN-SubWnd.ogg><742.6489><493.1907><0.5077329><1, 
+FadePalette: 6, 0, 0, 0, 0.3093297, 0.3093297, 0.3093297, 0, 0, 0
+WetTerrain: OFF
+MorePalette0: 10, 0.2087979, 0.2087973, 0.2087979, 0.2010644, 0.2010637, 0.2087973, 0.2087979, 0.2087973, 0.2087979

@@ -1,0 +1,20 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0
+Grime: 0.3020265
+BkgDroneVolume: 0.3015963
+Palette: 35
+EffectColorA: 0
+EffectColorB: 6
+Effects: RockFlea-0.5045969-20-20, DayNight-1-19-70, 
+PlacedObjects: DangleFruit><666.05><341.9987><-488~193~2~3, DangleFruit><730.804><317.4605><-831.0948~31.23749~2~3, DangleFruit><932.0527><528.7828><2~-86~2~3, LanternOnStick><256.4798><188.5422><0.7114868~-29.4854, LanternOnStick><183.041><609.9409><0~-28.77399, LanternOnStick><451.0812><411.4838><0~-31.61975, LanternOnStick><912.6323><371.6418><0~-30.19684, LanternOnStick><434.8505><129.254><0~-33.75417, LanternOnStick><940.379><610.1043><0~-32.33124, LanternOnStick><791.1428><89.48286><-0.7114868~-28.06251, DayNightSettings><-145.1373><-59.89537><5~8.660254~10~33, 
+AmbientSounds: OMNI><AM_IND-Fabrik01.ogg><747.8967><440.8148><0.1056048><1, OMNI><AM_IND-Fabrik02.ogg><745.9465><341.1373><0.1056048><1, OMNI><AM_WIN-SubWnd.ogg><752.1733><533.3069><0.4226678><1, 
+WetTerrain: OFF

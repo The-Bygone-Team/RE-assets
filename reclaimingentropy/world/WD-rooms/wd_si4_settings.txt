@@ -1,0 +1,14 @@
+Template: NONE
+DangerType: None
+RumbleIntensity: 0
+Clouds: 0.4253281
+Grime: 0.3762685
+BkgDroneVolume: 0
+Palette: 3
+EffectColorA: 14
+EffectColorB: 2
+Effects: SkyDandelions-0.7061366-20-20, DayNight-1-232.7656-43.51771, Moth-0.2010644-30-30, Fog-0.2010644-106.1656-133.201, LightRain-0.2010642-257.7063-138.8927, 
+PlacedObjects: CustomDecal><-16.18744><119.8745><-60.47396~109.0115~1049.559~123.2406~1018.255~10.67188~-128.7739~123.0823~0.06959899~1~0~dirtywaterline~1~1~1~1~1~1~1~1, CustomDecal><200.2058><206.935><-32.01563~114.7031~293.2791~41.42291~247.7458~-32.7271~-345.7689~-202.0542~0.2319973~1~0~junkgraffiti4~0~0.6573254~0.9021282~0.6573254~0.9149342~0.6573254~0~0.6573254, CustomDecal><314.571><182.0231><-19.20935~67.03543~95.49377~113.9917~91.93646~9.960434~-271.0657~14.2292~0.2861303~1~0~whitetag3q~0.4613339~0.2010639~0.87893~0.1469323~0.07467192~1~0.5~1, CustomDecal><612.6763><234.8172><-12.09485~111.8573~111.8574~111.1458~101.1854~-4.980209~-379.9187~-4.268799~0.2783966~1~0~scavmark ghost~0.5~0.7448027~0.5~0.7448027~0.09787186~0.7448027~0~0.7448027, DandelionPatch><696.6808><1175.553><-125.928~228.774, DandelionPatch><487.1949><892.4512><0~100, DandelionPatch><319.3743><396.175><0~100, DandelionPatch><-127.7758><253.2319><-38.41875~156.9167, DandelionPatch><733.6194><174.1947><-69.7229~158.3396, DandelionPatch><65.56418><276.3024><0~100, DandelionPeach><843.5986><1176.859><0~0~2~3, DandelionPeach><676.2206><1183.357><0~0~2~3, DandelionPeach><639.4409><1177.881><0~0~2~3, UniqueDataPearl><516.4566><1216.723><0~0~0~0~Misc~0, DandelionPeach><309.2534><633.292><0~0~2~3, DandelionPeach><145.953><350.9844><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><732.0118><486.6215><0.5><1, OMNI><AM_ENV-Outside.ogg><741.476><475.2148><0.5><1, OMNI><AM_ENV-LightWind.ogg><606.3032><589.9055><0.5><1, OMNI><AM_ENV-Forest.ogg><796.7149><567.5426><0.5><1, SPOT><AM_IND-Utility02.ogg><754.6824><237.9017><0.3144027><0.6241661><477.6907><111.8195><-132.8252><158.8728><0><0.1696001, OMNI><AM_NAT-ForestRain.ogg><736.6779><355.658><0.5><1, SPOT><OM.wav><666.0849><165.1187><0.1674705><0.5963241><732.5734><1073.391><-183.3386><-26.81784><0><0.386129, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>na_20 - crystalline<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>106.719<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>363.9118<tB>454.2104<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>641.7035<tB>1198.135<tA>handlePos<tB>-369.0293<tB>-302.8637, 
+FadePalette: 22, 0.1546647, 0.1082654

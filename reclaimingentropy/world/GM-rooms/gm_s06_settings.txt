@@ -1,0 +1,10 @@
+Template: GM_SettingsTemplate_underground
+DangerType: None
+BkgDroneVolume: 0
+WaterReflectionAlpha: 0.6739131
+Palette: 543
+EffectColorB: 6
+Effects: SilenceWater-0.8804348-1011.061-410.5906, DayNight-1-1034.579-308.8916, DirtyWater-1-20-20, Contrast-0.007733055-30-30, 
+PlacedObjects: LightSource><586.9053><183.8761><0.1195652~Environment~-330~55~50~86.60254~1~0~None~0~0, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><waterGurgleLOOP2.wav><277.5699><139.8666><0.2282609><1, OMNI><SO_WAT-DripTap.ogg><579.3198><579.8126><0.2934783><1, OMNI><SO_IND-WinFan.ogg><702.5204><97.80104><0.2173913><1.176087, 
+FadePalette: 45, 0.2173913

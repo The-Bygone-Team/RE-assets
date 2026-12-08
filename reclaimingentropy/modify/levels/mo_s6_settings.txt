@@ -1,0 +1,13 @@
+[FIND]FadePalette: 8, 0.9347826
+[REPLACE]
+[FIND]SPOT><Weird Deep Hole.wav><742.1854><511.675><0.1847826><1><352.1854><169.675><-143.3553><-85.35535><0><0.1978262, 
+[REPLACE]
+[MERGE]
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+Grime: 0.3066688
+Palette: 5
+[ENDMERGE]

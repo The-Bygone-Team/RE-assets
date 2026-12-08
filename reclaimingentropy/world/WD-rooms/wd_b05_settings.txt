@@ -1,0 +1,8 @@
+Template: WD_SettingsTemplate_inside
+BkgDroneVolume: 0.1066689
+Palette: 553
+EffectColorB: 13
+Effects: SkyAndLightBloom-0.2087979-698.8895-438.4958, 
+PlacedObjects: Mushroom><158.9488><272.7237><0~0~2~3, Mushroom><191.9187><260.3972><0~0~2~3, CustomDecal><87.60886><939.2651><-30.59268~94.78226~876.675~77.70729~866.0032~-18.49792~113.1219~205.6115~0.3015966~1~0~verybigsimple~0.7938631~1~0.9098617~1~0~1~0.1365383~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><AM_ENV-LightWind.ogg><759.9985><190.916><0.5><1><842.0048><314.7536><-125.7106><-71.63971><0><0.3783974, 
+FadePalette: 3, 0.3071219, 0.3070879

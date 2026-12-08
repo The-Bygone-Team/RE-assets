@@ -1,0 +1,10 @@
+Template: NONE
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.7887905
+Grime: 0.2757363
+Palette: 8
+EffectColorA: 3
+EffectColorB: 13
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><711.0782><440.4601><0.1442705><1, OMNI><AM_ENV-LightWind.ogg><705.8673><520.3889><0.3221343><1, OMNI><AM_ENV-Outside.ogg><783.9197><599.9099><0.4149349><1, OMNI><SO_WAT-OpenFlow.ogg><580.8489><604.5513><0.5077329><0.2761682, OMNI><SO_WAT-MoreDrips.ogg><705.444><503.6985><0.5><1, OMNI><SO_WAT-LilDrips.ogg><711.9312><519.1257><0.5><1, OMNI><AM_WAT-Shoreline.ogg><806.1644><255.1995><0.2730746><0.3179282, 
+FadePalette: 15, 0.6984034

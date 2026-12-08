@@ -1,0 +1,15 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.1520041
+BkgDroneVolume: 0
+Palette: 572
+Effects: Fog-0.3789288-20-20, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_IND-Warehouse01.ogg><745.0721><411.2391><0.3917342><1, 
+WetTerrain: OFF

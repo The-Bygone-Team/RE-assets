@@ -1,0 +1,22 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.3047784
+Grime: 0.3066691
+RandomItemDensity: 0.173913
+RandomItemSpearChance: 0.3630434
+Palette: 543
+EffectColorA: 6
+EffectColorB: 6
+Effects: Fog-0.3583107-19.15417-127.7823, Bloom-0.5050271-279-13, FireFlies-0.1055593-284-71, RockFlea-0.5760869-278-124, DayNight-1-20-20, 
+PlacedObjects: LightSource><1422.437><418.5601><0.1086956~White~1570~-290~58~-315.3975~1~0~None~0~0, LightSource><2595.407><439.6263><0.2173913~White~-504~159~-200~-287.3975~1~0~None~0~0, InsectGroup><1438.399><453.3837><-94~135~42~-229~RedSwarmer~0.1521739, InsectGroup><2316.162><462.8204><0~100~0~0~RedSwarmer~0.1630435, LightSource><3229.958><397.3044><0.1413043~White~809~-225~50~86.60254~1~0~None~0~0, SnowSource><2552.673><386.8988><Radial~283~-65~50~86.60254~0.4891304~0.3478261, SnowSource><1091.618><433.9005><Radial~334~-28~50~86.60254~0.3695652~1, SnowSource><1709.698><381.1931><Radial~238~-19~50~86.60254~0.3913043~0.6521739, DayNightSettings><22.05383><30.21106><5~8.660254~6~33, 
+AmbientSounds: OMNI><AM_WIN-NiceWnd.ogg><800.1938><559.1549><0.3066685><1, OMNI><AM_ENV-CricketsWnd.ogg><800.9039><477.2747><0.5><1, 
+FadePalette: 15, 0.5008153
+WetTerrain: OFF

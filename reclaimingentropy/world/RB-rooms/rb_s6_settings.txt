@@ -1,0 +1,4 @@
+Template: RB_SettingsTemplate_underground
+BkgDroneVolume: 0
+Effects: RockFlea-0.3479959-630.5499-567.9417, 
+PlacedObjects: CustomDecal><570.4046><112.127><-168~504~427~579~153~-162~-433~41.99998~0~1~1~rustb2~1~1~1~1~1~1~1~1, DayNightSettings><226.9942><268.8537><5~8.660254~8~544, 

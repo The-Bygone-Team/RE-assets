@@ -1,0 +1,13 @@
+Template: WT_SettingsTemplate_underground
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Effects: RockFlea-0.5722603-60-60, 
+PlacedObjects: InsectGroup><386.9851><275.8995><0~100~0~0~WaterGlowworm~0.1365376, DeadVultureGrub><657.0289><389.8271><0~0~7~10, VultureGrub><696.7134><384.9969><0~0~7~10, CustomDecal><-209.4366><-50.62619><2.134375~770.6677~1373.273~767.1105~1367.581~0~936.9906~241.1844~0~1~0~rust1~0.5~1~0.5~1~0.5~1~0.5~1, LanternOnStick><396.8423><395.8575><-3.557312~-38.73441, LanternOnStick><36.59471><434.8712><-8.537506~-45.84898, LanternOnStick><547.4139><464.7846><9.248962~-32.33127, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><SO_WAT-TubWater.ogg><504.5791><261.7027><0.5><1.208797, SPOT><SO_WAT-Splashes.ogg><724.4454><418.0045><0.5><1><424.6871><327.5858><-116.4616><-55.98764><0><0.494396, OMNI><AM_ENV-Forest.ogg><321.4464><409.4037><0><1, OMNI><AM_ENV-Woods.ogg><848.5621><338.2013><0><1, OMNI><AM_ENV-Pasture.ogg><418.8341><323.7275><0><1, 
+FadePalette: 15, -1
+WetTerrain: OFF
+MorePalette0: 8, 0.3093295

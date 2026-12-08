@@ -1,0 +1,17 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.491425
+WaveLength: 0.9957125
+WaveAmplitude: 2.509488E-08
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 1
+Grime: 0.5050725
+Palette: 540
+EffectColorA: 20
+EffectColorB: 16
+Effects: SilenceWater-0-20-20, BrokenZeroG-0.3093298-267.6271-89.05104, ElectricDeath-0.1082654-30-30, SSSwarmers-0.1082653-40-40, WaterLights-1-885.9634-394.3458, HeatWave-0.05413288-50-50, WaterGlowworm-0.5413269-60-60, RockFlea-0.2551971-70-70, ColoredCamoBeetles-0.1933309-541.7365-494.7802, 
+AmbientSounds: OMNI><SO_SFX-Celia.ogg><435.4131><173.9435><0.1056038><0.5684853, OMNI><MSC-StructureStrain.ogg><486.4626><240.5696><0.2448027><0.1, OMNI><MSC-UnrelentingBreakage.ogg><465.1182><386.4594><0.1210738><0.2622502, OMNI><MSC-Subtundra.ogg><212.1468><419.3959><0.1056044><0.6102445, OMNI><SO_SFX-DeepLake.ogg><484.8529><495.4799><0.1520047><0.4849657, OMNI><Weird Deep Hole.wav><242.4393><287.0642><0.1984037><0.8051228, OMNI><SO_SFX-GlassGhost.ogg><107.7479><358.8803><0.09013782><1.01392, OMNI><am_ind-superstructure.ogg><689.3739><437.0538><0.1288041><0.5824049, OMNI><SO_WAT-MoreDrips.ogg><667.4865><292.0554><0.5><1, OMNI><SO_WAT-LilDrips.ogg><663.1877><366.2098><0.5><1, 
+FadePalette: 33, 0

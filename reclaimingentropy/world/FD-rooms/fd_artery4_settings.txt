@@ -1,0 +1,7 @@
+Template: FD_SettingsTemplate_artery
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 1
+Effects: WaterDepth-0.1029444-707.3875-513.1594, WaterLights-1-50-50, LightBurn-1-285.5323-112.6479, 
+PlacedObjects: LightFixture><219.556><1239.2><RedLight~17.32051~-10~0, LightFixture><460.4145><720.1573><RedSubmersible~17.32051~-10~0, LightFixture><934.685><939.2156><RedSubmersible~17.32051~-10~0, LightFixture><1162.429><1409.646><RedLight~17.32051~-10~0, LightFixture><1250.9><773.6838><RedSubmersible~17.32051~-10~0, LightFixture><2261.085><911.8062><RedSubmersible~17.32051~-10~0, LightFixture><2738.83><1242.605><RedLight~17.32051~-10~0, LightFixture><1912.013><1205.048><RedLight~17.32051~-10~0, LightFixture><236.6806><182.0731><RedSubmersible~17.32051~-10~0, LightFixture><779.3163><160.6125><RedSubmersible~17.32051~-10~0, LightFixture><535.2856><549.785><RedSubmersible~17.32051~-10~0, LightFixture><972.1209><566.8593><RedSubmersible~17.32051~-10~0, LightFixture><1466.728><323.3106><RedSubmersible~17.32051~-10~0, 
+FadePalette: 27, 0.1005322, 0.1005327, 0.1005329, 0.1082659, 0.1082646

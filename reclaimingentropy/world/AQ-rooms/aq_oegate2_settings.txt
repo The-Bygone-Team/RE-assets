@@ -1,0 +1,7 @@
+Template: NONE
+DangerType: None
+Palette: 29
+EffectColorB: 7
+Effects: Flies-0.2492752-985.3333-453.0667, 
+PlacedObjects: LightFixture><568.9836><570.9341><RedLight~17.32051~-10~20, LightFixture><566.6761><453.3901><RedLight~17.32051~-10~9, Geyser><273.1624><516.9235><1.06662~-52.53336~0.5, Geyser><303.148><523.4843><21.33337~-46.13333~0.5, 
+FadePalette: 45, 0.6724636

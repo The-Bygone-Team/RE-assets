@@ -1,0 +1,9 @@
+Template: AQ_SettingsTemplate_underwater
+RainIntensity: 0
+RumbleIntensity: 0
+Palette: 33
+EffectColorA: 13
+EffectColorB: 13
+Effects: VoidMelt-0.1082654-20-20, 
+PlacedObjects: GlowWeed><261.588><280.6044><0~0~2~3, GlowWeed><582.1785><446.167><0~0~2~3, GlowWeed><675.9833><314.0431><0~0~2~3, 
+FadePalette: 0, -1

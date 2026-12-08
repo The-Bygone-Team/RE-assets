@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+BkgDroneVolume: 0
+Palette: 576
+EffectColorB: 6
+PlacedObjects: CustomDecal><292.5528><102.9149><-20.63232~502.4479~424.1874~513.8313~396.4406~-35.57291~0~0~0~1~0~rust1~1~1~1~1~1~1~1~1, 
+AmbientSounds: OMNI><AM_SUB-CaveTone.ogg><748.9683><250.14><0.5><1, OMNI><SO_WAT-Splashes.ogg><746.4454><420.9957><0.1365383><1, 
+FadePalette: 45, 0.5026607

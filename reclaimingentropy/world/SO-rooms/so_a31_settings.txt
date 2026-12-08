@@ -1,0 +1,13 @@
+Template: SO_SettingsTemplate_inside
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+BkgDroneVolume: 0.1066689
+EffectColorA: 14
+PlacedObjects: DangleFruit><335.4862><303.3656><-327.9823~-282.449~2~3, DangleFruit><379.3068><323.096><0~0~2~3, DangleFruit><144.994><322.395><0~0~2~3, LanternOnStick><323.1158><250.6109><16.36353~-131.2239, CustomDecal><83.19843><137.2167><-14.22916~205.7698~414.2271~281.1844~410.6697~-9.960419~384.1875~146.5604~0.6418603~1~0~lc_scavmarks8~0.9304~0.1005315~0.5514719~0.1005315~0.3194753~0.1005315~1~0.1005315, LightSource><216.5672><467.1254><0.08747731~Environment~459.6021~-494.7791~68.49792~-232.8423~1~1~None~0~0, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><SO_IND-Turbine.ogg><718.0011><320.9794><0.1984027><0.8886416><250.3386><236.2523><-63.81366><-63.81369><0><0.4015961, 
+FadePalette: 3, 0.5026608
+WetTerrain: OFF

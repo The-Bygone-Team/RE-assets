@@ -1,0 +1,33 @@
+{
+	"id": "matriarch_sleep",
+	"scene_folder": "scenes/matriarch_sleep",
+	"images": [
+		{
+			"name": "sleep - 5",
+			"pos": [ 360, 70 ],
+			"depth": 2.3,
+		},
+		{
+			"name": "sleep - 4",
+			"pos": [ 360, 70 ],
+			"depth": 2.1,
+		},
+		{
+			"name": "sleep - 3",
+			"pos": [ 360, 90 ],
+			"depth": 1.9
+		},
+		{
+			"name":"sleep - 2 - matriarch",
+			"pos": [ 360, 90 ],
+			"depth": 1.8
+		},
+		{
+			"name": "sleep - 1",
+			"pos": [ 300, 70 ],
+			"depth": 1.7
+		}
+	],
+	"idle_depths": [2.9],
+	"sleep scene_depth": 3.0
+}

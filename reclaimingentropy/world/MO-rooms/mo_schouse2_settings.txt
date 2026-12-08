@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.3066691
+Palette: 5
+EffectColorA: 21
+EffectColorB: 6
+Effects: Darkness-0.7037252-20-20, DayNight-1-27-67, 
+PlacedObjects: LanternOnStick><228.8739><328.6577><0.7114563~-31.61981, LanternOnStick><155.93><530.5868><0~-30.90833, LanternOnStick><464.8955><572.5876><6.103516E-05~-28.06244, LanternOnStick><598.4814><329.6372><0.7114868~-30.90833, LanternOnStick><507.4034><108.7142><-0.7114258~-25.21667, DayNightSettings><-200.9109><-50.63126><5~8.660254~10~33, 
+AmbientSounds: OMNI><AM_WIN-SubWnd.ogg><735.9939><489.0291><0.5000013><1, OMNI><RWTW_AmbDrips_02.ogg><736.5381><574.4475><0.1056048><1, OMNI><RWTW_AmbEmpty.ogg><740.2606><413.7582><0.5><1, OMNI><AM_IND-Fabrik01.ogg><728.18><321.0247><0.1520041><1, OMNI><AM_IND-Fabrik02.ogg><729.4834><242.2191><0.159737><1, 
+WetTerrain: OFF

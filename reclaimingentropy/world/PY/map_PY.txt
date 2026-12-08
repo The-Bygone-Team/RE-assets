@@ -1,0 +1,206 @@
+PY_DROP: 978><-1269><592><-1692><0><Crumpled Scaffolding
+PY_STASH: -384><-1854><-250><-1254><1><Pipegrave
+PY_SITOWER: 795><-2220><482><-1668><0><Crumpled Scaffolding
+PY_SI6: -387><-1551><-314><-1174><2><Crumpled Scaffolding
+PY_SI5: -33><-1668><-94><-1264><2><Crumpled Scaffolding
+PY_SI4: -69><-1197><-94><-874><2><Crumpled Scaffolding
+PY_SI3: -18><-1368><-174><-948><2><Crumpled Scaffolding
+PY_SI2: 486><-1383><162><-958><2><Crumpled Scaffolding
+PY_SI1: 801><-1383><486><-958><2><Crumpled Scaffolding
+PY_S4: -135><-1893><-96><-1370><1><
+PY_S2: 645><-1629><382><-1122><1><
+PY_FAKEGATE: 792><-1653><480><-1138><1><Crumpled Scaffolding
+PY_A01: -327><-1878><-276><-1386><2><Pipegrave
+GATE_PY_TK: 1155><-34.5><748><-58><0><
+PY_COMMS2: -717><-1083><-514><-678><2><Crumpled Scaffolding
+PY_COMMS3: -717><-889.5><-514><-518><2><Crumpled Scaffolding
+PY_COMMS4: -717><-769.5><-516><-442><2><Crumpled Scaffolding
+PY_COMMS1: -723><-1228.5><-568><-758><2><Crumpled Scaffolding
+PY_S5: -849><-1471.5><-650><-1024><0><
+PY_SIINSIDE3: -639><-1728><-436><-1186><0><Crumpled Scaffolding
+PY_SIINSIDE1: -792><-1665><-566><-1186><0><Crumpled Scaffolding
+PY_SIINSIDE2: -705><-1471.5><-542><-1020><0><Crumpled Scaffolding
+PY_SI7: -714><-1443><-574><-936><2><Crumpled Scaffolding
+PY_C06: 1188><-2715><744><-1922><0><Pipegrave
+PY_B10: 1383><-2529><888><-1770><0><Crumpled Scaffolding
+PY_S1: 1695><-2556><1098><-1760><0><
+PY_B11: 1479><-2775><950><-1934><0><Pipegrave
+PY_C07: 777><-2769><400><-1844><0><Pipegrave
+PY_A08: 1335><-2838><842><-1928><0><Pipegrave
+PY_B09: 870><-2613><496><-1764><0><Pipegrave
+PY_B12: 369><-2532><242><-1622><0><Pipegrave
+PY_A04: 171><-2319><144><-1546><0><Pipegrave
+PY_SCAV1: 264><-2100><252><-1540><0><
+PY_SCAV2: 459><-2121><358><-1548><0><
+PY_C05: 339><-2103><162><-1470><1><Pipegrave
+PY_CRASH: 1233><-2337><734><-1692><1><Crumpled Scaffolding
+PY_A07: 1551><-2568><998><-1766><0><Pipegrave
+PY_S3: 27><-2328><132><-1622><0><
+PY_B03: -942><-2361><-792><-1672><2><Pipegrave
+PY_B07: -234><-2478><-204><-1796><1><Pipegrave
+PY_C09: 465><-2772><274><-1866><0><Pipegrave
+PY_SI8: -669><-1939.5><-504><-1422><0><
+PY_A03: -1038><-1947><-792><-1428><0><Pipegrave
+PY_S6: -1185><-1987.5><-900><-1456><0><
+PY_WESTCRASH4: -867><-2145><-660><-1656><0><Pipegrave
+PY_H02: 21><-2538><18><-1976><1><Pipegrave
+PY_B08: -129><-2241><-82><-1566><1><Pipegrave
+PY_B04: -285><-2226><-296><-1544><1><Pipegrave
+PY_C03: -234><-2316><-190><-1634><2><Pipegrave
+PY_A13: 456><-2976><268><-1948><0><Pipegrave
+PY_S9: 606><-2925><376><-1936><0><
+PY_D04: 525><-3141><262><-2128><0><Pipegrave
+PY_B16: 789><-3300><472><-2162><0><Pipegrave
+PY_C10: 621><-3408><216><-2234><0><Pipegrave
+PY_D03: 1095><-3369><678><-2240><0><Pipegrave
+PY_C12: 42><-3417><-112><-2234><0><Pipegrave
+PY_F01: 63><-3102><-54><-2138><0><Pipegrave
+PY_F02: -570><-2661><-528><-1848><0><Pipegrave
+PY_E06: -1002><-2781><-832><-1940><0><Pipegrave
+PY_S7: -1296><-2787><-934><-1900><0><
+PY_C11: -243><-3291><-220><-2236><0><Pipegrave
+PY_B17: -645><-2829><-524><-1936><0><Pipegrave
+PY_E02: -492><-3315><-514><-2172><0><Pipegrave
+PY_VOIDPIT: -564><-3597><-532><-2350><0><Pipegrave
+PY_S8: -708><-3525><-656><-2258><0><
+PY_SBTUNNEL: -1257><-3636><-1356><-2346><0><Pipegrave
+PY_WESTCRASH1: -841.5><-1765.5><-720><-1346><2><Crumpled Scaffolding
+PY_C01: -597><-2445><-506><-1684><2><Pipegrave
+PY_SUMP1: 1332><-3402><832><-2312><0><Desolate Canal
+PY_SUMP3C: 1485><-3579><942><-2458><0><Desolate Canal
+PY_SUMP2: 1476><-3405><936><-2306><0><Desolate Canal
+PY_S10: 1338><-3606><822><-2446><0><
+PY_SUMP3A: 1689><-3342><1034><-2260><0><Desolate Canal
+PY_D01: -654><-2172><-404><-1594><0><Pipegrave
+PY_SUMP3B: 1629><-3483><1038><-2358><0><Desolate Canal
+PY_SUMP4A: 1935><-3426><1242><-2320><0><Desolate Canal
+PY_SUMP4B: 1782><-3456><1140><-2340><0><Desolate Canal
+PY_SUMP4C: 1701><-3627><1044><-2454><0><Desolate Canal
+PY_SUMP5A: 2226><-3507><1384><-2374><0><Desolate Canal
+PY_SUMP5B: 2172><-3657><1250><-2474><0><Desolate Canal
+PY_SUMP6: 2697><-3603><1648><-2434><0><Desolate Canal
+PY_SUMP7: 3282><-3621><1950><-2446><0><Desolate Canal
+PY_SUMP8: 3816><-3630><2452><-2456><0><Desolate Canal
+PY_S11: 4425><-3528><2912><-2376><0><
+PY_SUMP9: 4248><-3636><2652><-2456><0><Desolate Canal
+GATE_PY_RB: 4629><-3619.5><3052><-2448><0><
+GATE_AQ_PY: -1926><-3633><-1470><-2338><0><
+PY_WT2: -1503><-1839><-1112><-1382><0><
+PY_WT1: -1359><-1873.5><-1008><-1382><0><
+GATE_WT_PY: -1494><-1666.5><-1108><-1228><0><
+PY_WESTCRASH2: -1203><-1830><-906><-1384><0><Pipegrave
+GATE_WD_PY: -1107><-2073><-968><-1526><1><
+OffScreenDen_PY: 96><-15><214><-460><0><
+Connection: PY_DROP,GATE_PY_TK,59,823,2,9,0,2
+Connection: PY_DROP,PY_SITOWER,6,29,42,17,2,0
+Connection: PY_DROP,PY_C06,54,4,4,92,3,2
+Connection: PY_DROP,PY_CRASH,56,4,6,75,3,2
+Connection: PY_STASH,PY_A01,16,18,11,32,2,0
+Connection: PY_SITOWER,PY_FAKEGATE,12,167,11,5,2,3
+Connection: PY_SI6,PY_SI7,22,108,86,52,2,0
+Connection: PY_SI6,PY_SI3,38,103,7,6,0,3
+Connection: PY_SI6,PY_A01,20,14,19,51,0,0
+Connection: PY_SI5,PY_SI3,23,143,64,8,3,3
+Connection: PY_SI5,PY_A01,22,5,78,21,3,0
+Connection: PY_SI4,PY_SI3,24,8,53,29,3,3
+Connection: PY_SI3,PY_SI2,139,6,26,23,3,3
+Connection: PY_SI2,PY_SI1,130,14,33,9,3,3
+Connection: PY_SI1,PY_FAKEGATE,11,26,41,10,3,1
+Connection: PY_S4,PY_A01,22,16,75,16,2,3
+Connection: PY_S2,PY_FAKEGATE,21,12,11,19,0,1
+Connection: PY_A01,PY_B08,66,9,5,70,3,1
+Connection: PY_A01,PY_B04,50,9,39,67,3,1
+Connection: PY_A01,PY_C03,55,11,11,94,3,1
+Connection: PY_COMMS2,PY_COMMS3,24,72,23,8,3,3
+Connection: PY_COMMS2,PY_COMMS1,39,19,80,15,3,2
+Connection: PY_COMMS3,PY_COMMS4,21,33,23,7,1,3
+Connection: PY_COMMS1,PY_SI7,5,21,17,67,3,3
+Connection: PY_S5,PY_SIINSIDE2,31,9,9,8,0,2
+Connection: PY_SIINSIDE3,PY_SIINSIDE2,16,92,38,6,2,0
+Connection: PY_SIINSIDE3,PY_WESTCRASH1,43,14,171,10,0,2
+Connection: PY_SIINSIDE1,PY_SI7,36,75,45,18,1,0
+Connection: PY_SIINSIDE1,PY_WESTCRASH1,8,15,89,5,2,3
+Connection: PY_SIINSIDE2,PY_SI7,18,33,49,49,1,3
+Connection: PY_C06,PY_B10,43,88,6,8,0,2
+Connection: PY_C06,PY_B09,4,50,87,16,3,0
+Connection: PY_C06,PY_C07,3,17,142,27,2,0
+Connection: PY_B10,PY_CRASH,49,59,38,11,0,3
+Connection: PY_B10,PY_A07,46,15,4,13,0,2
+Connection: PY_S1,PY_A07,23,18,43,22,2,0
+Connection: PY_B11,PY_A07,43,73,19,12,1,3
+Connection: PY_B11,PY_A08,4,5,43,5,2,0
+Connection: PY_C07,PY_B12,10,18,91,30,2,0
+Connection: PY_C07,PY_A08,144,6,2,7,0,2
+Connection: PY_B09,PY_C05,8,28,141,5,2,3
+Connection: PY_B12,PY_A04,4,29,23,7,1,3
+Connection: PY_B12,PY_C09,92,5,39,105,3,1
+Connection: PY_A04,PY_C05,41,21,43,2,0,3
+Connection: PY_A04,PY_S3,3,21,27,23,2,0
+Connection: PY_A04,PY_H02,14,8,46,195,3,0
+Connection: PY_SCAV1,PY_C05,17,11,44,14,3,1
+Connection: PY_SCAV2,PY_C05,3,17,96,12,2,0
+Connection: PY_C05,PY_H02,6,12,40,281,2,0
+Connection: PY_B03,PY_A03,35,71,30,8,1,3
+Connection: PY_B03,PY_C01,45,10,3,23,0,2
+Connection: PY_B07,PY_B04,10,71,26,3,1,3
+Connection: PY_B07,PY_F02,14,3,143,65,3,0
+Connection: PY_C09,PY_A13,10,3,13,22,3,1
+Connection: PY_SI8,PY_WESTCRASH1,41,24,171,4,0,2
+Connection: PY_SI8,PY_WESTCRASH4,4,5,65,123,2,0
+Connection: PY_A03,PY_WESTCRASH2,3,17,47,29,2,0
+Connection: PY_A03,PY_WESTCRASH4,35,10,10,76,3,2
+Connection: PY_S6,PY_WESTCRASH2,28,13,39,7,2,3
+Connection: PY_WESTCRASH4,GATE_WD_PY,17,119,45,9,2,0
+Connection: PY_WESTCRASH4,PY_D01,34,36,4,18,1,2
+Connection: PY_WESTCRASH4,PY_F02,42,8,8,69,0,1
+Connection: PY_H02,PY_B08,5,253,45,46,2,0
+Connection: PY_H02,PY_C03,5,159,44,21,2,0
+Connection: PY_H02,PY_F01,39,7,88,44,3,1
+Connection: PY_B08,PY_B04,8,55,40,50,2,0
+Connection: PY_B08,PY_C03,18,4,33,42,3,0
+Connection: PY_B04,PY_D01,5,39,43,101,2,0
+Connection: PY_C03,PY_C01,9,10,144,24,3,0
+Connection: PY_A13,PY_S9,41,20,25,13,0,3
+Connection: PY_A13,PY_D04,19,3,17,70,3,1
+Connection: PY_D04,PY_F01,19,11,142,14,2,0
+Connection: PY_D04,PY_B16,88,10,4,27,0,2
+Connection: PY_B16,PY_D03,98,7,15,43,0,2
+Connection: PY_B16,PY_C10,6,3,92,31,3,1
+Connection: PY_C10,PY_D03,147,7,3,16,0,2
+Connection: PY_C10,PY_C12,10,4,144,29,3,0
+Connection: PY_D03,PY_SUMP1,94,12,14,17,0,3
+Connection: PY_C12,PY_C11,5,15,37,6,2,0
+Connection: PY_F01,PY_F02,7,48,145,9,1,3
+Connection: PY_F01,PY_C11,4,23,34,106,2,0
+Connection: PY_F02,PY_E06,6,14,95,52,2,0
+Connection: PY_E06,PY_S7,5,20,12,9,2,3
+Connection: PY_E06,PY_B17,142,15,5,14,0,2
+Connection: PY_C11,PY_E02,2,41,97,49,2,0
+Connection: PY_B17,PY_E02,85,7,82,107,3,1
+Connection: PY_E02,PY_VOIDPIT,32,4,40,79,0,1
+Connection: PY_VOIDPIT,PY_S8,15,71,24,24,2,0
+Connection: PY_VOIDPIT,PY_SBTUNNEL,3,28,395,17,2,0
+Connection: PY_SBTUNNEL,GATE_AQ_PY,6,26,44,22,2,0
+Connection: PY_WESTCRASH1,PY_WESTCRASH2,34,26,46,44,3,0
+Connection: PY_SUMP1,PY_SUMP2,44,18,6,17,0,2
+Connection: PY_SUMP3C,PY_SUMP2,15,64,19,8,1,3
+Connection: PY_SUMP3C,PY_S10,3,16,19,11,2,0
+Connection: PY_SUMP3C,PY_SUMP4C,45,14,5,16,0,2
+Connection: PY_SUMP2,PY_SUMP3B,39,7,3,31,3,2
+Connection: PY_SUMP3A,PY_SUMP3B,10,9,20,26,3,1
+Connection: PY_SUMP3A,PY_SUMP4B,95,2,32,9,3,1
+Connection: PY_SUMP3B,PY_SUMP4B,45,22,2,13,0,2
+Connection: PY_SUMP4A,PY_SUMP5A,46,17,4,31,0,2
+Connection: PY_SUMP4A,PY_SUMP4B,2,2,45,12,2,0
+Connection: PY_SUMP4C,PY_SUMP5B,93,16,3,27,0,2
+Connection: PY_SUMP5A,PY_SUMP6,94,5,6,29,0,2
+Connection: PY_SUMP5A,PY_SUMP5B,15,3,111,31,3,1
+Connection: PY_SUMP5B,PY_SUMP6,186,23,13,10,0,2
+Connection: PY_SUMP6,PY_SUMP7,144,24,4,30,0,2
+Connection: PY_SUMP7,PY_SUMP8,242,18,7,18,0,2
+Connection: PY_SUMP8,PY_SUMP9,84,24,9,24,0,2
+Connection: PY_S11,PY_SUMP9,22,21,153,29,0,2
+Connection: PY_SUMP9,GATE_PY_RB,194,16,2,11,0,2
+Connection: PY_WT2,GATE_WT_PY,39,67,36,5,1,3
+Connection: PY_WT2,PY_WT1,41,8,4,4,0,2
+Connection: PY_WT1,PY_WESTCRASH2,45,22,4,24,0,2

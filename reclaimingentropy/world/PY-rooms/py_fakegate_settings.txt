@@ -1,0 +1,11 @@
+CeilingDrips: 1
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.6573254
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><AM_IND-Utility02.ogg><732.8044><357.2899><0.3994685><0.8329613><468.3304><-124.4195><8.043579><275.5519><0><0.3319974, SPOT><AM_IND-ElectricHum01.ogg><755.3642><116.8498><0.1906705><1><157.2163><246.2832><-35.35534><-35.35534><0><0.1618659, SPOT><AM_ENV-NatWind.ogg><338.0133><137.1051><0.5><1><1145.707><516.2604><-262.3105><-208.2397><0><0.2546645, 
+Triggers: RegionBump<tA>event<tB>MusicEvent<eA>songName<eB>girders<eA>vol<eB>0.5010635<eA>prio<eB>0.8015959<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>14<eA>rest<eB>5<eA>fadeIn<eB>27.8392<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>681.9348<tB>367.8123<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>, 
+FadePalette: 2, 0.255197

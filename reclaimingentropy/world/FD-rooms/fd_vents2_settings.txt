@@ -1,0 +1,5 @@
+Template: fd_settingstemplate_vents
+RainIntensity: 0
+RumbleIntensity: 0
+PlacedObjects: BubbleGrass><182.8063><598.1548><0~0~1~1, 
+FadePalette: 37, 0.1546649

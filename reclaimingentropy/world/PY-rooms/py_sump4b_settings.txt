@@ -1,0 +1,6 @@
+Template: PY_SettingsTemplate_canal
+BkgDroneVolume: 0
+Palette: 34
+Effects: WaterLights-1-50-50, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><693.5088><402.7955><0.5><0.8190432><652.7213><720.0424><-10.45428><-415.9856><0><0.6877269, 
+FadePalette: 8, 0.5026607

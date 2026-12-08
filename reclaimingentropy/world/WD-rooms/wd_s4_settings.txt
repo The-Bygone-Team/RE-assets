@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.2629302
+Grime: 0.1288044
+BkgDroneVolume: 0
+Palette: 3
+Effects: DayNight-1-20-20, SkyAndLightBloom-0.04639966-30-30, HeatWave-0.06186593-40-40, 
+PlacedObjects: CustomDecal><539.6807><442.0958><-1.422974~57.78644~61.34375~49.24896~61.34375~0.7114868~-342.9229~-241.1844~0~1~0~scavmark cross~0.5~0.0850651~0.5~0.0850651~0.5~0.0850651~0.5~0.0850651, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><722.6175><520.7114><0.3762678><1, 
+FadePalette: 14, 0.1082654
+WetTerrain: OFF

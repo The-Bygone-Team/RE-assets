@@ -1,0 +1,16 @@
+Template: FD_SettingsTemplate_aerie
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 6.832551E-12
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.5645271
+Grime: 0
+EffectColorA: 12
+Effects: LightBurn-0.721604-636.1625-377.9031, AboveCloudsView-0-298.299-110.4739, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><416.032><466.0235><0><1, OMNI><AM_ENV-Outside.ogg><212.7617><368.6642><0><1, OMNI><AM_ENV-WinterHum.ogg><425.6055><376.429><0><1, OMNI><AM_ENV-CityTone.ogg><469.3569><218.3165><0.3015966><1, OMNI><SO_SFX-ColdNight.ogg><468.3803><577.4993><0.09787186><0.8747224, 
+FadePalette: 33, 0.5026608
+BackgroundOffset: 0,-5000

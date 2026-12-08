@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.6495925
+Grime: 0.1365376
+BkgDroneVolume: 0.05253601
+Palette: 3
+EffectColorA: 11
+EffectColorB: 14
+Effects: DayNight-1-20-20, SkyAndLightBloom-0.01546628-30-30, Flies-0.2319966-440.551-40, 
+PlacedObjects: TradeOutpost><583.0576><162.4343><-14.94061~155.4937, LanternOnStick><527.8655><259.4582><-11.38333~-102.7657, LanternOnStick><663.6382><678.7794><39.13019~-89.95938, DangleFruit><495.3326><682.1447><0~0~2~3, DangleFruit><540.056><758.5087><0~0~2~3, FirecrackerPlant><666.3098><625.2175><0~0~2~3, FirecrackerPlant><704.1791><617.3104><0~0~2~3, DeadTokenStalk><541.8475><462.1747><-51.93646~-92.80524, CustomDecal><673.2184><367.4192><-7.114624~193.675~194.3864~194.3864~188.6949~-1.422913~-584.8188~35.57288~0~1~0~scavmark bigsun~0.5~0.1237319~0.5~0.1237319~0.5~0.1237319~0.5~0.1237319, ClimbablePole><555.214><148.2989><9.960327~236.6~17.32051~-10~Black, ClimbablePole><624.1116><367.8259><-61.18542~195.3354~-349.0804~-61.93646~Black, ClimbablePole><661.622><592.5792><-7.82605~208.8531~17.32051~-10~Black, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><737.389><516.5109><0.3917342><1, OMNI><AM_ENV-Outside.ogg><745.8038><473.7663><0.3762685><1, OMNI><AM_ENV-Pasture.ogg><807.1083><592.7789><0.3453349><1, 

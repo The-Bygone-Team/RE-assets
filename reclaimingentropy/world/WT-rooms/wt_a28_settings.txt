@@ -1,0 +1,14 @@
+Template: WT_SettingsTemplate_underground
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.8274566
+Effects: Fog-0.703725-50-50, TinyDragonFly-0-60-60, RockFlea-0.409862-40-40, WaterDepth-0.03093288-745.8854-466.9938, 
+PlacedObjects: DangleFruit><217.6431><348.2601><0~0~2~3, DangleFruit><259.2554><326.2542><-133.0427~143.0032~2~3, DangleFruit><371.3123><322.6385><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-Outside.ogg><727.6979><470.5932><0><1, OMNI><AM_ENV-Pasture.ogg><418.8341><323.7275><0><1, OMNI><AM_ENV-CricketsWnd.ogg><728.345><549.7283><0><1, OMNI><AM_ENV-Forest.ogg><321.4464><409.4037><0><1, OMNI><AM_ENV-Woods.ogg><848.5621><338.2013><0><1, OMNI><AM_ENV-SubTerr.ogg><735.68><448.1668><0.2602698><1, SPOT><SO_WAT-Splashes.ogg><711.67><415.8396><0.5><1><210.569><293.4052><-102.9439><-60.25638><0><1, 
+FadePalette: 582, 0.7578578
+WetTerrain: OFF
+MorePalette0: 8, 0.2087979

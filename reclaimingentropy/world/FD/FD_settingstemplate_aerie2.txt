@@ -1,0 +1,22 @@
+DangerType: None
+CeilingDrips: 0.5
+RainIntensity: 0.3040082
+RumbleIntensity: 0.3040082
+WaveSpeed: 0.5031796
+WaveLength: 0.9984102
+WaveAmplitude: 0.0002377217
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.5722597
+Grime: 0
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 12
+EffectColorA: 12
+EffectColorB: 16
+Effects: Fog-0.502661-301.7375-54.13333, DayNight-1-32.84586-52.75556, 
+AmbientSounds: OMNI><MSC-Subtundra.ogg><574.8609><326.7493><0.3530685><1, OMNI><AM_ENV-WinterHum.ogg><570.7584><116.7324><0.2602689><1, OMNI><AM_IND-Warehouse01.ogg><267.6446><137.9413><0.2834688><1, OMNI><MSC-StructureStrain.ogg><459.9171><213.7607><0.2138698><0.1, OMNI><MSC-UnrelentingBreakage.ogg><558.4589><431.7741><0.206137><0.2344094, OMNI><AM_ENV-CityTone.ogg><457.6714><560.4502><0.3530685><0.7633617, 
+FadePalette: 33, 0.5

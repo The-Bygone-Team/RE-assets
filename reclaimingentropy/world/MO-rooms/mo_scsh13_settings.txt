@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Grime: 0.3080839
+BkgDroneVolume: 0
+Palette: 35
+EffectColorA: 21
+EffectColorB: 21
+Effects: VoidSpawn-0.05164188-20-20, SilenceWater-0.70231-21-75, DayNight-1-294-37, 
+PlacedObjects: DayNightSettings><-210.5956><747.3773><5~8.660254~10~33, 
+AmbientSounds: SPOT><SO_NAT-LilDrips.ogg><713.787><559.5535><0.2079819><0.8826087><166.787><1269.553><-202.3553><6.644653><0><0.5891306, SPOT><SO_NAT-LilDrips.ogg><888.9055><558.1258><0.1304348><1><872.9055><1316.126><-116.3553><-34.35535><0><0.3065212, OMNI><SO_WAT-DripTap.ogg><716.9067><677.5731><0.05812935><1, SPOT><waterGurgleLOOP1.wav><53.32996><461.1447><0.1526041><1><486.33><147.1447><-204.3553><-27.35535><0><0.1978261, OMNI><AM_IND-Fabrik01.ogg><726.4127><469.7305><0.1056048><1, OMNI><AM_IND-Fabrik02.ogg><721.9097><387.7667><0.1056048><1, OMNI><AM_WIN-SubWnd.ogg><894.8675><424.8656><0.4226694><1, SPOT><Deep Weird Wind.wav><776.8738><234.9643><0.1520041><1><496.325><1171.501><-89.42615><-69.50537><0><0.502129, 
+WetTerrain: OFF

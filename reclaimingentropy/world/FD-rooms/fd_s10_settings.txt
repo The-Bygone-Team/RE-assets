@@ -1,0 +1,13 @@
+Template: FD_SettingsTemplate_subway
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+EffectColorB: 13
+Effects: FairyParticles-0-60-60, 
+PlacedObjects: CustomDecal><2.645096><190.5797><-71~372~1155~403~1147~2~154~-149~0~1~1~rust1~1~1~0.1086956~1~1~1~0~1, CosmeticSlimeMold><895.6475><278.635><-170~159, LightFixture><710.9369><277.6789><SlimeMoldLight~17.32051~-10~81, LightFixture><870.5714><286.8401><SlimeMoldLight~17.32051~-10~19, LightFixture><803.6855><274.6893><SlimeMoldLight~17.32051~-10~58, 
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><336.6172><459.4121><0><1, OMNI><AM_WIN-SubWnd.ogg><343.8439><507.375><0><1, OMNI><MSC-Subtundra.ogg><326.6064><103.0807><0><1, 
+FadePalette: 74, 0
+WetTerrain: OFF

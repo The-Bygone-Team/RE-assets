@@ -1,0 +1,20 @@
+Template: gm_settingstemplate_underground
+DangerType: Rain
+CeilingDrips: 1
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.9130435
+Grime: 0.3221353
+BkgDroneVolume: 0
+Palette: 543
+EffectColorA: 6
+EffectColorB: 18
+Effects: DirtyWater-1-332.726-53.83021, SilenceWater-0.4891304-919.5167-418.9823, DayNight-1-59.1698-65.57293, Contrast-0.007733221-20-20, 
+PlacedObjects: LightSource><346.81><348.5592><0.04996557~EffectColor1~-493~84~-227~-262.3975~1~0~None~0~0, KarmaFlower><434.269><327.9148><-382.0531~34.14999~5~7, WaterNut><633.8915><381.6033><0~0~2~3, WaterNut><597.9123><364.8961><0~0~2~3, WaterNut><755.3439><340.0197><0~0~2~3, WaterNut><725.3509><345.895><0~0~2~3, WaterNut><821.7181><580.5106><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><waterGurgleLOOP1.wav><720.302><278.5283><0.5><1><252.302><127.5283><-163.3553><-46.35535><0><0.2847827, OMNI><AM_ENV-CricketsWnd.ogg><752.2468><549.5542><0.3043478><0.8043478, 
+FadePalette: 46, 0.2319974

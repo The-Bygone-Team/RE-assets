@@ -1,0 +1,12 @@
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Palette: 536
+PlacedObjects: CustomDecal><1780.262><349.0939><-24.901~378.6542~443.3969~383.6344~315.3343~-271.7771~-599.7594~-128.774~0~1~0~rustb3~0.5~1~0.5~1~0.5~1~0.5~1, CustomDecal><349.7441><-6.489494><32.72708~369.4052~617.7042~368.6938~657.5458~-19.20938~0~0~0~1~0~rust1~0.5~1~0.5~1~0.5~1~0.5~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><AM_IND-ElectricHum01.ogg><746.0662><298.2306><0.1906705><1><384.6484><337.2973><-35.35534><-35.35534><0><0.2237317, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>urban reclamation<eA>vol<eB>0.3<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>15<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>429.5211<tB>384.9519<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>1655.578<tB>259.7767<tA>handlePos<tB>-309.9782<tB>-29.66367, 
+FadePalette: 534, 0, 0
+WetTerrain: OFF

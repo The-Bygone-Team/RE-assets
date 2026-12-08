@@ -1,0 +1,8 @@
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.1082651
+Palette: 575
+EffectColorB: 6
+Effects: DayNight-1-20-20, SkyBloom-0.2010637-233.4771-104.7031, Dustpuffs-0.1005329-984.7771-405.65, Wasp-0.1159986-712.2885-452.6062, SandPuffs-0.1159986-731.498-380.0375, 
+AmbientSounds: OMNI><AM_ENV-Outside.ogg><723.9908><472.2083><0.5><1, OMNI><AM_ENV-WindGrass.ogg><743.1257><414.7977><0.5><1, OMNI><AM_WIN-NiceWnd.ogg><719.4403><567.6234><0.2293363><1, 

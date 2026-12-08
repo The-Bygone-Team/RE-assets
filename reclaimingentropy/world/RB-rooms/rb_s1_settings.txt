@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.711458
+BkgDroneVolume: 0
+Palette: 543
+EffectColorB: 6
+Effects: DayNight-1-20-20, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~544~544, 
+AmbientSounds: OMNI><SO_NAT-LilDrips.ogg><723.1756><253.688><0.5><1, OMNI><AM_ENV-LushNight.ogg><745.5224><502.6044><0.3685349><1, OMNI><SO_WAT-MoreDrips.ogg><725.4805><501.9743><0.5><1, 
+FadePalette: 576, 0.4098619

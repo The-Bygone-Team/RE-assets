@@ -1,0 +1,9 @@
+Template: PY_SettingsTemplate_scaffoldingoutside
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+PlacedObjects: DandelionPatch><298.6873><305.9691><0~100, DandelionPatch><1542.712><503.5532><0~100, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: DIR><AM_IND-Utility02.ogg><709.7592><372.9487><0.1597383><0.8886416><6.721723><0.08506642, 
+FadePalette: 2, 0.2551971, 0.2551971, 0.2551971

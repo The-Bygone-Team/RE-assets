@@ -1,0 +1,2 @@
+Template: fd_settingstemplate_ms2
+EffectColorB: 16

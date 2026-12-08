@@ -1,0 +1,6 @@
+Template: TK_SettingsTemplate_inside
+EffectColorA: 10
+PlacedObjects: CustomDecal><240.4887><1043.156><-38.41867~-999.4407~568.6136~-1003.709~485.3728~52.64793~191.3823~45.53333~0.3247953~1~0~rust1~0.5~1~0.5~1~0.5~1~0.5~1, CustomDecal><315.2057><136.5609><14.94061~455.4917~363.0021~195.8094~259.8406~-25.6125~-387.0334~-355.0178~0.2397308~1~0~gummiworms~0~1~0.685598~1~0~1~0~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544,
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><732.9485><501.9679><0.5><1, SPOT><AM_ENV-LightWind.ogg><401.3991><403.2026><0.5><1><810.9648><1579.027><-434.4835><-465.7876><0><0.7109262, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_48 - wind chimes<eA>vol<eB>0.3<eA>prio<eB>0.7010644<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>37.12025<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>874.2583<tB>430.9285<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>491.2593<tB>1200.51<tA>handlePos<tB>-102.2324<tB>-241.6783, 
+FadePalette: 42, 0, 0

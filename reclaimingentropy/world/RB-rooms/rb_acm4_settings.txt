@@ -1,0 +1,7 @@
+Template: RB_SettingsTemplate_lunadeep
+DangerType: Thunder
+RainIntensity: 1
+RumbleIntensity: 0
+Effects: WaterGlowworm-0.3711956-251.3031-0, BrokenZeroG-0.1778644-30.75104-73.43854, WaterDepth-0.03093288-20-20, ElectricDeath-0.03866643-606.9927-373.6344, 
+PlacedObjects: LightFixture><33.13701><324.0474><RedSubmersible~17.32051~-10~96, LightFixture><783.2763><738.772><RedLight~17.32051~-10~34, LightFixture><1296.836><339.8912><RedSubmersible~17.32051~-10~13, LightFixture><2000.181><545.441><RedSubmersible~17.32051~-10~73, LightFixture><2448.381><702.6559><RedLight~17.32051~-10~9, LightFixture><2732.387><363.8898><RedSubmersible~17.32051~-10~66, LightFixture><3506.265><358.3111><RedSubmersible~17.32051~-10~46, CentipedeAttractor><429.9725><435.5857><125.9281~181.1062, CentipedeAttractor><4626.479><421.362><22.05518~198.1813, 
+FadePalette: 35, 0.5335939, 0.5335941, 0.5181273, 0.5335942, 0.5258605

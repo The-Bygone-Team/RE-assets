@@ -1,0 +1,10 @@
+gm_landscape - background : 15
+gm_landscape - midground : 10
+gm_landscape - water : 8
+gm_landscape - grass : 7
+gm_landscape - hill : 5
+gm_landscape - scavstuff : 4
+gm_landscape - curtains : 3
+gm_landscape - rain : 2
+
+

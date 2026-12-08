@@ -1,0 +1,6 @@
+Grime: 0.3917342
+EffectColorA: 0
+EffectColorB: 6
+Effects: SkyAndLightBloom-0-50-50, DayNight-1-840.3115-550.0365, 
+PlacedObjects: WallMycelia><784.339><107.9725><-23.47809~94.30832, SteamPipe><378.7934><464.2415><-18.49792~60.86987, Hazer><395.1514><211.5098><0~0~7~10, DeadHazer><515.1984><235.9898><0~0~7~10, DangleFruit><229.894><503.9499><0~0~2~3, DangleFruit><292.5334><556.1314><0~0~2~3, DangleFruit><262.861><463.2448><0~0~2~3, BlinkingFlower><360.2752><222.4456><, BlinkingFlower><327.4103><277.7726><, BlinkingFlower><584.072><245.5766><, BlinkingFlower><290.886><440.1123><, BlinkingFlower><239.146><418.313><, BlinkingFlower><491.7657><587.9941><, DayNightSettings><532.185><318.1723><5~8.660254~543~559, LightSource><273.691><412.2386><0.05654493~EffectColor2~-300.2354~159.7625~-441.6177~-123.2776~0~0~None~0~1, LightSource><468.8116><213.0538><0.1184109~EffectColor2~-147.9833~228.0625~50~86.60254~0~0~None~0~1, 
+AmbientSounds: SPOT><SO_IND-HeatDuct.ogg><722.3399><443.588><0.337602><1><448.194><418.6235><-92.98346><-149.1887><0><0.2855974, OMNI><AM_ENV-CricketsWnd.ogg><774.4234><552.621><0.5><1, 

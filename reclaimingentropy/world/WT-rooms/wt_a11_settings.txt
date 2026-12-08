@@ -1,0 +1,9 @@
+Template: WT_SettingsTemplate_underground
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+PlacedObjects: LanternOnStick><441.4359><444.4509><7.82605~-108.4573, CustomDecal><371.3108><357.4914><0~40~46.40308~44.98019~40~0~383.4761~-15.65204~0~1~0~scavmark arrow~0.6391973~0.1082644~0.6391973~0.1082644~0.6391973~0.1082644~0.6391973~0.1082644, DangleFruit><380.1528><476.4133><0~0~2~3, DangleFruit><503.5078><491.7659><0~0~2~3, DangleFruit><530.6838><457.3196><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+WetTerrain: OFF

@@ -1,0 +1,18 @@
+Template: NONE
+CeilingDrips: 1
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.4868098
+WaveLength: 0.9934049
+WaveAmplitude: 0.01754694
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.4871939
+Grime: 0.2061366
+Palette: 11
+EffectColorA: 20
+EffectColorB: 12
+Effects: SilenceWater-1-20-20, LethalWater-1-306.7573-5.098961, DirtyWater-1-118.9323-97.58854, CorruptionSpores-1-535.1354-64.15, ZeroGSpecks-1-491.025-141.699, FairyParticles-1-30-30, Fog-1-547.9812-501.7365, 
+PlacedObjects: Corruption><482.042><591.5892><89.6438~175.4146, Corruption><667.4386><407.6614><0~100, Corruption><744.2813><584.9839><142.2917~179.6833, Corruption><755.5362><857.2959><-67.58856~92.88544, CorruptionTube><241.4437><835.3918><-15.65207~189.6437, Corruption><838.476><955.2599><0~100, Corruption><782.5932><1056.855><-41.97607~97.15417, CorruptionTube><578.5828><837.517><75.41467~190.3552, Corruption><461.206><1010.85><48.37915~77.94482, Corruption><489.8787><1262.232><0~100, StuckDaddy><581.4296><608.4194><37.70728~159.0511, WallMycelia><818.5263><1193.309><-31.30414~116.3635, WallMycelia><339.556><892.4008><0~100, WallMycelia><353.805><1288.08><0~100, WallMycelia><617.6395><971.6472><0~100, CorruptionDarkness><594.6003><496.3437><431.1438~889.7188, FairyParticleSettings><373.8307><972.1635><198.5166~84.07486~0~1~1~0~1~1.68483~60~180~40~100~5~30~0~360~0.6314651~0.7077338~0.9845335~1~0.2783966~0.5437383~0.5~0.75~4~Circle~SIN_IO~SIN_IO~80~0~0, 
+AmbientSounds: OMNI><SO_SFX-Heartbeat1.ogg><738.4363><289.338><0.5><0.6937656, OMNI><SO_SFX-Heartbeat2.ogg><741.4956><166.3561><0.5><0.7216029, OMNI><SO_SFX-Drowning.ogg><775.403><415.9847><0.5><1, OMNI><SO_WAT-LilDrips.ogg><727.7552><523.4427><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><727.1086><500.7177><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><722.4603><614.9271><0.5><1, OMNI><SO_WAT-RainishDrips.ogg><792.8868><340.5251><0.5><1, OMNI><SO_WAT-TubWater.ogg><497.2655><441.7367><0.3221349><0.3457678, 
+FadePalette: 32, 0.6056046, 0.7061368

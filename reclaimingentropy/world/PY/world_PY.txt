@@ -1,0 +1,137 @@
+ROOMS
+
+PY_DROP : GATE_PY_TK, PY_SITOWER, PY_C06, PY_CRASH : PERF_HEAVY
+PY_STASH : PY_A01
+PY_SITOWER : PY_FAKEGATE, PY_DROP
+PY_SI6 : PY_SI7, PY_SI3, PY_A01
+PY_SI5 : PY_SI3, PY_A01 : SWARMROOM
+PY_SI4 : PY_SI3 : SWARMROOM
+PY_SI3 : PY_SI4, PY_SI2, PY_SI6, PY_SI5
+PY_SI2 : DISCONNECTED, PY_SI3, PY_SI1
+PY_SI1 : PY_FAKEGATE, PY_SI2 : SWARMROOM
+PY_S4 : PY_A01 : SHELTER
+PY_S2 : PY_FAKEGATE : SHELTER
+PY_FAKEGATE : PY_SI1, PY_S2, PY_SITOWER
+PY_A01 : PY_SI6, PY_STASH, PY_SI5, PY_S4, PY_B08, PY_B04, PY_C03
+GATE_PY_TK : PY_DROP, DISCONNECTED, DISCONNECTED : GATE
+PY_COMMS2 : PY_COMMS3, PY_COMMS1
+PY_COMMS3 : PY_COMMS4, PY_COMMS2
+PY_COMMS4 : PY_COMMS3
+PY_COMMS1 : PY_COMMS2, PY_SI7
+PY_S5 : PY_SIINSIDE2 : SHELTER
+PY_SIINSIDE3 : PY_SIINSIDE2, PY_WESTCRASH1
+PY_SIINSIDE1 : PY_SI7, DISCONNECTED, PY_WESTCRASH1 : SCAVTRADER
+PY_SIINSIDE2 : PY_SI7, PY_S5, PY_SIINSIDE3
+PY_SI7 : PY_COMMS1, PY_SI6, PY_SIINSIDE2, PY_SIINSIDE1 : SCAVOUTPOST : SWARMROOM
+PY_C06 : PY_DROP, PY_B10, PY_B09, PY_C07
+PY_B10 : PY_CRASH, PY_A07, PY_C06 : SWARMROOM
+PY_S1 : PY_A07 : SHELTER
+PY_B11 : PY_A07, PY_A08
+PY_C07 : PY_C06, PY_B12, PY_A08
+PY_A08 : PY_C07, PY_B11
+PY_B09 : PY_C05, PY_C06
+PY_B12 : PY_A04, PY_C07, PY_C09
+PY_A04 : PY_C05, PY_S3, PY_H02, PY_B12
+PY_SCAV1 : PY_C05
+PY_SCAV2 : PY_C05 : SCAVTRADER
+PY_C05 : PY_SCAV1, PY_H02, PY_SCAV2, PY_A04, PY_B09 : SCAVOUTPOST
+PY_CRASH : DISCONNECTED, PY_DROP, PY_B10
+PY_A07 : PY_S1, PY_B10, PY_B11, DISCONNECTED
+PY_S3 : PY_A04 : SHELTER
+PY_B03 : PY_A03, PY_C01
+PY_B07 : PY_B04, PY_F02
+PY_C09 : PY_B12, PY_A13
+PY_SI8 : PY_WESTCRASH1, PY_WESTCRASH4
+PY_A03 : PY_WESTCRASH2, PY_WESTCRASH4, DISCONNECTED, PY_B03
+PY_S6 : PY_WESTCRASH2 : SHELTER
+PY_WESTCRASH4 : GATE_WD_PY, PY_SI8, PY_A03, PY_D01, PY_F02
+PY_H02 : PY_C05, PY_B08, PY_A04, PY_C03, PY_F01
+PY_B08 : PY_A01, PY_B04, PY_H02, PY_C03
+PY_B04 : PY_A01, PY_B08, PY_D01, PY_B07
+PY_C03 : PY_A01, PY_B08, PY_H02, PY_C01
+PY_A13 : PY_C09, PY_S9, PY_D04
+PY_S9 : PY_A13 : SHELTER
+PY_D04 : PY_A13, PY_F01, PY_B16
+PY_B16 : PY_D04, PY_D03, PY_C10
+PY_C10 : PY_B16, PY_D03, PY_C12
+PY_D03 : PY_B16, PY_C10, PY_SUMP1
+PY_C12 : PY_C10, PY_C11, DISCONNECTED
+PY_F01 : PY_H02, PY_F02, PY_C11, PY_D04 : SWARMROOM
+PY_F02 : PY_B07, PY_WESTCRASH4, PY_E06, PY_F01
+PY_E06 : PY_F02, PY_S7, PY_B17 : SCAVTRADER
+PY_S7 : PY_E06 : SHELTER
+PY_C11 : PY_F01, PY_E02, PY_C12
+PY_B17 : PY_E06, PY_E02
+PY_E02 : PY_B17, PY_C11, PY_VOIDPIT
+PY_VOIDPIT : PY_E02, PY_S8, PY_SBTUNNEL
+PY_S8 : PY_VOIDPIT : SHELTER
+PY_SBTUNNEL : GATE_AQ_PY, PY_VOIDPIT
+PY_WESTCRASH1 : PY_WESTCRASH2, PY_SIINSIDE3, PY_SIINSIDE1, DISCONNECTED, PY_SI8
+PY_C01 : PY_C03, PY_B03
+PY_SUMP1 : PY_SUMP2, PY_D03
+PY_SUMP3C : PY_SUMP2, PY_S10, PY_SUMP4C
+PY_SUMP2 : PY_SUMP1, PY_SUMP3B, PY_SUMP3C
+PY_S10 : PY_SUMP3C : SHELTER
+PY_SUMP3A : PY_SUMP3B, PY_SUMP4B
+PY_D01 : PY_B04, PY_WESTCRASH4
+PY_SUMP3B : PY_SUMP3A, PY_SUMP2, PY_SUMP4B
+PY_SUMP4A : PY_SUMP5A, PY_SUMP4B
+PY_SUMP4B : PY_SUMP3A, PY_SUMP3B, PY_SUMP4A
+PY_SUMP4C : PY_SUMP3C, PY_SUMP5B
+PY_SUMP5A : PY_SUMP4A, PY_SUMP6, PY_SUMP5B
+PY_SUMP5B : PY_SUMP5A, DISCONNECTED, PY_SUMP4C, DISCONNECTED, DISCONNECTED, PY_SUMP6
+PY_SUMP6 : PY_SUMP5A, PY_SUMP7, PY_SUMP5B
+PY_SUMP7 : PY_SUMP6, PY_SUMP8
+PY_SUMP8 : PY_SUMP9, PY_SUMP7
+PY_S11 : PY_SUMP9 : SHELTER
+PY_SUMP9 : DISCONNECTED, PY_SUMP8, PY_S11, GATE_PY_RB
+GATE_PY_RB : DISCONNECTED, PY_SUMP9 : GATE
+GATE_AQ_PY : PY_SBTUNNEL, DISCONNECTED : GATE
+PY_WT2 : GATE_WT_PY, PY_WT1
+PY_WT1 : PY_WESTCRASH2, PY_WT2
+GATE_WT_PY : DISCONNECTED, PY_WT2 : GATE
+PY_WESTCRASH2 : DISCONNECTED, PY_WESTCRASH1, PY_A03, PY_WT1, PY_S6
+GATE_WD_PY : DISCONNECTED, PY_WESTCRASH4, DISCONNECTED : GATE
+END ROOMS
+CREATURES
+
+PY_SI1 : 3-YellowLizard-3
+PY_SI3 : 4-Centiwing, 5-YellowLizard-2
+PY_SI2 : 3-Centiwing-2
+OFFSCREEN : 0-Scavenger-20, 0-Vulture-4, 0-ScavengerElite-{Ignorecycle}-4, 0-KingVulture-{Night}-2, 0-MirosVulture-{Night}
+PY_SIINSIDE3 : 2-CicadaB-2
+PY_SI7 : 4-Centiwing, 5-Centiwing, 9-Cicada-2
+PY_COMMS2 : 2-WhiteLizard
+PY_SI5 : 3-ZoopLizard
+PY_SITOWER : 2-ZoopLizard, 2-BigSpider-{Night}-2
+PY_B09 : 2-YellowLizard-2, 3-SmallCentipede-{Ignorecycle}-2, 3-BigSpider-{Night}-2
+PY_C07 : 7-YellowLizard-{Ignorecycle}-3, 6-SmallCentipede-{Ignorecycle}-5, 3-Centipede-{Night}
+PY_B12 : 4-RedCentipede-{Ignorecycle}, 3-SmallCentipede-{Ignorecycle}-5, 5-Centipede-{0.2}-{Ignorecycle}-3
+PY_B10 : 3-TentaclePlant-{Ignorecycle}
+PY_C06 : 4-Centipede-{Ignorecycle}
+PY_A04 : 5-Eel-{Ignorecycle}
+PY_CRASH : 10-Snail-5, 4-Centiwing-3, 7-CicadaA, 8-CicadaB-2, 4-MotherSpider-{Night}
+PY_WESTCRASH1 : 8-Centiwing-3, 5-Centiwing, 6-ZoopLizard, 7-YellowLizard-2, 6-RedLizard-{Night}, 8-SpitterSpider-{Night}
+PY_SI8 : 2-TentaclePlant-{Ignorecycle}
+PY_WESTCRASH4 : 5-CyanLizard-{Ignorecycle}, 5-BigSpider-{Night}-2
+PY_E06 : 3-SmallCentipede-{Ignorecycle}-3, 3-LanternMouse-{Ignorecycle}-4
+PY_F02 : 16-TentaclePlant-{Ignorecycle}, 6-BlackLizard-{Ignorecycle}, 7-BlackLizard-{Ignorecycle}, 4-BlackLizard-{Ignorecycle}, 8-DropBug-{Ignorecycle}
+PY_B07 : 6-Eel-{Ignorecycle}
+PY_C03 : 5-ZoopLizard, 5-SpitterSpider-{Night}
+PY_C09 : 5-Centipede-{0.5}-{Ignorecycle}, 6-SmallCentipede-{Ignorecycle}-3, 2-SpitterSpider-{Night}-2
+PY_D04 : 8-BlackLizard-{Ignorecycle}, 5-BlackLizard-{Ignorecycle}, 6-BlackLizard-{Ignorecycle}, 7-BlackLizard-{Ignorecycle}
+PY_C10 : 8-TentaclePlant-{Ignorecycle}, 3-TentaclePlant-{Ignorecycle}, 4-JetFish-{Ignorecycle}, 7-JetFish-{Ignorecycle}
+PY_B16 : 3-TentaclePlant-{Ignorecycle}, 7-JetFish-{Ignorecycle}
+PY_D03 : 4-SeaLeech-{Ignorecycle}-6, 3-DropBug-{Ignorecycle}
+PY_C12 : 10-TentaclePlant-{Ignorecycle}
+PY_F01 : 8-LanternMouse-{Ignorecycle}-5, 5-BigSpider-{Night}-3, 4-DropBug-{Ignorecycle}
+PY_SUMP3A : 3-TentaclePlant-{Ignorecycle}
+PY_SUMP5B : 8-SeaLeech-{Ignorecycle}-6, 6-SeaLeech-{Ignorecycle}-4, 8-AquaCenti-{Ignorecycle}
+PY_SUMP7 : 7-SeaLeech-{Ignorecycle}-5, 6-RedCentipede-{Ignorecycle}, 2-DropBug-{Ignorecycle}
+PY_SUMP9 : 10-TentaclePlant-{Ignorecycle}, 5-DropBug-{Ignorecycle}
+PY_SUMP4A : 5-DropBug-{Ignorecycle}
+PY_SUMP6 : 3-DropBug-{Ignorecycle}
+PY_SUMP8 : 3-DropBug-{Ignorecycle}
+PY_C01 : 12-SeaLeech-{Ignorecycle}-5, 13-SeaLeech-{Ignorecycle}-3, 10-SeaLeech-{Ignorecycle}-4
+PY_WESTCRASH2 : 5-EggBug, 5-MotherSpider-{Night}
+END CREATURES

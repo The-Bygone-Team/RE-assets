@@ -1,0 +1,7 @@
+RainIntensity: 0
+EffectColorA: 0
+Effects: LightRain-0-30-30, 
+PlacedObjects: LanternOnStick><1793.708><1167.677><-22.76666~-165.374, LanternOnStick><1180.816><1104.828><17.7865~-92.09375, LanternOnStick><1233.833><1176.563><-4.268738~-173.9115, CustomDecal><901.5753><807.7504><-24.90106~258.4177~1004.026~242.0542~1005.449~-8.537498~705.0552~185.6906~0~1~0~rust1~0.5~1~0.5~1~0.5~1~0.5~1, CustomDecal><2259.729><891.2273><-56.20522~681.024~969.1646~656.8344~1063.788~-293.1208~-307.35~-4.268738~0~1~0~rust1~0.5050725~1~0.5050725~1~0.5050725~1~0.5050725~1, CustomDecal><2402.425><686.5457><-111.699~769.2448~538.0208~766.399~510.9854~0~0~0~0~1~0~rust2~0.5~1~0.5~1~0.5~1~0.5~1, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_18 - the captain<eA>vol<eB>0.3<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>64.95945<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>887.7653<tB>436.6404<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>2587.218<tB>582.7144<tA>handlePos<tB>148.9124<tB>-146.3428, 
+FadePalette: 29, 0.5026608, 0.5026608, 0.5026608, 0.5026607, 0.5026608, 0.5026608
+RoomSpecificScriptActive: ON

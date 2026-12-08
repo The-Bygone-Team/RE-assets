@@ -1,0 +1,10 @@
+Template: NONE
+RainIntensity: 0
+RumbleIntensity: 0
+Palette: 35
+EffectColorA: 2
+EffectColorB: 13
+Effects: SilenceWater-0.5026607-20-20, RockFlea-0.4949274-30-30, FireFlies-0.2397305-176.6-111.1458, Fog-1-303.951-44.98021, 
+PlacedObjects: CustomDecal><113.2342><743.8735><9.960449~-776.7542~720.1541~-773.9083~725.1343~2.134399~-283.8717~-399.8396~0~1~0~rustb2~1~1~1~1~0~1~0~1, KarmaFlower><650.0369><574.1291><0~0~5~7, SeedCob><548.84><258.9589><0~0~0~10, DeadSeedCob><497.4377><191.1963><, DeadSeedCob><502.9474><311.5874><, DeadSeedCob><660.7662><189.1215><, SeedCob><291.5873><219.2156><0~0~7~10, 
+AmbientSounds: OMNI><SO_WAT-OpenFlow.ogg><732.6218><491.4321><0.3453356><0.2761694, OMNI><SO_WAT-Splashes.ogg><676.8102><177.9932><0.5><1, 
+FadePalette: 29, 0.5026608

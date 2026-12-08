@@ -1,0 +1,16 @@
+Template: RB_SettingsTemplate_underground
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Grime: 0.6442708
+Palette: 576
+EffectColorB: 6
+Effects: DayNight-1-20-20, SilenceWater-0.6882585-30-30, DirtyWater-0.7037249-286.8761-113.2802, RockFlea-0.3943954-14.38751-104.7427, MurkyWater-0.6341261-907.9791-472.5667, LightBurn-0.4021286-261.975-17.23333, 
+PlacedObjects: LightSource><534.0474><2161.012><0.07201087~Environment~-245.4532~-455.649~50~86.60254~1~1~None~0~0, LightBeam><432.182><996.9779><9.249023~1216.041~211.4614~1220.31~207.1927~-8.537498~385.6105~104.5844~0.5314716~0~0~1~None~0~0, PuffBall><208.6396><567.3619><0~0~2~3, PuffBall><239.2183><526.4961><0~0~2~3, CustomDecal><-147.0736><177.3268><3.557289~2287.497~1373.273~2283.94~1364.735~-2.134375~976.8323~243.3187~0~1~1~rustb3~0.5205383~1~0.5437397~1~0.8325288~1~0.4304014~1, DayNightSettings><226.9942><268.8537><5~8.660254~575~544, ReliableSpear><465.2863><334.6259><, ReliableSpear><488.8892><299.8452><, ReliableSpear><581.9587><304.5901><, ReliableSpear><523.7033><295.7521><, ReliableSpear><613.8107><336.6274><, ReliableSpear><531.6194><259.6124><, 
+AmbientSounds: SPOT><AM_ENV-LightWind.ogg><713.3344><517.722><0.5><1><573.3344><2212.722><-23.97198><-147.0543><0><0.478929, SPOT><AM_ENV-Outside.ogg><720.1357><470.4608><0.5><1><584.4044><2210.282><-47.45013><-63.81369><0><0.1154666, SPOT><AM_WIN-SubWnd.ogg><421.4596><308.7308><0.5><1><519.6439><315.8069><3.063354><496.8155><0><0.6645262, 
+FadePalette: 575, 0.502661, 0.2551971, 0

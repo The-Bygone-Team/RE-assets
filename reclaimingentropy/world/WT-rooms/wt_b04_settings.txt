@@ -1,0 +1,16 @@
+CeilingDrips: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.1778651
+Grime: 0.3608014
+Palette: 536
+Effects: HeatWave-0.07733254-120.3948-79.1302, FairyParticles-0-50-50, 
+PlacedObjects: CustomDecal><645.906><225.8955><39.84167~210.0386~359.4448~214.3073~325.2948~2.134384~326.5592~-78.28403~0.5799932~1~0~big tag~0.6005329~0.5335932~0.9149349~0.5335932~0.7293363~0.5335932~0.3530685~0.5335932, CustomDecal><700.6266><356.1847><-44.11041~380.0771~291.1448~365.1364~270.5125~17.78647~-347.1917~0.7115479~0.4871942~0.7370698~0~boxbird~1~0.3711962~0.4690668~0.1082654~0~0.1469315~0.3530711~0.3015963, CustomDecal><716.2681><631.3309><-64.03125~176.6~224.2676~191.5407~193.675~-14.94061~249.7219~-144.426~0~1~0~fat tag~0.5~0.3325295~0.3917349~0.3325295~0.5~0.3325295~0.1520034~0.3325295, CustomDecal><417.6508><830.2081><-5.69165~197.2323~658.9688~219.2875~610.5896~-7.826042~-314.1761~250.3073~0.6341261~0.7448027~1~yellowbubbly~0.7010644~0.1701312~0.01280544~0.2319973~0~0.7655908~0~1, SeedCob><152.7049><658.1969><0~0~7~10, SeedCob><775.8238><273.4528><-266.0854~-140.1573~7~10, DeadSeedCob><869.6296><219.7646><, DeadSeedCob><818.1278><205.7066><, DeadSeedCob><224.7806><724.331><, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: SPOT><SO_IND-Fridge.ogg><426.4766><361.6962><0.1365376><1><313.0694><68.48482><-48.87308><7.332161><0><0.3087974, OMNI><AM_ENV-Woods.ogg><712.1925><370.4937><0.3066685><1, SPOT><AM_IND-Utility02.ogg><386.2126><251.114><0.3840013><0.7355232><1109.057><931.0515><-111.4813><-36.77826><0><0.4711957, SPOT><AM_IND-Utility01.ogg><329.5988><508.2701><0.3840013><0.8747212><723.7498><1560.3><-70.21674><-65.23663><0><0.4634618, SPOT><AM_ENV-NatWind.ogg><490.0052><435.8444><0.2602698><1><218.9428><1337.757><-132.1137><-319.2271><0><0.2933317, 
+Triggers: RegionBump<tA>event<tB>MusicEvent<eA>songName<eB>BM_HI_GATE<eA>vol<eB>0.3<eA>prio<eB>0.6082651<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>216.2846<tB>375.4648<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>, Spot<tA>event<tB>MusicEvent<eA>songName<eB>final assembly<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>10<eA>rest<eB>0<eA>fadeIn<eB>194.8779<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>631.098<tB>313.7093<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>825.3293<tB>934.5957<tA>handlePos<tB>-127.1335<tB>-25.39492, 
+FadePalette: 5, 0.7061366, 0.5026607
+WetTerrain: OFF
+MorePalette0: 3, 0, 0

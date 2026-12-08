@@ -1,0 +1,9 @@
+Template: NONE
+DangerType: None
+Clouds: 0
+Grime: 0
+BkgDroneVolume: 0
+Palette: 26
+Effects: SunBlock-1-254.7813-49.1698, SuperStructureProjector-1-198.6156-174.426, ReplaceEffectColorA-0-20-20-Color-0.3866622-0-1, ReplaceEffectColorB-0-715.8458-412.0531-Color-0-1-0, 
+PlacedObjects: ReliableSpear><984.796><309.4079><, ReliableSpear><929.8209><313.1036><, CellDistortion><-70.71552><-28.2857><629.6406~75.81041~-367.626~-135.3725~0.06427734~1~0~0.2087974, CellDistortion><542.5312><24.99687><-741.3395~508.3771~-367.626~-135.3725~0.06427734~1~0~0.2087974, DayNightSettings><226.9942><268.8537><5~8.660254~548~544,
+AmbientSounds: OMNI><AM_WIN-StrongWnd2.ogg><747.1323><502.8123><0.5><1, OMNI><AM_SFX-RandomGods.ogg><712.1315><279.4324><0.05413221><0.2204902, 

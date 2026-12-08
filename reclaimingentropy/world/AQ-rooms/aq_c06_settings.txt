@@ -1,0 +1,14 @@
+Template: AQ_SettingsTemplate_depths
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0.04828316
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Palette: 10
+EffectColorA: 13
+EffectColorB: 13
+Effects: VoidMelt-0.5026608-20-20, VoidSpawn-0.1005319-269.7614-103.9917, WaterLights-1-30-30, 
+AmbientSounds: OMNI><AM_SUB-MysticCave1.ogg><708.4803><234.7394><0.09787186><1, OMNI><AM_SUB-MysticCave2.ogg><537.2626><280.7921><0.1288041><1, SPOT><SO_IND-Turbine.ogg><438.5762><406.1747><0.5><1><398.8085><204.8684><43.61652><616.3405><0><1, 
+FadePalette: 75, 0, 0.02319966, 0.03093288

@@ -1,0 +1,11 @@
+Template: NONE
+RainIntensity: 0
+RumbleIntensity: 0
+Grime: 0.2912024
+BkgDroneVolume: 0
+Palette: 3
+EffectColorA: 10
+Effects: SkyAndLightBloom-0-70-70, Fog-1-329.7219-37.3125, SilenceWater-1-335.4532-116.3239, DayNight-1-20-20, 
+PlacedObjects: SnowSource><952.6846><141.9375><Radial~-169.3271~165.4543~-420.9855~147.0765~1~0.7269254, SnowSource><86.20105><201.7146><Radial~-169.3271~165.4543~-280.1168~171.2661~0.7757361~0.7269254, NoSpearStickZone><476.1856><234.4553><44.82184~234.4656, ExitSymbolShelter><739.3953><116.9404><, DayNightSettings><226.9942><268.8537><-143.6948~145.9717~548~544, ElectricGateData><476.5281><565.6154><-466.3209~-403.9104~True~False~False~False~True~True~True~False~0~1~False~0~1~0.5, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><524.2951><414.8857><0.5><1, SPOT><AM_IND-DeepHum.ogg><383.0764><304.3468><0.2293363><1><479.8692><9.383286><-196.1449><-28.24075><0><0.3319974, SPOT><AM_IND-Utility02.ogg><496.2039><586.3544><0.3376014><0.8608021><859.7932><446.4888><-73.77411><-83.73456><0><0.3861296, SPOT><AM_WIN-StrongWnd2.ogg><870.4413><360.9629><0.5><1><1020.594><210.4254><-142.0741><-21.12619><0><0.3319974, SPOT><AM_WIN-StrongWnd2.ogg><326.3894><463.1505><0.5><1><-107.5658><189.5307><172.3905><-28.24075><0><0.3319971, 
+FadePalette: 42, 0

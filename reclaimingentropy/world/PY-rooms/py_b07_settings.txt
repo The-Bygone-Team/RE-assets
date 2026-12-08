@@ -1,0 +1,5 @@
+Template: PY_SettingsTemplate_underground
+Clouds: 1
+Effects: DayNight-0-91.14584-0, WaterLights-1-730.7469-371.4604, WaterDepth-0.03093224-826.7938-433.3573, 
+PlacedObjects: CustomDecal><-197.03><55.96847><-4.980208~1502.758~1362.601~1503.47~1365.447~0.7114584~150.1177~272.4885~0~1~0~blackrust1~1~1~1~1~1~1~1~1, Mushroom><667.9583><1134.764><0~0~2~3, Mushroom><634.3019><1142.138><0~0~2~3, Mushroom><461.9906><919.8558><0~0~2~3, DayNightSettings><226.9942><268.8537><5~8.660254~549~549, 
+FadePalette: 551, 0.5026607, 0.8042575

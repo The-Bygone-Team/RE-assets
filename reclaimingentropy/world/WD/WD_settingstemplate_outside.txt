@@ -1,0 +1,21 @@
+DangerType: None
+CeilingDrips: 0.5
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.75
+WaveLength: 0.5
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.2010641
+Grime: 0.5
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 553
+EffectColorA: 4
+EffectColorB: 12
+Effects: SkyDandelions-0.502661-323.7928-19.28854, TinyDragonFly-0.5026605-20-20, Beetle-0.3015966-299.6427-102.5688, Moth-0.3093297-303.2396-128.9323, RockFlea-0.1391985-36.44272-106.8771, Ant-0.4949274-709.5219-410.7094, 
+AmbientSounds: OMNI><AM_ENV-LushNight.ogg><705.9144><565.78><0.5><1, OMNI><AM_ENV-LightWind.ogg><637.2266><404.821><0.5><1, OMNI><AM_ENV-Outside.ogg><766.942><473.5543><0.5><1, OMNI><AM_ENV-Pasture.ogg><473.4482><504.2914><0.5><1, OMNI><AM_ENV-WindGrass.ogg><736.8643><411.5276><0.5><1, OMNI><AM_ENV-Woods.ogg><729.261><372.3821><0.5><1, OMNI><AM_ENV-Forest.ogg><721.8026><535.9028><0.5><1, OMNI><AM_ENV-CricketsWnd.ogg><839.506><584.3337><0.7061369><1, 

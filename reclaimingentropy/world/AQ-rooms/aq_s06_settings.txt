@@ -1,0 +1,18 @@
+Template: AQ_SettingsTemplate_subway
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.4943889
+WaveLength: 0.9971945
+WaveAmplitude: 0.04533772
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.2706634
+Grime: 0.2293366
+Palette: 21
+EffectColorA: 18
+EffectColorB: 13
+Effects: DayNight-1-227.1136-109.7229, LightRain-0-40-40, 
+PlacedObjects: LightSource><265.7359><210.2128><0.07201087~Environment~313.0416~155.4938~89.84158~-209.3642~1~1~None~0~0, LightSource><334.1047><129.0673><0.1261437~Environment~86.79791~272.1729~50~86.60254~1~1~None~0~0, DayNightSettings><226.9942><268.8537><5~8.660254~548~544,
+AmbientSounds: OMNI><AM_SUB-CaveTone.ogg><763.471><245.4285><0.5><1, OMNI><AM_SUB-BlankState.ogg><535.4012><260.2121><0.2989356><1, OMNI><AM_ENV-SubTerr.ogg><739.1425><443.8908><0.3376014><1, SPOT><AM_IND-Utility01.ogg><732.4654><474.8349><0.3066685><0.9304016><367.2529><-43.48804><-82.31161><45.03943><0><0.1232008, OMNI><SO_WAT-Splashes.ogg><718.0623><415.3153><0.2680027><1, 
+FadePalette: 8, 0.4021286

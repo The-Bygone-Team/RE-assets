@@ -1,0 +1,15 @@
+Template: NONE
+DangerType: Rain
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.5645261
+Grime: 0.1210709
+BkgDroneVolume: 0.1066689
+Palette: 3
+EffectColorA: 5
+EffectColorB: 2
+Effects: Darkness-0.750124-343.0416-93.3198, DayNight-1-303.1605-145.2167, RockFlea-0.4717278-313.8323-11.46249, Flies-0.4949276-20-20, SkyAndLightBloom-1-44.26874-109.7229, 
+PlacedObjects: CustomDecal><4055.011><181.4819><1.422852~153.1219~-256.6782~134.624~-271.6186~-12.80627~-99.60425~-394.8594~0.3170624~1~0~lizardhead~0.5~0.5413274~0.4690671~0.6650583~0~0.8661227~0.291202~0.4485288, CustomDecal><4023.261><206.7452><14.22913~74.14999~-76.6792~88.37918~-85.21664~0~-93.91248~56.20525~0.2938631~1~0~whitetag8~0.3298698~0.07733221~0.6159986~0.09279931~0.8789295~1~0.3762685~1, CustomDecal><-154.8474><713.8312><-2.134377~-759.6792~4417.604~-752.5645~4421.873~-0.7114868~64.74274~-470.274~0~1~1~rustb1~0.5~1~0.5~1~0.5~1~0.5~1, SporePlant><3169.896><218.8165><0~0~7~10, SporePlant><2757.604><255.694><0~0~7~10, DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><AM_ENV-Outside.ogg><707.1743><475.8412><0.3685349><1, OMNI><AM_ENV-LightWind.ogg><718.749><516.1125><0.2680021><0.6241637, OMNI><AM_ENV-Woods.ogg><692.2482><367.4025><0.2138698><0.8190408, OMNI><AM_IND-Warehouse01.ogg><751.0812><414.9455><0.5><0.5128065, OMNI><SO_WAT-MoreDrips.ogg><720.3107><500.1076><0.5><1, OMNI><SO_WAT-LilDrips.ogg><720.9658><520.22><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><719.3368><462.0718><0.5><1, OMNI><SO_WAT-RainishDrips.ogg><719.6888><448.179><0.5><1, SPOT><AM_IND-ElectricHum01.ogg><716.728><291.2862><0.159737><0.7216029><2441.744><206.0216><-52.4303><-53.14178><0><0.2855981, SPOT><AM_IND-Utility02.ogg><357.6415><426.3328><0.2989349><0.6659254><3916.567><588.0985><-436.6178><-258.7533><0><0.4015967, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>na_04 - silicon<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>69.59918<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>724.0725<tB>355.6197<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>3396.52<tB>227.1103<tA>handlePos<tB>-240.2554<tB>-186.896, 
+FadePalette: 35, 0.5026608, 0.5026607, 0.5026608, 0.5026608

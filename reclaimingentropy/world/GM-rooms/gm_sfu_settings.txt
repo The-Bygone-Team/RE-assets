@@ -1,0 +1,8 @@
+Template: GM_SettingsTemplate_underground
+DangerType: None
+BkgDroneVolume: 0
+EffectColorA: 13
+Effects: HeatWave-0.2087979-775.0157-363.0812, Contrast-0.007733557-840.4698-464.8198, 
+PlacedObjects: DayNightSettings><226.9942><268.8537><5~8.660254~548~544, 
+AmbientSounds: OMNI><MSC-ShadowGully.ogg><730.8041><251.1246><0><1, OMNI><SO_SFX-Drowning.ogg><500.3265><237.2205><0><1, OMNI><AM_RAIN-QuietThunder.ogg><502.9964><162.2368><0><1, 
+FadePalette: 11, 0.7037252

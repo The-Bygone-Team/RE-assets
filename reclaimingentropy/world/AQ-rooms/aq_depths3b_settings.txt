@@ -1,0 +1,12 @@
+Template: AQ_SettingsTemplate_depths
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Palette: 10
+EffectColorA: 13
+EffectColorB: 13
+Effects: VoidMelt-0.4021286-20-20, VoidSpawn-0.4021286-252.6864-69.1302, WaterDepth-1-298.9708-132.4896, WaterGlowworm-0.3093302-648.2969-446.9542, RockFlea-0.3093295-723.7115-399.2865, WaterLights-1-533.7521-521.6573, 
+PlacedObjects: SteamPipe><546.3125><144.5661><0~100, SteamPipe><324.2901><314.6314><-26.32397~70.8302, SteamPipe><164.6767><555.7482><-16.36353~-53.67499, SteamPipe><913.1694><228.3292><0~100, SteamPipe><761.2172><312.4359><1.422974~198.1813, SteamPipe><1327.558><34.26794><0~100, SteamPipe><1855.078><113.8537><0~100, SteamPipe><1671.489><196.9751><0~100, SteamPipe><1869.459><310.4377><0~100, SteamPipe><2106.508><249.199><0~100, SteamPipe><2162.562><236.2468><0~100, SteamPipe><2757.905><212.0818><0~100, GlowWeed><756.7441><220.5057><0~0~2~3, GlowWeed><479.1858><328.3246><0~0~2~3, GlowWeed><140.7145><465.9911><0~0~2~3, GlowWeed><827.5753><499.4314><0~0~2~3, GlowWeed><1249.846><526.6381><0~0~2~3, GlowWeed><1693.405><537.4266><0~0~2~3, GlowWeed><1099.317><73.88223><0~0~2~3, GlowWeed><1396.892><76.24866><0~0~2~3, GlowWeed><1777.526><167.3778><0~0~2~3, GlowWeed><1874.956><454.0409><0~0~2~3, GlowWeed><2365.632><533.1155><0~0~2~3, GlowWeed><2362.734><281.4475><0~0~2~3, GlowWeed><2691.142><304.3073><0~0~2~3, GlowWeed><2809.423><551.8923><0~0~2~3, 
+AmbientSounds: OMNI><AM_SUB-MysticCave1.ogg><728.7505><230.1447><0.1597383><1, OMNI><AM_ENV-SubTerr.ogg><424.7555><362.3196><0.2061363><1, OMNI><AM_SUB-MysticCave2.ogg><811.1741><384.665><0.1906698><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>na_37 - else6<eA>vol<eB>0.3<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>1<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>0<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>1<eA>stopAtGate<eB>1<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>833.476<tB>335.6081<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>165.0519<tB>440.88<tA>handlePos<tB>-156.3033<tB>-84.44595, 
+FadePalette: 11, 0.1082654, 0.1005322, 0.1005322

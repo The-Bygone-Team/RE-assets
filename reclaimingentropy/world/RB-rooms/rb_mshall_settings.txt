@@ -1,0 +1,9 @@
+Template: rb_settingstemplate_lunadeep
+DangerType: Thunder
+RainIntensity: 0
+RumbleIntensity: 0
+Palette: 45
+EffectColorA: 12
+EffectColorB: 7
+Effects: ElectricDeath-0-335.1761-68.37917, WaterDepth-0.0386661-20-20, BrokenZeroG-0-29.28854-52.75555, 
+FadePalette: 5, 0.15488, 0.15488, 0.15488
