@@ -1,2 +1,5 @@
+Template: fd_settingstemplate_ms2
+Palette: 27
 Effects: BrokenZeroG-0.5567932-729.4426-429.2073, ElectricDeath-0.2397305-40-40, SkyBloom-0-50-50, Bloom-0-60-60, 
 PlacedObjects: SuperStructureFuses><47.41182><574.619><116.126~86.95624, SuperStructureFuses><817.8322><373.2758><17.23328~136.0469, ClimbablePole><468.5635><272.0464><100.3156~98.57776~17.32051~-10~Black, ClimbablePole><447.3125><297.3397><23.47809~23.91107~-84.41858~119.4205~Black, 
+FadePalette: 35, 0.5026607

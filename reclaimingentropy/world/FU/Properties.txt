@@ -6,7 +6,7 @@ earlyCycleFloodChance: 0.0
 playerGuideOverseerSpawnChance: 0.0
 pupSpawnChance: 0.3
 Room Setting Templates: ug, dark, inv
-Subregion: Deep Roots
+Subregion: Deepest Roots
 Subregion: Heart of Nature
 Room_Attr: GATE_FU_GM: Scavenger-Forbidden,
 Room_Attr: FU_S02: Scavenger-Forbidden,

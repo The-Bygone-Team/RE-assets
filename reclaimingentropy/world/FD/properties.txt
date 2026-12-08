@@ -1,8 +1,7 @@
-Room Setting Templates: ms, ms2, artery, vents, aerie, aerie2, subway, subway2
+Room Setting Templates: ms, ms2, artery, vents, aerie, aerie2
 Subregion: Fading Moonlight
 Subregion: Bitter Aerie
 Subregion: Sublunar Reef
-Subregion: Exit Station
 Room_Attr: GATE_RB_FD: MirosVulture-Forbidden,
 Room_Attr: GATE_FD_RB: MirosVulture-Forbidden,
 Room_Attr: FD_S1: MirosVulture-Forbidden,

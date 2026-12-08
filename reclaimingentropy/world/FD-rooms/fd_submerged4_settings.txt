@@ -1,2 +1,2 @@
 Template: fd_settingstemplate_vents
-PlacedObjects: BubbleGrass><241.3058><279.1139><0~0~1~1, 
+PlacedObjects: BubbleGrass><241.3058><279.1139><0~0~1~1, DangleFruit><359.2079><370.4089><0~0~2~3, DangleFruit><284.5049><390.3008><0~0~2~3, 

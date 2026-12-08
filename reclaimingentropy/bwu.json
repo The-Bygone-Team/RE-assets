@@ -1,13 +1,10 @@
 {
-  "WorkshopID": 3687374577,
-  "LatestGameVersion": "v1.11.6",
-  "UpdateTitle": true,
-  "UpdateDescription": true,
-  "MarkAsPublic": true,
+  "WorkshopID": 3826648557,
+  "LatestGameVersion": "v1.11.8",
+  "UpdateTitle": false,
+  "UpdateDescription": false,
+  "MarkAsPublic": false,
   "Tags": [
-    "Custom Slugcat",
-    "Campaigns",
-    "Downpour",
-    "Watcher"
+    "regions"
   ]
 }

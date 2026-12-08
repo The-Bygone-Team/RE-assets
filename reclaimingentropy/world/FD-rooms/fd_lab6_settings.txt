@@ -1,5 +1,5 @@
 RainIntensity: 1
 Effects: SilenceWater-0.4562617-740.1146-454.8198, ElectricDeath-0.03866627-40-40, 
-PlacedObjects: WallMycelia><450.565><66.62459><0~100, SuperStructureFuses><796.1094><118.671><37.8656~137.4698, SuperStructureFuses><791.1036><378.1055><44.26892~80.55316, LightFixture><37.93912><368.2731><RedLight~17.32051~-10~84, ExitSymbolShelter><135.9983><472.399><, 
+PlacedObjects: WallMycelia><450.565><66.62459><0~100, SuperStructureFuses><796.1094><118.671><37.8656~137.4698, SuperStructureFuses><791.1036><378.1055><44.26892~80.55316, LightFixture><37.93912><368.2731><RedLight~17.32051~-10~84, ExitSymbolShelter><131.3259><472.1274><, 
 AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><476.0316><323.8651><0.5><1><545.5202><318.8214><-65.94812><-65.94806><0><0.4711961, SPOT><SO_WAT-Splashes.ogg><722.0619><296.852><0.5><1><541.8286><126.7498><-119.3074><-42.46991><0><0.2314659, SPOT><SO_SFX-Celia.ogg><324.957><123.0939><0.2448034><0.5267245><447.9445><69.39157><-35.35534><-35.35534><0><0.1, 
 FadePalette: 37, 0.5026608

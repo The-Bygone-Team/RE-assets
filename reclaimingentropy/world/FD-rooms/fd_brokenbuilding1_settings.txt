@@ -1,7 +1,8 @@
 Template: fd_settingstemplate_aerie
 DangerType: Blizzard
-WaveSpeed: 0.4978494
-WaveLength: 0.9989247
-WaveAmplitude: 9.231941E-08
+WaveSpeed: 0.497176
+WaveLength: 0.998588
+WaveAmplitude: 3.921886E-07
 SecondWaveLength: 0.1666667
 SecondWaveAmplitude: 0
+PlacedObjects: SnowSource><1460.128><526.3891><Radial~-557.0718~93.60004~50~86.60254~0.7061369~0, SnowSource><1511.148><1721.8><Radial~-557.0718~93.60004~50~86.60254~0.7061369~0, SnowSource><900.0002><845><Radial~-557.0718~93.60004~50~86.60254~0.7061369~0, SnowSource><1775.534><2646.755><Radial~-557.0718~93.60004~50~86.60254~0.7061369~0, 

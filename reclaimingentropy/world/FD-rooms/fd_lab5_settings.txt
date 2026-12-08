@@ -1,4 +1,4 @@
-Template: FD_SettingsTemplate_ms2
+Template: fd_settingstemplate_ms2
 Effects: BrokenZeroG-0.7501248-794.1854-474.7407, 
 PlacedObjects: SuperStructureFuses><392.1854><596.9609><44.2688~110.4343, SuperStructureFuses><925.7916><31.35059><37.1543~155.2563, LightFixture><143.1621><329.9526><RedLight~17.32051~-10~97, WallMycelia><475.7795><350.7013><0~100, WallMycelia><179.8446><62.88541><4.268707~188.2209, LightFixture><173.0971><-11.58574><DeepProcessing~17.32051~-10~69, 
-AmbientSounds: OMNI><SO_SFX-Data4.ogg><462.998><515.9191><0.2370698><1, SPOT><SO_SFX-AlphaWaves.ogg><495.6634><198.6251><0.5><1><182.9977><-32.33836><-35.35534><-35.35534><0><0.1, 
+AmbientSounds: OMNI><SO_SFX-Data4.ogg><462.998><515.9191><0.2370698><1, 
