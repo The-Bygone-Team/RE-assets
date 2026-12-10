@@ -2,3 +2,4 @@ Template: fd_settingstemplate_ms2
 Palette: 27
 EffectColorB: 16
 FadePalette: 35, 0.5026608, 0.5026608
+MorePalette0: 540, 0.5026616, 0.5026603

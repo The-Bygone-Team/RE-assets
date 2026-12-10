@@ -3,16 +3,17 @@ DangerType: Blizzard
 CeilingDrips: 0
 RainIntensity: 0.5051174
 RumbleIntensity: 0
-WaveSpeed: 0.4961769
-WaveLength: 0.8718091
-WaveAmplitude: 0.02522111
+WaveSpeed: 0.4968623
+WaveLength: 0.9984311
+WaveAmplitude: 1.396575E-09
 SecondWaveLength: 1
 SecondWaveAmplitude: 0.0001
-Clouds: 0.3093295
+Clouds: 1
 Grime: 0.3066688
 EffectColorA: 21
 EffectColorB: 21
 Effects: Coldness-0.3094204-25-118, Dustpuffs-0.5050722-25-62, Fog-0.5026607-20-20, DayNight-1-279.0104-18.61667, 
-PlacedObjects: SnowSource><627.2518><622.3><Radial~-663~-554~-276~-138.3975~0.8478261~1, SnowSource><1637.182><727.834><Radial~266~-543~-61~-539.3975~0.8913044~1, SnowSource><2608.632><414.8999><Radial~-647~-561~11~-259.3975~0.7065217~1, DeadSeedCob><2401.302><267.7789><, DeadSeedCob><2336.521><239.9489><, SeedCob><2261.868><334.5887><0~0~7~10, DeadSeedCob><1545.591><457.1779><, DeadSeedCob><1427.627><405.8457><, DeadSeedCob><532.6793><260.5629><, SeedCob><406.8875><250.6453><0~0~7~10, SeedCob><479.5513><299.5223><0~0~7~10, DeadTokenStalk><1144.166><399.6111><30~-51, DeadTokenStalk><1094.102><497.6718><9~-74, DeadTokenStalk><1124.933><513.6738><-2~-50, DeadTokenStalk><1211.836><447.6138><-63~-18, BlueToken><1170.642><533.6093><-32~-80~159~-10~1~YellowLizard~White|Yellow|Red|Rivulet|Artificer|Spear|Gourmand~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0, DayNightSettings><-201.5978><-53.62976><5~8.660254~3~33, 
+PlacedObjects: SnowSource><627.2518><622.3><Radial~-663~-554~-276~-138.3975~0.8478261~1, SnowSource><1637.182><727.834><Radial~266~-543~-61~-539.3975~0.8913044~1, SnowSource><2608.632><414.8999><Radial~-647~-561~11~-259.3975~0.7065217~1, DeadSeedCob><2401.302><267.7789><, DeadSeedCob><2336.521><239.9489><, SeedCob><2261.868><334.5887><0~0~7~10, DeadSeedCob><1545.591><457.1779><, DeadSeedCob><1427.627><405.8457><, DeadSeedCob><532.6793><260.5629><, SeedCob><406.8875><250.6453><0~0~7~10, SeedCob><479.5513><299.5223><0~0~7~10, DeadTokenStalk><1144.166><399.6111><30~-51, DeadTokenStalk><1094.102><497.6718><9~-74, DeadTokenStalk><1124.933><513.6738><-2~-50, DeadTokenStalk><1211.836><447.6138><-63~-18, BlueToken><1170.642><533.6093><-32~-80~159~-10~1~YellowLizard~White|Yellow|Red|Rivulet|Artificer|Spear|Gourmand~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0~0, DayNightSettings><-201.5978><-53.62976><5~8.660254~3~33, 
 AmbientSounds: OMNI><AM_ENV-NatWind.ogg><696.1804><648.5625><0.7064766><1, SPOT><AM_WIN-StrongWnd2.ogg><875.7438><533.55><0.3260867><1><3113.744><206.5501><-557.3553><62.64465><0><1, OMNI><AM_IND-Fabrik01.ogg><689.3875><558.2085><0.159737><1, OMNI><AM_IND-Fabrik02.ogg><692.2075><464.741><0.1597376><1, 
+FadePalette: 1, 0.2087975, 0.2087975, 0.2010642
 WetTerrain: OFF

@@ -1,0 +1,20 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 1
+Grime: 0.3066688
+EffectColorA: 21
+EffectColorB: 21
+Effects: Coldness-0.1570765-23-84, DayNight-1-20-20, 
+PlacedObjects: SnowSource><122.0086><383.3002><Radial~361~-48~50~86.60254~0~0, SnowSource><332.0699><43.41304><Radial~219~-26~50~86.60254~0~0, DangleFruit><651.9495><1846.986><281.7375~123.7938~2~3, DangleFruit><669.657><1825.823><182.8448~-205.6115~2~3, LanternOnStick><824.0923><3290.543><-0.7114258~-33.75415, LanternOnStick><720.2785><3459.129><0~-30.1969, LanternOnStick><1072.81><2751.465><0~-30.90836, LanternOnStick><715.6526><2051.804><0~-30.19687, LanternOnStick><825.947><1887.581><0~-38.02292, LanternOnStick><1032.455><1925.47><0~-29.48547, LanternOnStick><1063.383><1731.081><0~-33.04271, LanternOnStick><755.9913><1471.167><6.103516E-05~-28.77405, LanternOnStick><1003.577><1312.56><-0.7114258~-33.75415, LanternOnStick><969.3003><446.9974><0~-25.92813, DayNightSettings><120.8552><2951.889><5~8.660254~3~33, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><830.0891><640.8209><0.3026727><1, SPOT><AM_WIN-SubWnd.ogg><839.6999><436.7438><0.3093753><1><745.6999><445.7438><-407.3553><-87.35535><0><1, SPOT><AM_WIN-StrongWnd2.ogg><860.3027><309.6929><0.3574504><1><-60.69727><3548.693><904.6447><-423.3553><0><1, OMNI><AM_IND-Fabrik01.ogg><661.617><543.326><0.1520041><1, OMNI><AM_IND-Fabrik02.ogg><653.6995><463.6755><0.1520041><1, 
+FadePalette: 1, 0.2010642, 0.2087976, 0.2010644, 0.2087975, 0.2087976
+WetTerrain: OFF
+MorePalette0: 15, 0.3015966, 0.1546644, 0, 0, 0

@@ -3,12 +3,12 @@ DangerType: Blizzard
 CeilingDrips: 0
 RainIntensity: 0.5051177
 RumbleIntensity: 0
-WaveSpeed: 0.4960164
-WaveLength: 0.8717288
-WaveAmplitude: 0.02525557
+WaveSpeed: 0.4880843
+WaveLength: 0.9940422
+WaveAmplitude: 1.792008E-10
 SecondWaveLength: 1
 SecondWaveAmplitude: 0.0001
-Clouds: 0.3078693
+Clouds: 1
 Grime: 0.3093298
 Palette: 0
 EffectColorA: 21
@@ -16,4 +16,5 @@ EffectColorB: 21
 Effects: Coldness-0.3094204-20-20, Dustpuffs-0.5050725-23-77, Fog-0.5026607-27.86563-133.8729, DayNight-1-289.6823-20.75104, 
 PlacedObjects: SnowSource><398.6901><482.8092><Radial~767~-198~113~-529.3975~0.6086956~1, SnowSource><71.8277><167.8516><Radial~316~-76~181~-213.3975~0.5~0.8804348, SnowSource><924.193><484.6917><Radial~286~-359~-157~-536.3975~0.4673913~1, DeadSeedCob><200.9948><342.5501><, DeadSeedCob><561.1964><276.7878><, DeadSeedCob><705.1174><501.5881><, DayNightSettings><-197.6999><-50.7429><5~8.660254~3~33, 
 AmbientSounds: OMNI><AM_ENV-NatWind.ogg><843.6667><654.8604><0.7064766><1, OMNI><AM_IND-Fabrik01.ogg><839.2753><566.8508><0.159737><1, OMNI><AM_IND-Fabrik02.ogg><832.5299><484.9693><0.1597376><1, 
+FadePalette: 1, 0.2010642
 WetTerrain: OFF

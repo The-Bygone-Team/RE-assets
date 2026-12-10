@@ -3,9 +3,9 @@ DangerType: Blizzard
 CeilingDrips: 0
 RainIntensity: 0.1086956
 RumbleIntensity: 0.01913054
-WaveSpeed: 0.5000804
-WaveLength: 0.9999598
-WaveAmplitude: 0.0002508211
+WaveSpeed: 0.4999226
+WaveLength: 0.9727874
+WaveAmplitude: 0.005434778
 SecondWaveLength: 1
 SecondWaveAmplitude: 0.0001
 Grime: 0.3066688
@@ -14,5 +14,6 @@ EffectColorA: 21
 EffectColorB: 21
 Effects: DayNight-1-0-0, Darkness-0.3093297-21.42291-82.60833, SilenceWater-0.5026607-286.7968-10.04931, Coldness-0.3070082-283.951-80.44444, 
 PlacedObjects: SnowSource><1258.13><1721.312><Radial~-997.4645~411.6188~50~86.60254~0.3040082~0, DayNightSettings><793.8004><-21.48703><5~8.660254~3~33, 
-AmbientSounds: OMNI><AM_ENV-NatWind.ogg><726.9955><571.9066><0.3066698><1, OMNI><AM_WIN-SubWnd.ogg><727.8704><490.123><0.3066685><1, OMNI><RWTW_AmbDrips_02.ogg><725.1666><409.2851><0.1056048><1, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><726.9955><571.9066><0.3530691><1, OMNI><AM_WIN-SubWnd.ogg><727.8704><490.123><0.5077329><1, OMNI><RWTW_AmbDrips_02.ogg><725.1666><409.2851><0.1056048><1, 
+FadePalette: 1, 0.1082654, 0.1005322, 0.1005322, 0.1082654, 0.100532, 0.1005322, 0.1082654, 0.1082654
 WetTerrain: OFF

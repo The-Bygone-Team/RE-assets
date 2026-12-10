@@ -14,8 +14,8 @@ Palette: 15
 EffectColorA: 6
 EffectColorB: 6
 Effects: DayNight-1-20-20, 
-PlacedObjects: DayNightSettings><1755.816><24.56118><5~8.660254~3~33, 
-AmbientSounds: OMNI><AM_ENV-Outside.ogg><700.7809><601.3879><0.3066691><1, OMNI><AM_ENV-NatWind.ogg><710.8785><493.7699><0.2065217><1, OMNI><AM_ENV-LightWind.ogg><516.5316><532.9905><0.2061363><1, 
+PlacedObjects: DayNightSettings><1755.816><24.56118><5~8.660254~3~33, ClimbablePole><1504.908><1029.657><300.9468~-79.91107~-30.34723~-160.7556~Black, ClimbablePole><1806.598><949.3843><245.4531~-195.8223~17.32051~-10~Black, ClimbablePole><1792.35><879.6425><140.1573~186.0444~17.32051~-10~Black, ClimbablePole><1585.261><839.5699><94.62396~214.4888~17.32051~-10~Black, ClimbablePole><1881.982><662.4257><141.5801~188.1778~17.32051~-10~Black, 
+AmbientSounds: OMNI><AM_ENV-Outside.ogg><700.7809><601.3879><0.7087979><1, OMNI><AM_ENV-NatWind.ogg><710.8785><493.7699><0.3534532><1, OMNI><AM_ENV-LightWind.ogg><516.5316><532.9905><0.3530678><1, 
 FadePalette: 37, 0.5026616, 0.502661, 0.5026616, 0.5026603, 0.502661, 0.5026603
 WetTerrain: OFF
 MorePalette0: 10, 0, 0, 0, 0, 0.1546651, 0.3093288

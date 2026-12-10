@@ -1,4 +1,4 @@
-Template: FD_SettingsTemplate_vents
+Template: fd_settingstemplate_vents
 CeilingDrips: 0
 WaveSpeed: 0.51
 WaveLength: 1
@@ -6,4 +6,5 @@ WaveAmplitude: 0.0001
 SecondWaveLength: 1
 SecondWaveAmplitude: 0.0001
 Effects: WaterDepth-1-40-40, 
+PlacedObjects: GlowWeed><4032.142><344.0444><0~0~2~3, GlowWeed><3155.625><243.7778><0~0~2~3, GlowWeed><3612.381><390.2667><0~0~2~3, GlowWeed><2374.446><186.6><0~0~2~3, GlowWeed><366.4854><362.2222><0~0~2~3, GlowWeed><873.7552><285.4222><0~0~2~3, 
 WetTerrain: OFF

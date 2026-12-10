@@ -3,17 +3,18 @@ DangerType: None
 CeilingDrips: 0
 RainIntensity: 0
 RumbleIntensity: 0.03
-WaveSpeed: 0.51
+WaveSpeed: 0.5
 WaveLength: 1
-WaveAmplitude: 0.0001
+WaveAmplitude: 8.999999E-05
 SecondWaveLength: 1
 SecondWaveAmplitude: 0.0001
-Clouds: 0.3015963
+Clouds: 1
 Grime: 0.3066688
 Palette: 0
 EffectColorA: 9
 EffectColorB: 9
 Effects: DayNight-1-0-0, Fog-0.3093297-23.55731-77.62813, Coldness-0.3015965-278.2594-29.24896, 
 PlacedObjects: DayNightSettings><-203><-26><5~8.660254~3~33, 
-AmbientSounds: OMNI><am_env-natwind.ogg><761.7349><571.4163><0.5000007><1, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><715.1827><488.9947><0.5><1, 
+FadePalette: 1, 0.2087976, 0.2087976
 WetTerrain: OFF

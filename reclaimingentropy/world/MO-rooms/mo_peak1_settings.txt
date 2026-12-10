@@ -3,12 +3,12 @@ DangerType: Blizzard
 CeilingDrips: 0
 RainIntensity: 0.5
 RumbleIntensity: 0.01652195
-WaveSpeed: 0.4997382
-WaveLength: 0.9998691
-WaveAmplitude: 0.00506255
+WaveSpeed: 0.5028594
+WaveLength: 0.9985703
+WaveAmplitude: 0.005937991
 SecondWaveLength: 1
 SecondWaveAmplitude: 0.0001
-Clouds: 0.3015963
+Clouds: 1
 Grime: 0.3066688
 BkgDroneVolume: 0.3040085
 RandomItemDensity: 0.3066688
@@ -17,5 +17,6 @@ EffectColorA: 21
 EffectColorB: 21
 Effects: DayNight-1-0-0, Coldness-0.3070085-12.17393-56.28437, Fog-0.5026607-17.15417-122.45, Dustpuffs-0.502661-272.5677-20, 
 PlacedObjects: DayNightSettings><6908><16><5~8.660254~10~33, SnowSource><7502.49><410.6826><Radial~-1180.309~2.530151~-11.18549~12.61084~0.5050699~0, SnowSource><5558.487><346.4667><Radial~1244.34~65.85007~50~86.60254~0.5050732~0, SnowSource><3626.408><368.9372><Radial~1304.815~-3.161438~197~79.60254~0.5050712~0, SnowSource><1569.665><338.8177><Radial~1299.834~-7.430206~50~86.60254~0.5043209~0, DayNightSettings><2849.333><2.360506><5~8.660254~3~33, 
-AmbientSounds: OMNI><AM_ENV-NatWind.ogg><727.3209><490.3587><0.7087966><1, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><727.3209><490.3587><0.7087966><1, OMNI><SO_ENV-StrongWnd.ogg><709.1439><578.2896><0.5><1, OMNI><AM_WIN-HowlingWnd.ogg><691.7905><411.735><0.5><1, 
+FadePalette: 1, 0.2087976, 0.2087976, 0.2087976, 0.2010642, 0.2010644
 WetTerrain: OFF

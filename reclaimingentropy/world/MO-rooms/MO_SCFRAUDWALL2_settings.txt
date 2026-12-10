@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.51
+WaveLength: 1
+WaveAmplitude: 0.0001
+SecondWaveLength: 1
+SecondWaveAmplitude: 0.0001
+Clouds: 0.3015969
+Grime: 0.1056048
+EffectColorA: 21
+EffectColorB: 21
+Effects: Coldness-0.3040082-31-92, DayNight-1-20-20, Dustpuffs-0.5026608-287.5479-52.05521, 
+PlacedObjects: LightSource><142.314><2023.823><0.1630435~Environment~1275~-737~28~-233.3975~1~1~None~0~0, SnowSource><301.6566><492.5732><Radial~495~-287~50~86.60254~0.3695652~1, SnowSource><-66.94196><846.556><Radial~841~368~50~86.60254~0.7717391~1, SnowSource><309.6855><1477.425><Radial~477~-453~328~-310.3975~0.4891304~1, SnowSource><454.1586><2069.506><Radial~535~-468~50~86.60254~0.9347826~1, SnowSource><881.188><341.8184><Radial~38~14~50~86.60254~0.6956522~1, SnowSource><896.9359><236.9395><Radial~38~55~147~-97.39746~0.4673913~1, DayNightSettings><31.59592><82.87753><5~8.660254~3~33, 
+AmbientSounds: SPOT><AM_WIN-StrongWnd2.ogg><831.9007><610.6185><0.355559><1><-30.0993><2089.618><904.6447><-418.3553><0><1, OMNI><AM_ENV-NatWind.ogg><833.5852><532.3867><0.25><1, SPOT><AM_WIN-SubWnd.ogg><842.107><409.6473><0.3076994><1><1541.012><259.0504><-533.3553><120.6447><0><1, OMNI><AM_IND-Fabrik01.ogg><827.6046><326.2293><0.1597383><1, OMNI><AM_IND-Fabrik02.ogg><822.9695><243.8932><0.159737><1, 
+FadePalette: 1, 0.2010642, 0.2087976, 0.2010642
+WetTerrain: OFF

@@ -8,7 +8,7 @@ WaveLength: 1
 WaveAmplitude: 0.0001
 SecondWaveLength: 1
 SecondWaveAmplitude: 0.0001
-Clouds: 0.3015963
+Clouds: 1
 Grime: 0.3066688
 Palette: 0
 EffectColorA: 21
@@ -18,3 +18,5 @@ PlacedObjects: DayNightSettings><17><1448><5~8.660254~10~33, DayNightSettings><1
 AmbientSounds: OMNI><am_env-natwind.ogg><106.3281><366.5713><0.3066688><1, 
 FadePalette: 10, 0.1546649, 0, 0
 WetTerrain: OFF
+MorePalette0: 1, 0.2087973, 0.2087973, 0.2087973
+MorePalette1: 15, 0.3015966, 0.3015966, 0.3015966

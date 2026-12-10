@@ -1,2 +1,2 @@
-Template: FD_SettingsTemplate_vents
-Effects: BrokenZeroG-0-340.9469-122.5292, SSSwarmers-0.1701315-752.3281-558.8115, ColoredCamoBeetles-0.3943959-619.1271-470.4323, 
+Template: fd_settingstemplate_vents
+Effects: BrokenZeroG-0-340.9469-122.5292, ColoredCamoBeetles-0.3943959-619.1271-470.4323, 

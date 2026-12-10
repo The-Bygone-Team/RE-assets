@@ -8,7 +8,7 @@ WaveLength: 1
 WaveAmplitude: 0.0001
 SecondWaveLength: 1
 SecondWaveAmplitude: 0.0001
-Clouds: 0.3093298
+Clouds: 0.7525363
 Grime: 0.3066688
 Palette: 0
 EffectColorA: 6
@@ -18,3 +18,5 @@ PlacedObjects: DayNightSettings><-205.7429><30.30012><5~8.660254~3~33,
 AmbientSounds: OMNI><AM_ENV-NatWind.ogg><738.083><487.638><0.3066691><1, OMNI><AM_ENV-LightWind.ogg><740.7133><571.9751><0.2525363><1, OMNI><AM_WIN-SubWnd.ogg><733.6829><404.5451><0.4226685><1, OMNI><AM_IND-Fabrik01.ogg><719.815><251.4499><0.1520041><1, OMNI><AM_IND-Fabrik02.ogg><721.315><175.7046><0.1520054><1, 
 FadePalette: 10, 0.3093298, 0.2010642, 0.100532
 WetTerrain: OFF
+MorePalette0: 1, 0.2010644, 0.2087979, 0.2010644
+MorePalette1: 15, 0.3093295, 0.3015959, 0.3015959
