@@ -11,7 +11,6 @@
     "magica.extendedslugbasefeatures",
     "magica.hookinglibrary",
     "rwremix",
-    "customslugcatutils",
     "fisobs"
   ],
   "requirements_names": [
@@ -21,7 +20,6 @@
     "Extended Slugbase Features",
     "Hooking Library",
     "Rain World Remix",
-    "Custom Slugcat Utils",
     "Fisobs"
   ],
   "tags": [
