@@ -46,8 +46,6 @@
 			"cycles": 30,
     		"death_menu_scene": "Permadeath_Mother"
 		},
-		"cycle_limited_force" : true,
-		"lock_ascended_force" : true,
 
 		"mother/core": {
 			"_doc_economy": "POINT ECONOMY (M-exh2) -- stamina is 0..stamina_max points (pip = stamina_max / hud_pip_count). All *_per_second rates are points per SECOND (applied per-frame as rate/40); 0 disables that source.",
